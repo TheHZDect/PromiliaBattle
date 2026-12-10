@@ -1,0 +1,2139 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10008",
+ "uid": "soulessence:10008",
+ "title": "可以吃吗",
+ "subtitle": "破坏 · 4星",
+ "summary": "夏露露村的兽栏里饲养着擅长驮运的加杜。 平日，除了照看加杜的村民，基本无人会特意到兽栏附近。 然而，今日的兽栏迎来了一位不速之客——",
+ "body": "夏露露村的兽栏里饲养着擅长驮运的加杜。\n平日，除了照看加杜的村民，基本无人会特意到兽栏附近。\n然而，今日的兽栏迎来了一位不速之客——",
+ "category": "破坏",
+ "tags": [
+  "4星",
+  "破坏"
+ ],
+ "image": {
+  "url": "/api/media/v1/14d18ab2bb1025a1d2ddc140a06426f0775908721b609e1c9b42eb1245653ab8",
+  "alt": "可以吃吗 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/webp",
+  "source": "CN_PC_3292500_soul-large",
+  "sourcePackageVersion": "3292500"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "破坏"
+  },
+  {
+   "label": "属性",
+   "value": "破韧值"
+  },
+  {
+   "label": "基础生命",
+   "value": "335"
+  },
+  {
+   "label": "基础攻击",
+   "value": "57"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "13"
+  },
+  {
+   "label": "破韧值",
+   "value": "20"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2308"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "392"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "89"
+  },
+  {
+   "label": "80破韧值",
+   "value": "112"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10008",
+  "primaryId": "10008"
+ },
+ "soulCover": {
+  "id": "10008",
+  "title": "可以吃吗",
+  "sourceField": "cgPath",
+  "sourceHandle": "native:3292500:soulessence:10008:cgPath",
+  "sourcePath": "native:3292500:soulessence:10008:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "3292500",
+  "source": "CN_PC_3292500_soul-large",
+  "exportClientVersion": "3292500",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "viewport": {
+   "x": -2332.0599975585938,
+   "y": -1296.659999847412,
+   "width": 4800,
+   "height": 2700
+  },
+  "animation": "loop_normal",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ],
+  "width": 2400,
+  "height": 1350,
+  "sha256": "14d18ab2bb1025a1d2ddc140a06426f0775908721b609e1c9b42eb1245653ab8",
+  "bytes": 1705112,
+  "contentType": "image/webp",
+  "nativeResolution": true,
+  "url": "/api/media/v1/14d18ab2bb1025a1d2ddc140a06426f0775908721b609e1c9b42eb1245653ab8"
+ },
+ "numeric": {
+  "id": "10008",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     57,
+     61,
+     65,
+     70,
+     74,
+     78,
+     82,
+     87,
+     91,
+     95,
+     99,
+     104,
+     108,
+     112,
+     116,
+     121,
+     125,
+     129,
+     133,
+     138,
+     142,
+     146,
+     150,
+     155,
+     159,
+     163,
+     167,
+     172,
+     176,
+     180,
+     184,
+     188,
+     193,
+     197,
+     201,
+     205,
+     210,
+     214,
+     218,
+     222,
+     227,
+     231,
+     235,
+     239,
+     244,
+     248,
+     252,
+     256,
+     261,
+     265,
+     269,
+     273,
+     278,
+     282,
+     286,
+     290,
+     295,
+     299,
+     303,
+     307,
+     312,
+     316,
+     320,
+     324,
+     328,
+     333,
+     337,
+     341,
+     345,
+     350,
+     354,
+     358,
+     362,
+     367,
+     371,
+     375,
+     379,
+     384,
+     388,
+     392,
+     396,
+     401,
+     405,
+     409,
+     413,
+     418,
+     422,
+     426,
+     430,
+     435,
+     439,
+     443,
+     447,
+     452,
+     456,
+     460,
+     464,
+     469,
+     473,
+     477
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     335,
+     360,
+     385,
+     410,
+     435,
+     460,
+     485,
+     510,
+     535,
+     560,
+     585,
+     610,
+     635,
+     660,
+     685,
+     710,
+     735,
+     760,
+     785,
+     810,
+     835,
+     860,
+     885,
+     910,
+     935,
+     960,
+     985,
+     1010,
+     1035,
+     1060,
+     1085,
+     1110,
+     1135,
+     1160,
+     1184,
+     1209,
+     1234,
+     1259,
+     1284,
+     1309,
+     1334,
+     1359,
+     1384,
+     1409,
+     1434,
+     1459,
+     1484,
+     1509,
+     1534,
+     1559,
+     1584,
+     1609,
+     1634,
+     1659,
+     1684,
+     1709,
+     1734,
+     1759,
+     1784,
+     1809,
+     1834,
+     1859,
+     1884,
+     1909,
+     1934,
+     1959,
+     1984,
+     2009,
+     2034,
+     2059,
+     2084,
+     2109,
+     2134,
+     2159,
+     2184,
+     2209,
+     2234,
+     2259,
+     2283,
+     2308,
+     2333,
+     2358,
+     2383,
+     2408,
+     2433,
+     2458,
+     2483,
+     2508,
+     2533,
+     2558,
+     2583,
+     2608,
+     2633,
+     2658,
+     2683,
+     2708,
+     2733,
+     2758,
+     2783,
+     2808
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "values": [
+     20,
+     20,
+     20,
+     20,
+     26,
+     26,
+     26,
+     26,
+     26,
+     32,
+     32,
+     32,
+     32,
+     32,
+     37,
+     37,
+     37,
+     37,
+     37,
+     43,
+     43,
+     43,
+     43,
+     43,
+     49,
+     49,
+     49,
+     49,
+     49,
+     55,
+     55,
+     55,
+     55,
+     55,
+     60,
+     60,
+     60,
+     60,
+     60,
+     66,
+     66,
+     66,
+     66,
+     66,
+     72,
+     72,
+     72,
+     72,
+     72,
+     78,
+     78,
+     78,
+     78,
+     78,
+     83,
+     83,
+     83,
+     83,
+     83,
+     89,
+     89,
+     89,
+     89,
+     89,
+     95,
+     95,
+     95,
+     95,
+     95,
+     101,
+     101,
+     101,
+     101,
+     101,
+     106,
+     106,
+     106,
+     106,
+     106,
+     112,
+     112,
+     112,
+     112,
+     112,
+     118,
+     118,
+     118,
+     118,
+     118,
+     124,
+     124,
+     124,
+     124,
+     124,
+     129,
+     129,
+     129,
+     129,
+     129,
+     135
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900120",
+    "level": 1,
+    "name": "可以吃吗",
+    "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高15%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900120",
+    "level": 2,
+    "name": "可以吃吗",
+    "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高18.75%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "18.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900120",
+    "level": 3,
+    "name": "可以吃吗",
+    "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高22.5%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "22.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900120",
+    "level": 4,
+    "name": "可以吃吗",
+    "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高26.25%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "26.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900120",
+    "level": 5,
+    "name": "可以吃吗",
+    "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高30%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "30%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "破坏"
+ },
+ "skills": [
+  {
+   "id": "1900120",
+   "title": "可以吃吗",
+   "body": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高15%，持续12秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "可以吃吗",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高15%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高18.75%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "18.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高22.5%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "22.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高26.25%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "26.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高30%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗水印记或木印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "30%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "700800",
+  "title": "可以吃吗",
+  "sourceRowCount": 21,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "70080001",
+       "speaker": "旁白",
+       "text": "那是，阿比刚来夏露露村不久时发生的事情。"
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "70080002",
+       "speaker": "旁白",
+       "text": "为了消磨时光，也为了能让她更快地熟悉这个村子。\n就这样带着她一边散步一边介绍村子里的种种…"
+      }
+     ],
+     "next": "22:0"
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "70080003",
+       "speaker": "旁白",
+       "text": "直到路过兽栏，阿比停下脚步，兴致勃勃地问出那一句——"
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70080004",
+       "speaker": "阿比",
+       "text": "这些，围栏里面的——可以吃吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=737207&length=18993",
+         "label": "中文语音",
+         "duration": 4.469208,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "visuals": [
+      {
+       "id": "12771811275b7f0678e55f3e",
+       "kind": "spine",
+       "url": "/api/media/v1/06883771a9d7c1168d7e0dd4c4831d6c40887aff5de4a9215aeccd201b4ec621",
+       "posterUrl": "/api/media/v1/40d5b0a5c31ad6c66734d25343adbad17ad1a7d70028d53b6b256d277d4a6fa0",
+       "duration": 4.666666666666667,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_normal"
+       ],
+       "storyId": "700800",
+       "fragmentId": "2",
+       "visualKey": "spine:spi_107003_008_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70080005",
+       "speaker": "阿比",
+       "text": "是午饭？还是晚饭？",
+       "audio": [
+        {
+         "url": "/api/media/v1/74680647f0e897df1d1204adfec0a0d61ef0f5e57a11975627b4ea02faa6aaea?offset=486824&length=12716",
+         "label": "中文语音",
+         "duration": 3.175417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "都不行吧！",
+       "next": "4:0"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70080006",
+       "speaker": "阿比",
+       "text": "啊，现在吃也可以。因为早上的时候，没能吃饱…",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=21167&length=25807",
+         "label": "中文语音",
+         "duration": 6.422979,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70080007",
+       "speaker": "阿比",
+       "text": "看着个头很大…肉一定很多。",
+       "audio": [
+        {
+         "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=111703&length=17954",
+         "label": "中文语音",
+         "duration": 4.20625,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0",
+     "visuals": [
+      {
+       "id": "7a62a213c01358fe35c571cb",
+       "kind": "spine",
+       "url": "/api/media/v1/f10462660ca8d5f7fe20192760957ddaeda9a62551bd526d0673bb4763915616",
+       "posterUrl": "/api/media/v1/53655090288fbc1d49b8b91f2d189cd9a024d22fac9464c8b8293314ca9c97b5",
+       "duration": 6.815384982182429,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "impact_start",
+        "loop_impact"
+       ],
+       "storyId": "700800",
+       "fragmentId": "5",
+       "visualKey": "spine:spi_107003_008_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70080008",
+       "speaker": "阿比",
+       "text": "虽然身上厚厚的壳子有点麻烦，但我可以解决。",
+       "audio": [
+        {
+         "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=1167696&length=24356",
+         "label": "中文语音",
+         "duration": 5.974167,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70080009",
+       "speaker": "阿比",
+       "text": "星临者也要来一份吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/25610b8e1ba198feef69dfad406de505fbf083a77d7650fee49230af50dabd14?offset=643593&length=12426",
+         "label": "中文语音",
+         "duration": 3.262042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70080010",
+       "speaker": "旁白",
+       "text": "阿比的眼中闪烁着亮光，似乎迫不及待要品尝美味。\n身形硕大的加杜们冷汗直流，颤巍巍地挤在角落。"
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70080011",
+       "speaker": "旁白",
+       "text": "奇波的本能让它们不敢靠近这位小巧的「大胃王」。\n但身体里流淌着龙血的女孩对此浑然不觉。"
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70080012",
+       "speaker": "旁白",
+       "text": "这其中只有一个例外——某个勇敢的加杜绕到阿比的身后，试图吸引她的注意…"
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70080013",
+       "speaker": "阿比",
+       "text": "那么，我开动了——",
+       "audio": [
+        {
+         "url": "/api/media/v1/5a5c82cb175382d696c60c988fc0bf641a15c63d45678ac1d88bd7e390dfab53?offset=843594&length=9094",
+         "label": "中文语音",
+         "duration": 2.142354,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0",
+     "choices": [
+      {
+       "text": "等一下！",
+       "next": "12:0"
+      },
+      {
+       "text": "这可不能吃啊！",
+       "next": "12:0"
+      }
+     ]
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70080014",
+       "speaker": "阿比",
+       "text": "「是村民们饲养用于驮运的，不能吃」…？",
+       "audio": [
+        {
+         "url": "/api/media/v1/557f128b2f70f6e4043500eb2d14f3841a67d08d0ca2417474c8d35ac2c989ea?offset=871313&length=25412",
+         "label": "中文语音",
+         "duration": 6.585313,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70080015",
+       "speaker": "阿比",
+       "text": "唔，我明白了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/b61e27bc7f37843d977694e9f8858f8061b0ab155dab5397c5d7c4462e280c0f?offset=1211873&length=13471",
+         "label": "中文语音",
+         "duration": 3.441417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70080016",
+       "speaker": "旁白",
+       "text": "看来之后有必要向阿比说明一下，什么是「可以吃的」，什么是「不可以吃的」了…"
+      }
+     ],
+     "next": "15:0",
+     "choices": [
+      {
+       "text": "你刚刚说早上没吃饱…",
+       "next": "15:0"
+      },
+      {
+       "text": "是已经感觉饿了吗？",
+       "next": "15:0"
+      }
+     ]
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70080017",
+       "speaker": "阿比",
+       "text": "嗯…村里的大家都很好，给了我很多的水果和烤鱼。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1b625ae59b1e05f8c18562c390c8019b486e626f3f89884a72bb082cff628519?offset=494198&length=31513",
+         "label": "中文语音",
+         "duration": 7.614292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70080018",
+       "speaker": "阿比",
+       "text": "可是吃不到大块的肉，就没办法填饱肚子。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1b4e2511d140585f15c03b43e796d9609f72c2ddd63a2baa40d40e90ed6ca0c2?offset=933335&length=27774",
+         "label": "中文语音",
+         "duration": 6.901438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0",
+     "choices": [
+      {
+       "text": "想不想吃烤肉？",
+       "next": "17:0"
+      },
+      {
+       "text": "我带你去吃肉吧！",
+       "next": "17:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "e2d3584e4d1db7d304bb936c",
+       "kind": "spine",
+       "url": "/api/media/v1/b9608821ce96e94865ac4b87e4f4843a1ce71752517f454439bc98b602749957",
+       "posterUrl": "/api/media/v1/db0e94ad032e3291e9f7eba5680dd52c80295ac615212c290d8b61b72d0716e0",
+       "duration": 7.166666666666667,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_sad"
+       ],
+       "storyId": "700800",
+       "fragmentId": "16",
+       "visualKey": "spine:spi_107003_008_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70080019",
+       "speaker": "阿比",
+       "text": "好！要和星临者一起吃大块烤肉！",
+       "audio": [
+        {
+         "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=1172308&length=19305",
+         "label": "中文语音",
+         "duration": 4.224396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70080020",
+       "speaker": "阿比",
+       "text": "那我以后再来找它们玩，可以吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=1061633&length=14559",
+         "label": "中文语音",
+         "duration": 3.350667,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70080021",
+       "speaker": "旁白",
+       "text": "一边这样询问着，阿比从草地上站了起来。\n离开兽栏的时候，还摸了摸她身后那只加杜的头。\n…显然，在如何定义食物和朋友这一点上，阿比有自己的想法。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "6a9a6c1dac7b927dcc9dfb815be2ac1cf201474539f29f56966cbe782284e53b"
+  },
+  "optionCount": 7,
+  "lines": [
+   {
+    "id": "70080001",
+    "speaker": "旁白",
+    "text": "那是，阿比刚来夏露露村不久时发生的事情。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080002",
+    "speaker": "旁白",
+    "text": "为了消磨时光，也为了能让她更快地熟悉这个村子。\n就这样带着她一边散步一边介绍村子里的种种…",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080003",
+    "speaker": "旁白",
+    "text": "直到路过兽栏，阿比停下脚步，兴致勃勃地问出那一句——",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080004",
+    "speaker": "阿比",
+    "text": "这些，围栏里面的——可以吃吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_01_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=737207&length=18993",
+      "label": "中文语音",
+      "duration": 4.469208,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080005",
+    "speaker": "阿比",
+    "text": "是午饭？还是晚饭？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "都不行吧！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_008_02_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/74680647f0e897df1d1204adfec0a0d61ef0f5e57a11975627b4ea02faa6aaea?offset=486824&length=12716",
+      "label": "中文语音",
+      "duration": 3.175417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080006",
+    "speaker": "阿比",
+    "text": "啊，现在吃也可以。因为早上的时候，没能吃饱…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_03_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=21167&length=25807",
+      "label": "中文语音",
+      "duration": 6.422979,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080007",
+    "speaker": "阿比",
+    "text": "看着个头很大…肉一定很多。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_04_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=111703&length=17954",
+      "label": "中文语音",
+      "duration": 4.20625,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080008",
+    "speaker": "阿比",
+    "text": "虽然身上厚厚的壳子有点麻烦，但我可以解决。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_05_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=1167696&length=24356",
+      "label": "中文语音",
+      "duration": 5.974167,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080009",
+    "speaker": "阿比",
+    "text": "星临者也要来一份吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_06_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/25610b8e1ba198feef69dfad406de505fbf083a77d7650fee49230af50dabd14?offset=643593&length=12426",
+      "label": "中文语音",
+      "duration": 3.262042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080010",
+    "speaker": "旁白",
+    "text": "阿比的眼中闪烁着亮光，似乎迫不及待要品尝美味。\n身形硕大的加杜们冷汗直流，颤巍巍地挤在角落。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080011",
+    "speaker": "旁白",
+    "text": "奇波的本能让它们不敢靠近这位小巧的「大胃王」。\n但身体里流淌着龙血的女孩对此浑然不觉。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080012",
+    "speaker": "旁白",
+    "text": "这其中只有一个例外——某个勇敢的加杜绕到阿比的身后，试图吸引她的注意…",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080013",
+    "speaker": "阿比",
+    "text": "那么，我开动了——",
+    "options": [
+     {
+      "slot": 0,
+      "text": "等一下！"
+     },
+     {
+      "slot": 1,
+      "text": "这可不能吃啊！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_008_07_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/5a5c82cb175382d696c60c988fc0bf641a15c63d45678ac1d88bd7e390dfab53?offset=843594&length=9094",
+      "label": "中文语音",
+      "duration": 2.142354,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080014",
+    "speaker": "阿比",
+    "text": "「是村民们饲养用于驮运的，不能吃」…？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_08_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/557f128b2f70f6e4043500eb2d14f3841a67d08d0ca2417474c8d35ac2c989ea?offset=871313&length=25412",
+      "label": "中文语音",
+      "duration": 6.585313,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080015",
+    "speaker": "阿比",
+    "text": "唔，我明白了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_09_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/b61e27bc7f37843d977694e9f8858f8061b0ab155dab5397c5d7c4462e280c0f?offset=1211873&length=13471",
+      "label": "中文语音",
+      "duration": 3.441417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080016",
+    "speaker": "旁白",
+    "text": "看来之后有必要向阿比说明一下，什么是「可以吃的」，什么是「不可以吃的」了…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你刚刚说早上没吃饱…"
+     },
+     {
+      "slot": 1,
+      "text": "是已经感觉饿了吗？"
+     }
+    ],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70080017",
+    "speaker": "阿比",
+    "text": "嗯…村里的大家都很好，给了我很多的水果和烤鱼。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_10_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/1b625ae59b1e05f8c18562c390c8019b486e626f3f89884a72bb082cff628519?offset=494198&length=31513",
+      "label": "中文语音",
+      "duration": 7.614292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080018",
+    "speaker": "阿比",
+    "text": "可是吃不到大块的肉，就没办法填饱肚子。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "想不想吃烤肉？"
+     },
+     {
+      "slot": 1,
+      "text": "我带你去吃肉吧！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_008_11_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/1b4e2511d140585f15c03b43e796d9609f72c2ddd63a2baa40d40e90ed6ca0c2?offset=933335&length=27774",
+      "label": "中文语音",
+      "duration": 6.901438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080019",
+    "speaker": "阿比",
+    "text": "好！要和星临者一起吃大块烤肉！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_12_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=1172308&length=19305",
+      "label": "中文语音",
+      "duration": 4.224396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080020",
+    "speaker": "阿比",
+    "text": "那我以后再来找它们玩，可以吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_008_13_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=1061633&length=14559",
+      "label": "中文语音",
+      "duration": 3.350667,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70080021",
+    "speaker": "旁白",
+    "text": "一边这样询问着，阿比从草地上站了起来。\n离开兽栏的时候，还摸了摸她身后那只加杜的头。\n…显然，在如何定义食物和朋友这一点上，阿比有自己的想法。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10008",
+   "storyId": "700800",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "阿比-可以吃吗",
+   "href": "/reading/9000003"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "破坏"
+  ],
+  "属性": [
+   "破韧值"
+  ]
+ }
+}

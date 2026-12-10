@@ -1,0 +1,2269 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10154",
+ "uid": "soulessence:10154",
+ "title": "月下秘仪",
+ "subtitle": "猛攻 · 5星",
+ "summary": "无论深陷于何等的黑暗中，也能重新令其焕发光彩，照亮世间一切无形之影—— 少女独一无二的魔法，只在此刻向你展现。",
+ "body": "无论深陷于何等的黑暗中，也能重新令其焕发光彩，照亮世间一切无形之影——\n少女独一无二的魔法，只在此刻向你展现。",
+ "category": "猛攻",
+ "tags": [
+  "5星",
+  "猛攻"
+ ],
+ "image": {
+  "url": "/api/media/v1/5f8d8ebbc3598b2c3241441936c3901d4e0936b8fd42a0b09167ad0563b1c913",
+  "alt": "月下秘仪 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "猛攻"
+  },
+  {
+   "label": "属性",
+   "value": "暴击伤害"
+  },
+  {
+   "label": "基础生命",
+   "value": "430"
+  },
+  {
+   "label": "基础攻击",
+   "value": "78"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "暴击伤害",
+   "value": "7.5%"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2960"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "534"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "80暴击伤害",
+   "value": "41.5%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10154",
+  "primaryId": "10154"
+ },
+ "soulCover": {
+  "sha256": "5f8d8ebbc3598b2c3241441936c3901d4e0936b8fd42a0b09167ad0563b1c913",
+  "sourceHandle": "native:2302423:soulessence:10154:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "d3864c24b5c82e8e8ec6f7d0eeb64c648b49133bdb79ea189317123c2c7806a6",
+  "viewportSource": "CubismModelAdaption:parent-height",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10154",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     78,
+     83,
+     89,
+     95,
+     101,
+     107,
+     112,
+     118,
+     124,
+     130,
+     135,
+     141,
+     147,
+     153,
+     159,
+     164,
+     170,
+     176,
+     182,
+     187,
+     193,
+     199,
+     205,
+     211,
+     216,
+     222,
+     228,
+     234,
+     239,
+     245,
+     251,
+     257,
+     263,
+     268,
+     274,
+     280,
+     286,
+     292,
+     297,
+     303,
+     309,
+     315,
+     320,
+     326,
+     332,
+     338,
+     344,
+     349,
+     355,
+     361,
+     367,
+     372,
+     378,
+     384,
+     390,
+     396,
+     401,
+     407,
+     413,
+     419,
+     425,
+     430,
+     436,
+     442,
+     448,
+     453,
+     459,
+     465,
+     471,
+     477,
+     482,
+     488,
+     494,
+     500,
+     505,
+     511,
+     517,
+     523,
+     529,
+     534,
+     540,
+     546,
+     552,
+     557,
+     563,
+     569,
+     575,
+     581,
+     586,
+     592,
+     598,
+     604,
+     610,
+     615,
+     621,
+     627,
+     633,
+     638,
+     644,
+     650
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     430,
+     462,
+     494,
+     526,
+     558,
+     590,
+     622,
+     654,
+     686,
+     718,
+     750,
+     782,
+     814,
+     846,
+     878,
+     910,
+     942,
+     974,
+     1006,
+     1038,
+     1070,
+     1102,
+     1134,
+     1166,
+     1198,
+     1230,
+     1262,
+     1294,
+     1326,
+     1358,
+     1391,
+     1423,
+     1455,
+     1487,
+     1519,
+     1551,
+     1583,
+     1615,
+     1647,
+     1679,
+     1711,
+     1743,
+     1775,
+     1807,
+     1839,
+     1871,
+     1903,
+     1935,
+     1967,
+     1999,
+     2031,
+     2063,
+     2095,
+     2127,
+     2159,
+     2191,
+     2223,
+     2255,
+     2287,
+     2319,
+     2351,
+     2383,
+     2415,
+     2447,
+     2479,
+     2511,
+     2543,
+     2575,
+     2607,
+     2639,
+     2671,
+     2703,
+     2735,
+     2767,
+     2799,
+     2831,
+     2864,
+     2896,
+     2928,
+     2960,
+     2992,
+     3024,
+     3056,
+     3088,
+     3120,
+     3152,
+     3184,
+     3216,
+     3248,
+     3280,
+     3312,
+     3344,
+     3376,
+     3408,
+     3440,
+     3472,
+     3504,
+     3536,
+     3568,
+     3600
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "8",
+    "name": "暴击伤害",
+    "isRatio": true,
+    "values": [
+     750,
+     750,
+     750,
+     750,
+     963,
+     963,
+     963,
+     963,
+     963,
+     1175,
+     1175,
+     1175,
+     1175,
+     1175,
+     1388,
+     1388,
+     1388,
+     1388,
+     1388,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1813,
+     1813,
+     1813,
+     1813,
+     1813,
+     2025,
+     2025,
+     2025,
+     2025,
+     2025,
+     2238,
+     2238,
+     2238,
+     2238,
+     2238,
+     2450,
+     2450,
+     2450,
+     2450,
+     2450,
+     2663,
+     2663,
+     2663,
+     2663,
+     2663,
+     2875,
+     2875,
+     2875,
+     2875,
+     2875,
+     3088,
+     3088,
+     3088,
+     3088,
+     3088,
+     3300,
+     3300,
+     3300,
+     3300,
+     3300,
+     3513,
+     3513,
+     3513,
+     3513,
+     3513,
+     3725,
+     3725,
+     3725,
+     3725,
+     3725,
+     3938,
+     3938,
+     3938,
+     3938,
+     3938,
+     4150,
+     4150,
+     4150,
+     4150,
+     4150,
+     4363,
+     4363,
+     4363,
+     4363,
+     4363,
+     4575,
+     4575,
+     4575,
+     4575,
+     4575,
+     4788,
+     4788,
+     4788,
+     4788,
+     4788,
+     5000
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900240",
+    "level": 1,
+    "name": "月下秘仪",
+    "description": "携带者消耗火印记时，自身普攻暴击率提高10%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高6%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者消耗火印记时，自身普攻暴击率提高"
+     },
+     {
+      "text": "10%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+     },
+     {
+      "text": "6%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900240",
+    "level": 2,
+    "name": "月下秘仪",
+    "description": "携带者消耗火印记时，自身普攻暴击率提高12.5%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高7.5%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者消耗火印记时，自身普攻暴击率提高"
+     },
+     {
+      "text": "12.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+     },
+     {
+      "text": "7.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900240",
+    "level": 3,
+    "name": "月下秘仪",
+    "description": "携带者消耗火印记时，自身普攻暴击率提高15%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高9%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者消耗火印记时，自身普攻暴击率提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+     },
+     {
+      "text": "9%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900240",
+    "level": 4,
+    "name": "月下秘仪",
+    "description": "携带者消耗火印记时，自身普攻暴击率提高17.5%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高10.5%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者消耗火印记时，自身普攻暴击率提高"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+     },
+     {
+      "text": "10.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900240",
+    "level": 5,
+    "name": "月下秘仪",
+    "description": "携带者消耗火印记时，自身普攻暴击率提高20%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高12%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者消耗火印记时，自身普攻暴击率提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+     },
+     {
+      "text": "12%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "猛攻"
+ },
+ "skills": [
+  {
+   "id": "1900240",
+   "title": "月下秘仪",
+   "body": "携带者消耗火印记时，自身普攻暴击率提高10%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高6%，持续5秒，可叠加5层。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "月下秘仪",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者消耗火印记时，自身普攻暴击率提高10%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高6%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者消耗火印记时，自身普攻暴击率提高"
+      },
+      {
+       "text": "10%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+      },
+      {
+       "text": "6%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者消耗火印记时，自身普攻暴击率提高12.5%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高7.5%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者消耗火印记时，自身普攻暴击率提高"
+      },
+      {
+       "text": "12.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+      },
+      {
+       "text": "7.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者消耗火印记时，自身普攻暴击率提高15%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高9%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者消耗火印记时，自身普攻暴击率提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+      },
+      {
+       "text": "9%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者消耗火印记时，自身普攻暴击率提高17.5%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高10.5%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者消耗火印记时，自身普攻暴击率提高"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+      },
+      {
+       "text": "10.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者消耗火印记时，自身普攻暴击率提高20%，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高12%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者消耗火印记时，自身普攻暴击率提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒。每次施放普攻时，自身普攻的暴击伤害提高"
+      },
+      {
+       "text": "12%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "715400",
+  "title": "月下秘仪",
+  "sourceRowCount": 18,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "18:0",
+   "nodes": {
+    "18:0": {
+     "lines": [
+      {
+       "id": "71540000",
+       "speaker": "红宝石",
+       "text": "见证我独一无二的魔法！\n无论深陷于何等的黑暗中，都能重新令其焕发光彩，照亮世间一切无形之影—",
+       "audio": [
+        {
+         "url": "/api/media/v1/8f26aeee91524727cc04909ff863ba15a819f6ea62eb2df65999f6d9d77fe192?offset=14958&length=39675",
+         "label": "中文语音",
+         "duration": 10.197771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "1:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_103002_154_usm:715400:18",
+       "kind": "video",
+       "url": "/api/video/v1/82e2bad67cd5c7eef3692ee7ec88f2972a4022a663cfdca87c8e4fb30b2d6d88",
+       "posterUrl": "/api/media/v1/351364f4e5be11d76eead29024eaee207adbf04a747b53730bb097d879f8604b",
+       "duration": 16.033,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "715400",
+       "fragmentId": "18",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:82e2bad67cd5c7eef3692ee7ec88f2972a4022a663cfdca87c8e4fb30b2d6d88",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "610607122c0f4084d035e4ed8dc2f1563617b5b76eed8853f21b6e63a467bfec",
+         "ivfSha256": "3e5e0f483edb920dc3fe197e4b5293dbc2d3c4d9bc9bf28324b64c899eb45cfe",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "1:0": {
+     "lines": [
+      {
+       "id": "71540001",
+       "speaker": "红宝石",
+       "text": "「月之秘仪」是也！",
+       "audio": [
+        {
+         "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=408397&length=6368",
+         "label": "中文语音",
+         "duration": 1.527833,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "choices": [
+      {
+       "text": "啊，乌云散开了…",
+       "next": "2:0"
+      },
+      {
+       "text": "天空放晴了。",
+       "next": "2:0"
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71540002",
+       "speaker": "红宝石",
+       "text": "欸，不打算再表现得更加惊讶一点吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/a8356febd09fd84324f93ae22df511fa89c3d386115fa3ceae57951f5004174e?offset=615600&length=13412",
+         "label": "中文语音",
+         "duration": 3.405771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "只是恰好月亮出现吧？",
+       "next": "3:0"
+      },
+      {
+       "text": "更像是自然现象呢…",
+       "next": "3:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "da7cad4c564ffd358a9b1269",
+       "kind": "live2d",
+       "url": "/api/media/v1/181a60cb3ae77e809ec70e305d9b61790784a3bcf6d71d564d7206f79f908be2",
+       "posterUrl": "/api/media/v1/4a272ae6b62f685e999edde63cf561a07ae9e878d640e19b66dbfe62045c3587",
+       "duration": 5.016666666666667,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "confuse_start",
+        "loop_confuse"
+       ],
+       "storyId": "715400",
+       "fragmentId": "2",
+       "visualKey": "live2d:l2d_103002_154",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71540003",
+       "speaker": "红宝石",
+       "text": "真是个坏心眼的人呢，故意在这种时候说一些不浪漫的话。\n那…这样如何？",
+       "audio": [
+        {
+         "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=403034&length=36256",
+         "label": "中文语音",
+         "duration": 9.652854,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71540004",
+       "speaker": "红宝石",
+       "text": "沉眠着奇异力量的眼眸啊，回应我的愿望吧！",
+       "audio": [
+        {
+         "url": "/api/media/v1/81c7e4303165ef6c511e3099dcdb1af5249dd4622bfa8727c59d8ce3ede42f6c?offset=413343&length=17890",
+         "label": "中文语音",
+         "duration": 4.451271,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "眼睛的颜色…？！",
+       "next": "5:0"
+      },
+      {
+       "text": "是怎么办到的？！",
+       "next": "5:0"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71540005",
+       "speaker": "红宝石",
+       "text": "嘿嘿~这也是魔法的一部分，作为绝对的机密，暂时还不能透露。",
+       "audio": [
+        {
+         "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=81904&length=29364",
+         "label": "中文语音",
+         "duration": 7.791375,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71540006",
+       "speaker": "红宝石",
+       "text": "感兴趣的话，就自己主动来探索吧？毕竟，你也是身怀奇迹和魔法之人。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6a2727798ee8eff6977b132bef36d628a968da4c400e1d3d4991ef9e42e08504?offset=550964&length=26697",
+         "label": "中文语音",
+         "duration": 6.951854,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "choices": [
+      {
+       "text": "虽然总被这么说…",
+       "next": "7:0"
+      },
+      {
+       "text": "我只是普通地生活着…",
+       "next": "7:0"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71540007",
+       "speaker": "红宝石",
+       "text": "我的「魔眼」可不会骗人。",
+       "audio": [
+        {
+         "url": "/api/media/v1/89008d2f341e4fc1fd068616b4b5878ee1ab76c9d4691e87a006e0650a02ce81?offset=482262&length=7558",
+         "label": "中文语音",
+         "duration": 1.815083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71540008",
+       "speaker": "红宝石",
+       "text": "你身上所迸发出的光彩，比高空中的月亮还要夺目。",
+       "audio": [
+        {
+         "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=272970&length=17316",
+         "label": "中文语音",
+         "duration": 4.205958,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71540009",
+       "speaker": "红宝石",
+       "text": "我已经完全被你所吸引了！",
+       "audio": [
+        {
+         "url": "/api/media/v1/5bfacd2b3d65702f7bf39ec3145b1662749de8ef7c03b3005e6396b831567251?offset=67151&length=7723",
+         "label": "中文语音",
+         "duration": 1.821813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71540010",
+       "speaker": "红宝石",
+       "text": "哼哼，这肯定也是魔法的一环吧！就像月亮从黑暗中出现…",
+       "audio": [
+        {
+         "url": "/api/media/v1/ab6d337e11cb9a7f8ed7f483c863e10119f261fd47e7b65e1b931c514661333c?offset=710687&length=25428",
+         "label": "中文语音",
+         "duration": 6.444396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71540011",
+       "speaker": "红宝石",
+       "text": "就像你从天空之外来到了我的身边。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f51b395245951ed8c831fab85d1a7b3df8cb56ad6da560af3ba2e756894b035b?offset=748151&length=12040",
+         "label": "中文语音",
+         "duration": 2.920333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71540012",
+       "speaker": "红宝石",
+       "text": "在一切的神秘被解明之前，为了紧紧抓住你的视线。",
+       "audio": [
+        {
+         "url": "/api/media/v1/aed99a0589a362fd578d7ecd4d6a1308d799711dc4d24be95b53876f8101708c?offset=771816&length=17398",
+         "label": "中文语音",
+         "duration": 4.223583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71540013",
+       "speaker": "红宝石",
+       "text": "我将创造更多、更盛大、更令人为之惊叹的魔法。",
+       "audio": [
+        {
+         "url": "/api/media/v1/0179479daa76012fe914a0e6e4efa571accfc4bab25c773b719d33936604452e?offset=407121&length=19633",
+         "label": "中文语音",
+         "duration": 4.82975,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0",
+     "choices": [
+      {
+       "text": "我不会移开目光的。",
+       "next": "14:0"
+      },
+      {
+       "text": "我会一直注视着的。",
+       "next": "14:0"
+      }
+     ]
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "71540014",
+       "speaker": "红宝石",
+       "text": "那么，「契约」在此成立。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=527587&length=11753",
+         "label": "中文语音",
+         "duration": 2.882958,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0",
+     "visuals": [
+      {
+       "id": "c7822d98ad74dc8ce36992f1",
+       "kind": "live2d",
+       "url": "/api/media/v1/8dcc9f4e3ec5202ae5c6cfee1b250adfdcd04d4da41b698952465f5c41248b4d",
+       "posterUrl": "/api/media/v1/4a272ae6b62f685e999edde63cf561a07ae9e878d640e19b66dbfe62045c3587",
+       "duration": 4.767000198364258,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action1_start"
+       ],
+       "storyId": "715400",
+       "fragmentId": "14",
+       "visualKey": "live2d:l2d_103002_154",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "71540015",
+       "speaker": "红宝石",
+       "text": "你的誓言，已经被我施加了名为「永恒」的约束。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6a2727798ee8eff6977b132bef36d628a968da4c400e1d3d4991ef9e42e08504?offset=0&length=15053",
+         "label": "中文语音",
+         "duration": 3.743229,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "71540016",
+       "speaker": "红宝石",
+       "text": "绝无反悔的余地了哦！",
+       "audio": [
+        {
+         "url": "/api/media/v1/4db68bfda87a01d826da2e3665bda9247a606c2a48549939b674db61e17c8152?offset=700340&length=7122",
+         "label": "中文语音",
+         "duration": 1.797479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "71540017",
+       "speaker": "旁白",
+       "text": "乌云散去，夜空明朗。\n少女双手合拢，置于胸前，犹如祷告。\n然而即便没有魔法加持，这份「契约」也不会失效。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "479a548ac87c3b579cb6f9b524abf5dab1bdaf8207f31070630f6a708da3a5d8"
+  },
+  "optionCount": 10,
+  "lines": [
+   {
+    "id": "71540000",
+    "speaker": "红宝石",
+    "text": "见证我独一无二的魔法！\n无论深陷于何等的黑暗中，都能重新令其焕发光彩，照亮世间一切无形之影—",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_01_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/8f26aeee91524727cc04909ff863ba15a819f6ea62eb2df65999f6d9d77fe192?offset=14958&length=39675",
+      "label": "中文语音",
+      "duration": 10.197771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540001",
+    "speaker": "红宝石",
+    "text": "「月之秘仪」是也！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "啊，乌云散开了…"
+     },
+     {
+      "slot": 1,
+      "text": "天空放晴了。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_154_02_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=408397&length=6368",
+      "label": "中文语音",
+      "duration": 1.527833,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540002",
+    "speaker": "红宝石",
+    "text": "欸，不打算再表现得更加惊讶一点吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "只是恰好月亮出现吧？"
+     },
+     {
+      "slot": 1,
+      "text": "更像是自然现象呢…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_154_03_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/a8356febd09fd84324f93ae22df511fa89c3d386115fa3ceae57951f5004174e?offset=615600&length=13412",
+      "label": "中文语音",
+      "duration": 3.405771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540003",
+    "speaker": "红宝石",
+    "text": "真是个坏心眼的人呢，故意在这种时候说一些不浪漫的话。\n那…这样如何？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_04_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=403034&length=36256",
+      "label": "中文语音",
+      "duration": 9.652854,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540004",
+    "speaker": "红宝石",
+    "text": "沉眠着奇异力量的眼眸啊，回应我的愿望吧！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "眼睛的颜色…？！"
+     },
+     {
+      "slot": 1,
+      "text": "是怎么办到的？！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_154_05_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/81c7e4303165ef6c511e3099dcdb1af5249dd4622bfa8727c59d8ce3ede42f6c?offset=413343&length=17890",
+      "label": "中文语音",
+      "duration": 4.451271,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540005",
+    "speaker": "红宝石",
+    "text": "嘿嘿~这也是魔法的一部分，作为绝对的机密，暂时还不能透露。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_06_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=81904&length=29364",
+      "label": "中文语音",
+      "duration": 7.791375,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540006",
+    "speaker": "红宝石",
+    "text": "感兴趣的话，就自己主动来探索吧？毕竟，你也是身怀奇迹和魔法之人。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "虽然总被这么说…"
+     },
+     {
+      "slot": 1,
+      "text": "我只是普通地生活着…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_154_07_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/6a2727798ee8eff6977b132bef36d628a968da4c400e1d3d4991ef9e42e08504?offset=550964&length=26697",
+      "label": "中文语音",
+      "duration": 6.951854,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540007",
+    "speaker": "红宝石",
+    "text": "我的「魔眼」可不会骗人。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_08_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/89008d2f341e4fc1fd068616b4b5878ee1ab76c9d4691e87a006e0650a02ce81?offset=482262&length=7558",
+      "label": "中文语音",
+      "duration": 1.815083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540008",
+    "speaker": "红宝石",
+    "text": "你身上所迸发出的光彩，比高空中的月亮还要夺目。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_09_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=272970&length=17316",
+      "label": "中文语音",
+      "duration": 4.205958,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540009",
+    "speaker": "红宝石",
+    "text": "我已经完全被你所吸引了！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_10_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/5bfacd2b3d65702f7bf39ec3145b1662749de8ef7c03b3005e6396b831567251?offset=67151&length=7723",
+      "label": "中文语音",
+      "duration": 1.821813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540010",
+    "speaker": "红宝石",
+    "text": "哼哼，这肯定也是魔法的一环吧！就像月亮从黑暗中出现…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_11_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/ab6d337e11cb9a7f8ed7f483c863e10119f261fd47e7b65e1b931c514661333c?offset=710687&length=25428",
+      "label": "中文语音",
+      "duration": 6.444396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540011",
+    "speaker": "红宝石",
+    "text": "就像你从天空之外来到了我的身边。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_12_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/f51b395245951ed8c831fab85d1a7b3df8cb56ad6da560af3ba2e756894b035b?offset=748151&length=12040",
+      "label": "中文语音",
+      "duration": 2.920333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540012",
+    "speaker": "红宝石",
+    "text": "在一切的神秘被解明之前，为了紧紧抓住你的视线。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_13_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/aed99a0589a362fd578d7ecd4d6a1308d799711dc4d24be95b53876f8101708c?offset=771816&length=17398",
+      "label": "中文语音",
+      "duration": 4.223583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540013",
+    "speaker": "红宝石",
+    "text": "我将创造更多、更盛大、更令人为之惊叹的魔法。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我不会移开目光的。"
+     },
+     {
+      "slot": 1,
+      "text": "我会一直注视着的。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_154_14_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/0179479daa76012fe914a0e6e4efa571accfc4bab25c773b719d33936604452e?offset=407121&length=19633",
+      "label": "中文语音",
+      "duration": 4.82975,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540014",
+    "speaker": "红宝石",
+    "text": "那么，「契约」在此成立。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_15_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=527587&length=11753",
+      "label": "中文语音",
+      "duration": 2.882958,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540015",
+    "speaker": "红宝石",
+    "text": "你的誓言，已经被我施加了名为「永恒」的约束。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_16_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/6a2727798ee8eff6977b132bef36d628a968da4c400e1d3d4991ef9e42e08504?offset=0&length=15053",
+      "label": "中文语音",
+      "duration": 3.743229,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540016",
+    "speaker": "红宝石",
+    "text": "绝无反悔的余地了哦！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_154_17_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/4db68bfda87a01d826da2e3665bda9247a606c2a48549939b674db61e17c8152?offset=700340&length=7122",
+      "label": "中文语音",
+      "duration": 1.797479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71540017",
+    "speaker": "旁白",
+    "text": "乌云散去，夜空明朗。\n少女双手合拢，置于胸前，犹如祷告。\n然而即便没有魔法加持，这份「契约」也不会失效。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10154",
+   "storyId": "715400",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "红宝石-月下秘仪",
+   "href": "/reading/9000026"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "猛攻"
+  ],
+  "属性": [
+   "暴击伤害"
+  ]
+ }
+}

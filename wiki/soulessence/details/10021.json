@@ -1,0 +1,2245 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10021",
+ "uid": "soulessence:10021",
+ "title": "修行中",
+ "subtitle": "爆发 · 5星",
+ "summary": "晨光洒落竹林，佩佩早起修行。 身微未改侠肠，拳脚疾如风轻。",
+ "body": "晨光洒落竹林，佩佩早起修行。\n身微未改侠肠，拳脚疾如风轻。",
+ "category": "爆发",
+ "tags": [
+  "5星",
+  "爆发"
+ ],
+ "image": {
+  "url": "/api/media/v1/2e87834b225463e3e6c6b67d728a25737d2778322dead17a4b7b1d013a63faaf",
+  "alt": "修行中 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "爆发"
+  },
+  {
+   "label": "属性",
+   "value": "暴击伤害"
+  },
+  {
+   "label": "基础生命",
+   "value": "417"
+  },
+  {
+   "label": "基础攻击",
+   "value": "78"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "19"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2871"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "534"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "132"
+  },
+  {
+   "label": "暴击伤害",
+   "value": "7.5%"
+  },
+  {
+   "label": "80暴击伤害",
+   "value": "41.5%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10021",
+  "primaryId": "10021"
+ },
+ "soulCover": {
+  "sha256": "2e87834b225463e3e6c6b67d728a25737d2778322dead17a4b7b1d013a63faaf",
+  "sourceHandle": "native:2302423:soulessence:10021:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "63e3c8f2502b40e804ec1ae3ae7a7d2e9363ee74cd79b99e84d824978014f9e2",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10021",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     78,
+     83,
+     89,
+     95,
+     101,
+     107,
+     112,
+     118,
+     124,
+     130,
+     135,
+     141,
+     147,
+     153,
+     159,
+     164,
+     170,
+     176,
+     182,
+     187,
+     193,
+     199,
+     205,
+     211,
+     216,
+     222,
+     228,
+     234,
+     239,
+     245,
+     251,
+     257,
+     263,
+     268,
+     274,
+     280,
+     286,
+     292,
+     297,
+     303,
+     309,
+     315,
+     320,
+     326,
+     332,
+     338,
+     344,
+     349,
+     355,
+     361,
+     367,
+     372,
+     378,
+     384,
+     390,
+     396,
+     401,
+     407,
+     413,
+     419,
+     425,
+     430,
+     436,
+     442,
+     448,
+     453,
+     459,
+     465,
+     471,
+     477,
+     482,
+     488,
+     494,
+     500,
+     505,
+     511,
+     517,
+     523,
+     529,
+     534,
+     540,
+     546,
+     552,
+     557,
+     563,
+     569,
+     575,
+     581,
+     586,
+     592,
+     598,
+     604,
+     610,
+     615,
+     621,
+     627,
+     633,
+     638,
+     644,
+     650
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     19,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     29,
+     30,
+     32,
+     33,
+     35,
+     36,
+     38,
+     39,
+     40,
+     42,
+     43,
+     45,
+     46,
+     48,
+     49,
+     50,
+     52,
+     53,
+     55,
+     56,
+     58,
+     59,
+     60,
+     62,
+     63,
+     65,
+     66,
+     67,
+     69,
+     70,
+     72,
+     73,
+     75,
+     76,
+     77,
+     79,
+     80,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     92,
+     93,
+     95,
+     96,
+     97,
+     99,
+     100,
+     102,
+     103,
+     104,
+     106,
+     107,
+     109,
+     110,
+     112,
+     113,
+     114,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     129,
+     130,
+     132,
+     133,
+     134,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     146,
+     147,
+     149,
+     150,
+     151,
+     153,
+     154,
+     156,
+     157,
+     159,
+     160
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     417,
+     448,
+     479,
+     510,
+     541,
+     572,
+     603,
+     634,
+     665,
+     697,
+     728,
+     759,
+     790,
+     821,
+     852,
+     883,
+     914,
+     945,
+     976,
+     1007,
+     1038,
+     1069,
+     1100,
+     1131,
+     1162,
+     1193,
+     1225,
+     1256,
+     1287,
+     1318,
+     1349,
+     1380,
+     1411,
+     1442,
+     1473,
+     1504,
+     1535,
+     1566,
+     1597,
+     1628,
+     1659,
+     1690,
+     1722,
+     1753,
+     1784,
+     1815,
+     1846,
+     1877,
+     1908,
+     1939,
+     1970,
+     2001,
+     2032,
+     2063,
+     2094,
+     2125,
+     2156,
+     2187,
+     2218,
+     2250,
+     2281,
+     2312,
+     2343,
+     2374,
+     2405,
+     2436,
+     2467,
+     2498,
+     2529,
+     2560,
+     2591,
+     2622,
+     2653,
+     2684,
+     2715,
+     2747,
+     2778,
+     2809,
+     2840,
+     2871,
+     2902,
+     2933,
+     2964,
+     2995,
+     3026,
+     3057,
+     3088,
+     3119,
+     3150,
+     3181,
+     3212,
+     3244,
+     3275,
+     3306,
+     3337,
+     3368,
+     3399,
+     3430,
+     3461,
+     3492
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "8",
+    "name": "暴击伤害",
+    "isRatio": true,
+    "values": [
+     750,
+     750,
+     750,
+     750,
+     963,
+     963,
+     963,
+     963,
+     963,
+     1175,
+     1175,
+     1175,
+     1175,
+     1175,
+     1388,
+     1388,
+     1388,
+     1388,
+     1388,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1813,
+     1813,
+     1813,
+     1813,
+     1813,
+     2025,
+     2025,
+     2025,
+     2025,
+     2025,
+     2238,
+     2238,
+     2238,
+     2238,
+     2238,
+     2450,
+     2450,
+     2450,
+     2450,
+     2450,
+     2663,
+     2663,
+     2663,
+     2663,
+     2663,
+     2875,
+     2875,
+     2875,
+     2875,
+     2875,
+     3088,
+     3088,
+     3088,
+     3088,
+     3088,
+     3300,
+     3300,
+     3300,
+     3300,
+     3300,
+     3513,
+     3513,
+     3513,
+     3513,
+     3513,
+     3725,
+     3725,
+     3725,
+     3725,
+     3725,
+     3938,
+     3938,
+     3938,
+     3938,
+     3938,
+     4150,
+     4150,
+     4150,
+     4150,
+     4150,
+     4363,
+     4363,
+     4363,
+     4363,
+     4363,
+     4575,
+     4575,
+     4575,
+     4575,
+     4575,
+     4788,
+     4788,
+     4788,
+     4788,
+     4788,
+     5000
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1901010",
+    "level": 1,
+    "name": "修行中",
+    "description": "携带者造成地属性伤害后，自身光属性伤害提高25%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高20%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+     },
+     {
+      "text": "25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1901010",
+    "level": 2,
+    "name": "修行中",
+    "description": "携带者造成地属性伤害后，自身光属性伤害提高31.25%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高25%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+     },
+     {
+      "text": "31.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+     },
+     {
+      "text": "25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1901010",
+    "level": 3,
+    "name": "修行中",
+    "description": "携带者造成地属性伤害后，自身光属性伤害提高37.5%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高30%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+     },
+     {
+      "text": "37.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+     },
+     {
+      "text": "30%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1901010",
+    "level": 4,
+    "name": "修行中",
+    "description": "携带者造成地属性伤害后，自身光属性伤害提高43.75%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高35%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+     },
+     {
+      "text": "43.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+     },
+     {
+      "text": "35%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1901010",
+    "level": 5,
+    "name": "修行中",
+    "description": "携带者造成地属性伤害后，自身光属性伤害提高50%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高40%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+     },
+     {
+      "text": "50%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+     },
+     {
+      "text": "40%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "爆发"
+ },
+ "skills": [
+  {
+   "id": "1901010",
+   "title": "修行中",
+   "body": "携带者造成地属性伤害后，自身光属性伤害提高25%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高20%，持续5秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "修行中",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者造成地属性伤害后，自身光属性伤害提高25%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高20%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+      },
+      {
+       "text": "25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者造成地属性伤害后，自身光属性伤害提高31.25%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高25%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+      },
+      {
+       "text": "31.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+      },
+      {
+       "text": "25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者造成地属性伤害后，自身光属性伤害提高37.5%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高30%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+      },
+      {
+       "text": "37.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+      },
+      {
+       "text": "30%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者造成地属性伤害后，自身光属性伤害提高43.75%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高35%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+      },
+      {
+       "text": "43.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+      },
+      {
+       "text": "35%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者造成地属性伤害后，自身光属性伤害提高50%，持续5秒。携带者造成光属性伤害后，自身重击伤害提高40%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成地属性伤害后，自身光属性伤害提高"
+      },
+      {
+       "text": "50%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。携带者造成光属性伤害后，自身重击伤害提高"
+      },
+      {
+       "text": "40%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "702100",
+  "title": "修行中",
+  "sourceRowCount": 18,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "19:0",
+   "nodes": {
+    "19:0": {
+     "lines": [],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_101008_021_usm:702100:19",
+       "kind": "video",
+       "url": "/api/video/v1/2b19f024858a9550a9a0face2b611e121111cd527faf4c83b4701a10b2890282",
+       "posterUrl": "/api/media/v1/1964e665ed63f36f6dcd5d49943176ee0e17c24378ee7361d7c2692c7adae540",
+       "duration": 7.333,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "702100",
+       "fragmentId": "19",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:2b19f024858a9550a9a0face2b611e121111cd527faf4c83b4701a10b2890282",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "970234e0a9af72160cf12a5d687ac187507c2c604c88922ca418ffb1878e4c14",
+         "ivfSha256": "8465198bcc62fbc859cf35126d748731c6f2e0e45d9edc1e9cdddf1e24ea1221",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70210002",
+       "speaker": "佩佩",
+       "text": "呼…充分，锻炼过了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=261365&length=14918",
+         "label": "中文语音",
+         "duration": 3.400396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "佩佩在练功吗？",
+       "next": "3:0"
+      },
+      {
+       "text": "没有打扰你吧。",
+       "next": "3:0"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70210003",
+       "speaker": "佩佩",
+       "text": "啊，是星临者，早上好。",
+       "audio": [
+        {
+         "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=867715&length=13801",
+         "label": "中文语音",
+         "duration": 3.42125,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70210004",
+       "speaker": "佩佩",
+       "text": "佩佩，刚刚在苦战。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4777050c3b2edba3bff1f5b073ffba86155b1d7d5653270de5553fa602da68d0?offset=77948&length=10003",
+         "label": "中文语音",
+         "duration": 2.231042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70210005",
+       "speaker": "佩佩",
+       "text": "竹筒猫机关娃娃，好强…",
+       "audio": [
+        {
+         "url": "/api/media/v1/82660b5ec6e679c15a877e54781798c4854ec94a105348e7665ab7a3a772b355?offset=602563&length=13339",
+         "label": "中文语音",
+         "duration": 2.706958,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70210006",
+       "speaker": "佩佩",
+       "text": "要是佩佩再厉害一点就好了，呼。",
+       "audio": [
+        {
+         "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=23579&length=16824",
+         "label": "中文语音",
+         "duration": 4.055917,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "choices": [
+      {
+       "text": "佩佩能坚持练功就很厉害。",
+       "next": "7:0"
+      },
+      {
+       "text": "嘿！哈！呼！的招式很帅气。",
+       "next": "7:0"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70210007",
+       "speaker": "佩佩",
+       "text": "…欸欸欸，星临者刚刚都看到了吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/8cac06bc7a86642c649bd94b0f6a6a43ab06231344af164fa3ab2c231cc32bc9?offset=853065&length=18113",
+         "label": "中文语音",
+         "duration": 3.988146,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "visuals": [
+      {
+       "id": "eb6bd6a81e1d7582ad7c8ac7",
+       "kind": "spine",
+       "url": "/api/media/v1/8281fc184d2c6c3d5b9b3c1f9f0252e2ef34780797659f4041d6ff29d3440bbd",
+       "posterUrl": "/api/media/v1/aa6441444be8615808d2a205a5c57cbf54bb4a75e132a30f6a658e44fcd5c062",
+       "duration": 6.000000476837158,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_shy"
+       ],
+       "storyId": "702100",
+       "fragmentId": "7",
+       "visualKey": "spine:spi_101008_021_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70210008",
+       "speaker": "佩佩",
+       "text": "那、那个，谢谢你的鼓励！",
+       "audio": [
+        {
+         "url": "/api/media/v1/5a5c82cb175382d696c60c988fc0bf641a15c63d45678ac1d88bd7e390dfab53?offset=792405&length=13740",
+         "label": "中文语音",
+         "duration": 3.487396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "visuals": [
+      {
+       "id": "a821650193e15783d0e7aa02",
+       "kind": "spine",
+       "url": "/api/media/v1/9f5fa9dd1fb9d31999ac2e6e0f5cfb2b98ff672eeafe3ffaa6dc44531813cfce",
+       "posterUrl": "/api/media/v1/9b8cf9dd245d4804aba873e2d1db4c207f141225fb3b996141b6d170844b0d90",
+       "duration": 6.000000476837158,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_happy"
+       ],
+       "storyId": "702100",
+       "fragmentId": "8",
+       "visualKey": "spine:spi_101008_021_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70210009",
+       "speaker": "佩佩",
+       "text": "虽然还需要很多很多练习——",
+       "audio": [
+        {
+         "url": "/api/media/v1/039dd3953ac6b0b552694be3c1275cb4e656c4a1859d0d3f432ecdc4d74d5c0f?offset=799176&length=12062",
+         "label": "中文语音",
+         "duration": 2.979729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70210010",
+       "speaker": "佩佩",
+       "text": "但只要坚持下去，总有一天，佩佩会变成真的「大侠」！",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ef0a64ad520bd477aefbe078bc7ff825c5b3982cb665a90337ccf1dba05bfc5?offset=203651&length=19951",
+         "label": "中文语音",
+         "duration": 4.453417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70210011",
+       "speaker": "佩佩",
+       "text": "（咕噜…）",
+       "audioNote": "此句音频尚未匹配，保留原生对白。"
+      }
+     ],
+     "next": "12:0",
+     "visuals": [
+      {
+       "id": "1e542e3473dbb046bdc66a57",
+       "kind": "spine",
+       "url": "/api/media/v1/32f2e5f2caa5540d6646a410f56bb582f3ef154ba41c311e831cbfa90b7531ad",
+       "posterUrl": "/api/media/v1/2b8542b4572979e3d2efa677b857d8d1da235a05941b5ba53dc3e1f1b69b9c62",
+       "duration": 12.000000953674316,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action3_action",
+        "action3_loop"
+       ],
+       "storyId": "702100",
+       "fragmentId": "11",
+       "visualKey": "spine:spi_101008_021_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70210012",
+       "speaker": "佩佩",
+       "text": "欸…欸？！对、对不起！肚子咕咕叫了…",
+       "audio": [
+        {
+         "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=202709&length=21828",
+         "label": "中文语音",
+         "duration": 5.104083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0",
+     "choices": [
+      {
+       "text": "当大侠也要先填饱肚子。",
+       "next": "13:0"
+      },
+      {
+       "text": "难道是竹宝的肚子在叫？",
+       "next": "13:0"
+      }
+     ]
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70210013",
+       "speaker": "佩佩",
+       "text": "呜…星临者，谢谢你关心佩佩…",
+       "audio": [
+        {
+         "url": "/api/media/v1/1467d2ee76eeea40efa35d994b0528144fa9df170dcf522d3f4a80cacfa3ea60?offset=960300&length=17063",
+         "label": "中文语音",
+         "duration": 4.286438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70210014",
+       "speaker": "佩佩",
+       "text": "没关系，佩佩已经重新打起精神了！",
+       "audio": [
+        {
+         "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=599972&length=12487",
+         "label": "中文语音",
+         "duration": 3.068021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0",
+     "visuals": [
+      {
+       "id": "7a07b9be6111d811caa1c701",
+       "kind": "spine",
+       "url": "/api/media/v1/e5b1bebc1db6f2bb31894fb9ed5a2c4277fff3d7201a6ca8034920a522d26b7c",
+       "posterUrl": "/api/media/v1/883364f0ef75c42d67b289780f01874a42d73a8c7730f9ef3b753acc22d0fc9a",
+       "duration": 6.000000476837158,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_happy"
+       ],
+       "storyId": "702100",
+       "fragmentId": "14",
+       "visualKey": "spine:spi_101008_021_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70210015",
+       "speaker": "佩佩",
+       "text": "下一次，一定会让你看到我的进步的！",
+       "audio": [
+        {
+         "url": "/api/media/v1/039dd3953ac6b0b552694be3c1275cb4e656c4a1859d0d3f432ecdc4d74d5c0f?offset=259254&length=13174",
+         "label": "中文语音",
+         "duration": 2.9805,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70210016",
+       "speaker": "佩佩",
+       "text": "啊，早饭时间快到了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=1011270&length=8204",
+         "label": "中文语音",
+         "duration": 2.127063,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70210017",
+       "speaker": "佩佩",
+       "text": "今天是，好吃的——包子！",
+       "audio": [
+        {
+         "url": "/api/media/v1/a015316e9f7fb75c794392495d447cdc6026c8d8e0619b3013c1fae3c01fc24a?offset=88444&length=13391",
+         "label": "中文语音",
+         "duration": 2.840292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70210018",
+       "speaker": "旁白",
+       "text": "想必辛苦修行后的早餐，一定非常美味吧！",
+       "audioNote": "此句音频尚未匹配，保留原生对白。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "4baeee6eb15a6151585e3bc1e059f79abe101e5003db991b49b1fb782ac2586a"
+  },
+  "optionCount": 6,
+  "lines": [
+   {
+    "id": "70210001",
+    "speaker": "佩佩",
+    "text": "嘿！哈！呼！嚯！呀——",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_01_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=247611&length=10151",
+      "label": "中文语音",
+      "duration": 2.524729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210002",
+    "speaker": "佩佩",
+    "text": "呼…充分，锻炼过了。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "佩佩在练功吗？"
+     },
+     {
+      "slot": 1,
+      "text": "没有打扰你吧。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_021_02_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=261365&length=14918",
+      "label": "中文语音",
+      "duration": 3.400396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210003",
+    "speaker": "佩佩",
+    "text": "啊，是星临者，早上好。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_05_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=867715&length=13801",
+      "label": "中文语音",
+      "duration": 3.42125,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210004",
+    "speaker": "佩佩",
+    "text": "佩佩，刚刚在苦战。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_06_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/4777050c3b2edba3bff1f5b073ffba86155b1d7d5653270de5553fa602da68d0?offset=77948&length=10003",
+      "label": "中文语音",
+      "duration": 2.231042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210005",
+    "speaker": "佩佩",
+    "text": "竹筒猫机关娃娃，好强…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_07_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/82660b5ec6e679c15a877e54781798c4854ec94a105348e7665ab7a3a772b355?offset=602563&length=13339",
+      "label": "中文语音",
+      "duration": 2.706958,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210006",
+    "speaker": "佩佩",
+    "text": "要是佩佩再厉害一点就好了，呼。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "佩佩能坚持练功就很厉害。"
+     },
+     {
+      "slot": 1,
+      "text": "嘿！哈！呼！的招式很帅气。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_021_08_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=23579&length=16824",
+      "label": "中文语音",
+      "duration": 4.055917,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210007",
+    "speaker": "佩佩",
+    "text": "…欸欸欸，星临者刚刚都看到了吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_11_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/8cac06bc7a86642c649bd94b0f6a6a43ab06231344af164fa3ab2c231cc32bc9?offset=853065&length=18113",
+      "label": "中文语音",
+      "duration": 3.988146,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210008",
+    "speaker": "佩佩",
+    "text": "那、那个，谢谢你的鼓励！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_12_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/5a5c82cb175382d696c60c988fc0bf641a15c63d45678ac1d88bd7e390dfab53?offset=792405&length=13740",
+      "label": "中文语音",
+      "duration": 3.487396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210009",
+    "speaker": "佩佩",
+    "text": "虽然还需要很多很多练习——",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_13_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/039dd3953ac6b0b552694be3c1275cb4e656c4a1859d0d3f432ecdc4d74d5c0f?offset=799176&length=12062",
+      "label": "中文语音",
+      "duration": 2.979729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210010",
+    "speaker": "佩佩",
+    "text": "但只要坚持下去，总有一天，佩佩会变成真的「大侠」！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_14_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ef0a64ad520bd477aefbe078bc7ff825c5b3982cb665a90337ccf1dba05bfc5?offset=203651&length=19951",
+      "label": "中文语音",
+      "duration": 4.453417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210011",
+    "speaker": "佩佩",
+    "text": "（咕噜…）",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_15_101008",
+    "audioNote": "此句音频尚未匹配，保留原生对白。"
+   },
+   {
+    "id": "70210012",
+    "speaker": "佩佩",
+    "text": "欸…欸？！对、对不起！肚子咕咕叫了…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "当大侠也要先填饱肚子。"
+     },
+     {
+      "slot": 1,
+      "text": "难道是竹宝的肚子在叫？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_021_16_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=202709&length=21828",
+      "label": "中文语音",
+      "duration": 5.104083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210013",
+    "speaker": "佩佩",
+    "text": "呜…星临者，谢谢你关心佩佩…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_19_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/1467d2ee76eeea40efa35d994b0528144fa9df170dcf522d3f4a80cacfa3ea60?offset=960300&length=17063",
+      "label": "中文语音",
+      "duration": 4.286438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210014",
+    "speaker": "佩佩",
+    "text": "没关系，佩佩已经重新打起精神了！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_20_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=599972&length=12487",
+      "label": "中文语音",
+      "duration": 3.068021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210015",
+    "speaker": "佩佩",
+    "text": "下一次，一定会让你看到我的进步的！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_21_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/039dd3953ac6b0b552694be3c1275cb4e656c4a1859d0d3f432ecdc4d74d5c0f?offset=259254&length=13174",
+      "label": "中文语音",
+      "duration": 2.9805,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210016",
+    "speaker": "佩佩",
+    "text": "啊，早饭时间快到了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_22_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=1011270&length=8204",
+      "label": "中文语音",
+      "duration": 2.127063,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210017",
+    "speaker": "佩佩",
+    "text": "今天是，好吃的——包子！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_23_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/a015316e9f7fb75c794392495d447cdc6026c8d8e0619b3013c1fae3c01fc24a?offset=88444&length=13391",
+      "label": "中文语音",
+      "duration": 2.840292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70210018",
+    "speaker": "旁白",
+    "text": "想必辛苦修行后的早餐，一定非常美味吧！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_021_24_101008",
+    "audioNote": "此句音频尚未匹配，保留原生对白。"
+   }
+  ],
+  "source": {
+   "soulId": "10021",
+   "storyId": "702100",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "佩佩-修行中",
+   "href": "/reading/9000010"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "暴击伤害"
+  ]
+ }
+}

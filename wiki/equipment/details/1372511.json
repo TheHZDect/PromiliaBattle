@@ -1,0 +1,2505 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "equipment",
+ "id": "1372511",
+ "uid": "accessory:1372511",
+ "title": "深庭箴言",
+ "subtitle": "武器 · 4星",
+ "summary": "一枚似乎是某种植物的果实、又似乎是更奇妙晶体的珠核。沉于水中与对光照看时，表面会变化不同的纹样，暂时无人可解读。",
+ "body": "一枚似乎是某种植物的果实、又似乎是更奇妙晶体的珠核。沉于水中与对光照看时，表面会变化不同的纹样，暂时无人可解读。",
+ "category": "武器",
+ "tags": [
+  "武器",
+  "4星"
+ ],
+ "image": {
+  "url": "/media/cbt3/Tex_icon_equipment_item_weapon_3_12.png",
+  "alt": "tex_icon_equipment_item_weapon_3_12.png",
+  "contentType": "image/png",
+  "source": "CN_PC_3217420"
+ },
+ "attributes": [
+  {
+   "label": "类型",
+   "value": "武器"
+  },
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "主属性1",
+   "value": "能量回复增幅%"
+  },
+  {
+   "label": "主属性1值",
+   "value": "2.5%,10.05%"
+  },
+  {
+   "label": "主属性2",
+   "value": "攻击"
+  },
+  {
+   "label": "主属性2值",
+   "value": "33,134"
+  },
+  {
+   "label": "适用职业",
+   "value": "全职业通用"
+  }
+ ],
+ "relations": [
+  {
+   "relation": "获取方式",
+   "target": "家园-锻造铺",
+   "to": "/home/facility-20241",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "60050"
+  },
+  {
+   "relation": "获取方式",
+   "target": "委托-烈炎之佑Ⅲ",
+   "to": "/dungeon/material-30203",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "6112"
+  },
+  {
+   "relation": "获取方式",
+   "target": "委托-丘薮之陲Ⅲ",
+   "to": "/dungeon/material-31002",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "6124"
+  },
+  {
+   "relation": "获取方式",
+   "target": "委托-烈炎之佑Ⅱ",
+   "to": "/dungeon/material-30202",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "6111"
+  },
+  {
+   "relation": "获取方式",
+   "target": "委托-丘薮之陲Ⅱ",
+   "to": "/dungeon/material-31001",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "6123"
+  }
+ ],
+ "source": {
+  "entityUid": "accessory:1372511",
+  "primaryId": "1372511"
+ },
+ "numeric": {
+  "id": "1372511",
+  "rarity": 3,
+  "maxLevel": 12,
+  "levels": [
+   {
+    "level": 0,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 2,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 8,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 100,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 500,
+      "href": "/items/2-2"
+     }
+    ],
+    "smeltPoint": 3
+   },
+   {
+    "level": 1,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 4,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 12,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 100,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#2|3#302011#8|10#700#100|10#2#500",
+    "smeltPoint": 4
+   },
+   {
+    "level": 2,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 8,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 16,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 100,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1500,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#6|3#302011#20|10#700#200|10#2#1500",
+    "smeltPoint": 5
+   },
+   {
+    "level": 3,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 2,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 20,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 200,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 2000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#14|3#302011#36|10#700#300|10#2#3000",
+    "smeltPoint": 6
+   },
+   {
+    "level": 4,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 4,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 24,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 200,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 3000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#2|3#1600031#14|3#302011#56|10#700#500|10#2#5000",
+    "smeltPoint": 7
+   },
+   {
+    "level": 5,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 8,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 28,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 200,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 4000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#6|3#1600031#14|3#302011#80|10#700#700|10#2#8000",
+    "smeltPoint": 8
+   },
+   {
+    "level": 6,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600033",
+      "name": "涌动的灵粹",
+      "quantity": 2,
+      "href": "/items/1600033"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 32,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 400,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 5000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#14|3#1600031#14|3#302011#108|10#700#900|10#2#12000",
+    "smeltPoint": 9
+   },
+   {
+    "level": 7,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600033",
+      "name": "涌动的灵粹",
+      "quantity": 4,
+      "href": "/items/1600033"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 36,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 400,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 6000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600033#2|3#1600032#14|3#1600031#14|3#302011#140|10#700#1300|10#2#17000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 8,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600033",
+      "name": "涌动的灵粹",
+      "quantity": 8,
+      "href": "/items/1600033"
+     },
+     {
+      "kind": "3",
+      "id": "302011",
+      "name": "星质原液",
+      "quantity": 40,
+      "href": "/items/302011"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 400,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 7000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600033#6|3#1600032#14|3#1600031#14|3#302011#176|10#700#1700|10#2#23000",
+    "smeltPoint": 11
+   },
+   {
+    "level": 9,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600034",
+      "name": "萦光的灵粹",
+      "quantity": 2,
+      "href": "/items/1600034"
+     },
+     {
+      "kind": "3",
+      "id": "302018",
+      "name": "顺滑凝脂",
+      "quantity": 24,
+      "href": "/items/302018"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 600,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 8000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600033#14|3#1600032#14|3#1600031#14|3#302011#216|10#700#2100|10#2#30000",
+    "smeltPoint": 12
+   },
+   {
+    "level": 10,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600034",
+      "name": "萦光的灵粹",
+      "quantity": 4,
+      "href": "/items/1600034"
+     },
+     {
+      "kind": "3",
+      "id": "302018",
+      "name": "顺滑凝脂",
+      "quantity": 24,
+      "href": "/items/302018"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 600,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 9000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600034#2|3#1600033#14|3#1600032#14|3#1600031#14|3#302018#24|3#302011#216|10#700#2700|10#2#38000",
+    "smeltPoint": 13
+   },
+   {
+    "level": 11,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600034",
+      "name": "萦光的灵粹",
+      "quantity": 8,
+      "href": "/items/1600034"
+     },
+     {
+      "kind": "3",
+      "id": "302018",
+      "name": "顺滑凝脂",
+      "quantity": 24,
+      "href": "/items/302018"
+     },
+     {
+      "kind": "10",
+      "id": "700",
+      "name": "地元素微粒",
+      "quantity": 600,
+      "href": "/items/700"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600034#6|3#1600033#14|3#1600032#14|3#1600031#14|3#302018#48|3#302011#216|10#700#3300|10#2#47000",
+    "smeltPoint": 14
+   },
+   {
+    "level": 12,
+    "unlockedSubAttributes": 0,
+    "returnItems": "3#1600034#14|3#1600033#14|3#1600032#14|3#1600031#14|3#302018#72|3#302011#216|10#700#3900|10#2#57000",
+    "smeltPoint": 15
+   }
+  ],
+  "main": [
+   {
+    "id": "2",
+    "name": "能量回复增幅%",
+    "battleInfo": "105",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 0,
+      "value": 250
+     },
+     {
+      "level": 1,
+      "value": 320
+     },
+     {
+      "level": 2,
+      "value": 380
+     },
+     {
+      "level": 3,
+      "value": 445
+     },
+     {
+      "level": 4,
+      "value": 505
+     },
+     {
+      "level": 5,
+      "value": 570
+     },
+     {
+      "level": 6,
+      "value": 630
+     },
+     {
+      "level": 7,
+      "value": 695
+     },
+     {
+      "level": 8,
+      "value": 755
+     },
+     {
+      "level": 9,
+      "value": 820
+     },
+     {
+      "level": 10,
+      "value": 885
+     },
+     {
+      "level": 11,
+      "value": 945
+     },
+     {
+      "level": 12,
+      "value": 1005
+     }
+    ]
+   },
+   {
+    "id": "1",
+    "name": "攻击",
+    "battleInfo": "2001",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 0,
+      "value": 33
+     },
+     {
+      "level": 1,
+      "value": 41
+     },
+     {
+      "level": 2,
+      "value": 50
+     },
+     {
+      "level": 3,
+      "value": 58
+     },
+     {
+      "level": 4,
+      "value": 67
+     },
+     {
+      "level": 5,
+      "value": 75
+     },
+     {
+      "level": 6,
+      "value": 83
+     },
+     {
+      "level": 7,
+      "value": 92
+     },
+     {
+      "level": 8,
+      "value": 100
+     },
+     {
+      "level": 9,
+      "value": 108
+     },
+     {
+      "level": 10,
+      "value": 117
+     },
+     {
+      "level": 11,
+      "value": 125
+     },
+     {
+      "level": 12,
+      "value": 134
+     }
+    ]
+   }
+  ],
+  "entries": [
+   {
+    "star": 1,
+    "id": "1013",
+    "level": 1,
+    "name": "聚能",
+    "summary": "能量回复增幅",
+    "description": "星决蓄能恢复速度提高3%",
+    "icon": {
+     "sha256": "defaaf646fc47afe605fdb81690311357b0a32cf4b1f4f4acb689255ff1eb6ad",
+     "url": "/api/media/v1/defaaf646fc47afe605fdb81690311357b0a32cf4b1f4f4acb689255ff1eb6ad",
+     "alt": "tex_icon_status_skill_entry_13.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 572,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "星决蓄能恢复速度提高3%"
+     },
+     {
+      "level": 2,
+      "description": "星决蓄能恢复速度提高4%"
+     },
+     {
+      "level": 3,
+      "description": "星决蓄能恢复速度提高5%"
+     },
+     {
+      "level": 4,
+      "description": "星决蓄能恢复速度提高7%"
+     },
+     {
+      "level": 5,
+      "description": "星决蓄能恢复速度提高9.5%"
+     },
+     {
+      "level": 6,
+      "description": "星决蓄能恢复速度提高12%"
+     },
+     {
+      "level": 7,
+      "description": "星决蓄能恢复速度提高15%"
+     },
+     {
+      "level": 8,
+      "description": "星决蓄能恢复速度提高17%"
+     },
+     {
+      "level": 9,
+      "description": "星决蓄能恢复速度提高19%"
+     },
+     {
+      "level": 10,
+      "description": "星决蓄能恢复速度提高20%"
+     }
+    ]
+   },
+   {
+    "star": 2,
+    "id": "1005",
+    "level": 1,
+    "name": "生息",
+    "summary": "增加生命值，血量较低时提供护盾",
+    "description": "生命值提高300点",
+    "icon": {
+     "sha256": "f020489c00ed739649c36e46b8de6002e895bd2c26f1a00fb57a50e7da7cf16e",
+     "url": "/api/media/v1/f020489c00ed739649c36e46b8de6002e895bd2c26f1a00fb57a50e7da7cf16e",
+     "alt": "tex_icon_status_skill_entry_5.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 570,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "生命值提高300点"
+     },
+     {
+      "level": 2,
+      "description": "生命值提高400点"
+     },
+     {
+      "level": 3,
+      "description": "生命值提高550点"
+     },
+     {
+      "level": 4,
+      "description": "生命值提高750点"
+     },
+     {
+      "level": 5,
+      "description": "生命值提高1050点"
+     },
+     {
+      "level": 6,
+      "description": "生命值提高1500点"
+     },
+     {
+      "level": 7,
+      "description": "生命值提高1950点"
+     },
+     {
+      "level": 8,
+      "description": "生命值提高2350点"
+     },
+     {
+      "level": 9,
+      "description": "生命值提高2750点"
+     },
+     {
+      "level": 10,
+      "description": "生命值提高3050点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 11,
+      "description": "生命值提高3300点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 12,
+      "description": "生命值提高3400点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 13,
+      "description": "生命值提高3500点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 14,
+      "description": "生命值提高3600点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 15,
+      "description": "生命值提高3700点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     }
+    ]
+   },
+   {
+    "star": 3,
+    "id": "1013",
+    "level": 2,
+    "name": "聚能",
+    "summary": "能量回复增幅",
+    "description": "星决蓄能恢复速度提高4%",
+    "icon": {
+     "sha256": "defaaf646fc47afe605fdb81690311357b0a32cf4b1f4f4acb689255ff1eb6ad",
+     "url": "/api/media/v1/defaaf646fc47afe605fdb81690311357b0a32cf4b1f4f4acb689255ff1eb6ad",
+     "alt": "tex_icon_status_skill_entry_13.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 572,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "星决蓄能恢复速度提高3%"
+     },
+     {
+      "level": 2,
+      "description": "星决蓄能恢复速度提高4%"
+     },
+     {
+      "level": 3,
+      "description": "星决蓄能恢复速度提高5%"
+     },
+     {
+      "level": 4,
+      "description": "星决蓄能恢复速度提高7%"
+     },
+     {
+      "level": 5,
+      "description": "星决蓄能恢复速度提高9.5%"
+     },
+     {
+      "level": 6,
+      "description": "星决蓄能恢复速度提高12%"
+     },
+     {
+      "level": 7,
+      "description": "星决蓄能恢复速度提高15%"
+     },
+     {
+      "level": 8,
+      "description": "星决蓄能恢复速度提高17%"
+     },
+     {
+      "level": 9,
+      "description": "星决蓄能恢复速度提高19%"
+     },
+     {
+      "level": 10,
+      "description": "星决蓄能恢复速度提高20%"
+     }
+    ]
+   }
+  ],
+  "quality": [
+   {
+    "grade": 1,
+    "name": "新手",
+    "multiplier": 1.6,
+    "increase": 0.6
+   },
+   {
+    "grade": 2,
+    "name": "进阶",
+    "multiplier": 1.7,
+    "increase": 0.7
+   },
+   {
+    "grade": 3,
+    "name": "精良",
+    "multiplier": 1.8,
+    "increase": 0.8
+   },
+   {
+    "grade": 4,
+    "name": "史诗",
+    "multiplier": 1.9,
+    "increase": 0.9
+   },
+   {
+    "grade": 5,
+    "name": "传奇",
+    "multiplier": 2,
+    "increase": 1
+   }
+  ],
+  "upgrades": [
+   {
+    "star": 1,
+    "copies": 1,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 9000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 2,
+    "copies": 1,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 3,
+    "copies": 2,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 11000,
+      "href": "/items/2-2"
+     }
+    ]
+   }
+  ],
+  "fixedSubAttributes": [],
+  "refreshCosts": [
+   {
+    "option": 1,
+    "costs": []
+   },
+   {
+    "option": 2,
+    "costs": []
+   }
+  ],
+  "smeltReturns": [
+   {
+    "kind": "3",
+    "id": "353007",
+    "name": "黄玉",
+    "quantity": 2,
+    "href": "/items/353007"
+   }
+  ],
+  "scoreRange": {
+   "min": 25,
+   "max": 65
+  },
+  "maxStar": 3
+ },
+ "growthSources": {
+  "sourceVersion": "CN_PC_1.0.0.30_3217420_NATIVE_CHS",
+  "key": "equipment:1372511",
+  "item": {
+   "farms": [
+    {
+     "id": "material-30202",
+     "quantity": 0.1,
+     "bounds": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "id": "material-30203",
+     "quantity": 0.2,
+     "bounds": [
+      0.2,
+      0.2
+     ]
+    },
+    {
+     "id": "material-30204",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "material-30205",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "material-30303",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "material-30304",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "material-30903",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "material-30904",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "material-31001",
+     "quantity": 0.1,
+     "bounds": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "id": "material-31002",
+     "quantity": 0.2,
+     "bounds": [
+      0.2,
+      0.2
+     ]
+    },
+    {
+     "id": "material-31003",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "material-31004",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "crisis-10303",
+     "quantity": 0.1,
+     "bounds": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "id": "crisis-10304",
+     "quantity": 0.1,
+     "bounds": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "id": "crisis-10403",
+     "quantity": 0.2,
+     "bounds": [
+      0.2,
+      0.2
+     ]
+    },
+    {
+     "id": "crisis-10404",
+     "quantity": 0.2,
+     "bounds": [
+      0.2,
+      0.2
+     ]
+    },
+    {
+     "id": "crisis-10503",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "crisis-10506",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "crisis-10509",
+     "quantity": 0.252,
+     "bounds": [
+      0.252,
+      0.252
+     ]
+    },
+    {
+     "id": "crisis-10603",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "crisis-10606",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "crisis-10609",
+     "quantity": 0.168,
+     "bounds": [
+      0.168,
+      0.168
+     ]
+    },
+    {
+     "id": "crisis-30301",
+     "quantity": 0.06669333066693331,
+     "bounds": [
+      0.06669333066693331,
+      0.06669333066693331
+     ]
+    },
+    {
+     "id": "crisis-30401",
+     "quantity": 0.13338666133386662,
+     "bounds": [
+      0.13338666133386662,
+      0.13338666133386662
+     ]
+    },
+    {
+     "id": "crisis-30501",
+     "quantity": 0.16806719328067193,
+     "bounds": [
+      0.16806719328067193,
+      0.16806719328067193
+     ]
+    },
+    {
+     "id": "crisis-30601",
+     "quantity": 0.11204479552044795,
+     "bounds": [
+      0.11204479552044795,
+      0.11204479552044795
+     ]
+    }
+   ],
+   "periodic": [],
+   "homeCrafts": [
+    {
+     "id": "accessory-product-6",
+     "name": "家园锻造 · 烈炎之佑 · 难度2",
+     "difficulty": 2,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313013",
+       "name": "月麻布",
+       "quantity": 5
+      },
+      {
+       "kind": "3",
+       "id": "353016",
+       "name": "青铜锭",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "702",
+       "name": "火元素微粒",
+       "quantity": 50
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10013",
+       "options": [
+        {
+         "id": "100131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 8
+         }
+        },
+        {
+         "id": "100132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 4
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.05,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#30202#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1220211": 0.125,
+      "equipment:1230211": 0.125,
+      "equipment:1240211": 0.075,
+      "equipment:1250211": 0.075,
+      "equipment:1210211": 0.1,
+      "equipment:1371311": 0.125,
+      "equipment:1370211": 0.125,
+      "equipment:1370311": 0.075,
+      "equipment:1371611": 0.075,
+      "equipment:1372511": 0.05,
+      "equipment:1372611": 0.05
+     },
+     "dropId": "660023",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-7",
+     "name": "家园锻造 · 烈炎之佑 · 难度3",
+     "difficulty": 3,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "3",
+       "id": "353002",
+       "name": "镜铁锭",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "702",
+       "name": "火元素微粒",
+       "quantity": 200
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10063",
+       "options": [
+        {
+         "id": "100631",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 16
+         }
+        },
+        {
+         "id": "100632",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 8
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.1,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#30203#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1371311": 0.25,
+      "equipment:1370211": 0.25,
+      "equipment:1370311": 0.15,
+      "equipment:1371611": 0.15,
+      "equipment:1372511": 0.1,
+      "equipment:1372611": 0.1
+     },
+     "dropId": "660024",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-8",
+     "name": "家园锻造 · 烈炎之佑 · 难度4",
+     "difficulty": 4,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "3",
+       "id": "313002",
+       "name": "精鞣皮革",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "702",
+       "name": "火元素微粒",
+       "quantity": 400
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10113",
+       "options": [
+        {
+         "id": "101131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 24
+         }
+        },
+        {
+         "id": "101132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 12
+         }
+        },
+        {
+         "id": "101133",
+         "cost": {
+          "kind": "3",
+          "id": "303018",
+          "name": "白银",
+          "quantity": 12
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.084,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#30204#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1371311": 0.21,
+      "equipment:1370211": 0.21,
+      "equipment:1370311": 0.126,
+      "equipment:1371611": 0.126,
+      "equipment:1372511": 0.084,
+      "equipment:1372611": 0.084,
+      "equipment:1465911": 0.04,
+      "equipment:1460211": 0.04,
+      "equipment:1460411": 0.012,
+      "equipment:1460511": 0.012,
+      "equipment:1466411": 0.008,
+      "equipment:1466511": 0.008,
+      "equipment:1466611": 0.008,
+      "equipment:1469211": 0.016,
+      "equipment:1469111": 0.016
+     },
+     "dropId": "660025",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-9",
+     "name": "家园锻造 · 长风之护 · 难度4",
+     "difficulty": 4,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "703",
+       "name": "风元素微粒",
+       "quantity": 400
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10113",
+       "options": [
+        {
+         "id": "101131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 24
+         }
+        },
+        {
+         "id": "101132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 12
+         }
+        },
+        {
+         "id": "101133",
+         "cost": {
+          "kind": "3",
+          "id": "303018",
+          "name": "白银",
+          "quantity": 12
+         }
+        }
+       ]
+      },
+      {
+       "id": "10122",
+       "options": [
+        {
+         "id": "101221",
+         "cost": {
+          "kind": "3",
+          "id": "353002",
+          "name": "镜铁锭",
+          "quantity": 20
+         }
+        },
+        {
+         "id": "101222",
+         "cost": {
+          "kind": "3",
+          "id": "353005",
+          "name": "空铁锭",
+          "quantity": 10
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.084,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#30303#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1370511": 0.21,
+      "equipment:1371011": 0.21,
+      "equipment:1371111": 0.126,
+      "equipment:1370811": 0.126,
+      "equipment:1372511": 0.084,
+      "equipment:1372611": 0.084,
+      "equipment:1462511": 0.04,
+      "equipment:1464211": 0.04,
+      "equipment:1464311": 0.008,
+      "equipment:1464411": 0.008,
+      "equipment:1464511": 0.008,
+      "equipment:1463011": 0.008,
+      "equipment:1463111": 0.008,
+      "equipment:1463211": 0.008,
+      "equipment:1468611": 0.016,
+      "equipment:1469111": 0.016
+     },
+     "dropId": "660012",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-19",
+     "name": "家园锻造 · 急炽之御 · 难度4",
+     "difficulty": 4,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "3",
+       "id": "313002",
+       "name": "精鞣皮革",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "702",
+       "name": "火元素微粒",
+       "quantity": 400
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10113",
+       "options": [
+        {
+         "id": "101131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 24
+         }
+        },
+        {
+         "id": "101132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 12
+         }
+        },
+        {
+         "id": "101133",
+         "cost": {
+          "kind": "3",
+          "id": "303018",
+          "name": "白银",
+          "quantity": 12
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.084,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#30903#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1371311": 0.21,
+      "equipment:1371811": 0.21,
+      "equipment:1371911": 0.126,
+      "equipment:1371611": 0.126,
+      "equipment:1372511": 0.084,
+      "equipment:1372611": 0.084,
+      "equipment:1464911": 0.04,
+      "equipment:1467411": 0.04,
+      "equipment:1467511": 0.006,
+      "equipment:1467611": 0.006,
+      "equipment:1460311": 0.006,
+      "equipment:1469411": 0.006,
+      "equipment:1465511": 0.006,
+      "equipment:1465611": 0.006,
+      "equipment:1465711": 0.006,
+      "equipment:1465811": 0.006,
+      "equipment:1468011": 0.016,
+      "equipment:1467911": 0.016
+     },
+     "dropId": "660037",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-20",
+     "name": "家园锻造 · 丘薮之陲 · 难度2",
+     "difficulty": 2,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313013",
+       "name": "月麻布",
+       "quantity": 5
+      },
+      {
+       "kind": "3",
+       "id": "313001",
+       "name": "粗糙皮革",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "700",
+       "name": "地元素微粒",
+       "quantity": 50
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10013",
+       "options": [
+        {
+         "id": "100131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 8
+         }
+        },
+        {
+         "id": "100132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 4
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.05,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#31001#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1220211": 0.125,
+      "equipment:1230211": 0.125,
+      "equipment:1240211": 0.075,
+      "equipment:1250211": 0.075,
+      "equipment:1210211": 0.1,
+      "equipment:1371711": 0.125,
+      "equipment:1371411": 0.125,
+      "equipment:1371511": 0.075,
+      "equipment:1372011": 0.075,
+      "equipment:1372511": 0.05,
+      "equipment:1372611": 0.05
+     },
+     "dropId": "660039",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-21",
+     "name": "家园锻造 · 丘薮之陲 · 难度3",
+     "difficulty": 3,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "3",
+       "id": "313002",
+       "name": "精鞣皮革",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "700",
+       "name": "地元素微粒",
+       "quantity": 200
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10063",
+       "options": [
+        {
+         "id": "100631",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 16
+         }
+        },
+        {
+         "id": "100632",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 8
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.1,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#31002#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1371711": 0.25,
+      "equipment:1371411": 0.25,
+      "equipment:1371511": 0.15,
+      "equipment:1372011": 0.15,
+      "equipment:1372511": 0.1,
+      "equipment:1372611": 0.1
+     },
+     "dropId": "660040",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    },
+    {
+     "id": "accessory-product-22",
+     "name": "家园锻造 · 丘薮之陲 · 难度4",
+     "difficulty": 4,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "700",
+       "name": "地元素微粒",
+       "quantity": 400
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10113",
+       "options": [
+        {
+         "id": "101131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 24
+         }
+        },
+        {
+         "id": "101132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 12
+         }
+        },
+        {
+         "id": "101133",
+         "cost": {
+          "kind": "3",
+          "id": "303018",
+          "name": "白银",
+          "quantity": 12
+         }
+        }
+       ]
+      },
+      {
+       "id": "10122",
+       "options": [
+        {
+         "id": "101221",
+         "cost": {
+          "kind": "3",
+          "id": "353002",
+          "name": "镜铁锭",
+          "quantity": 20
+         }
+        },
+        {
+         "id": "101222",
+         "cost": {
+          "kind": "3",
+          "id": "353005",
+          "name": "空铁锭",
+          "quantity": 10
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.084,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#31003#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1371711": 0.21,
+      "equipment:1371411": 0.21,
+      "equipment:1371511": 0.126,
+      "equipment:1372011": 0.126,
+      "equipment:1372511": 0.084,
+      "equipment:1372611": 0.084,
+      "equipment:1467311": 0.04,
+      "equipment:1465011": 0.04,
+      "equipment:1465111": 0.006,
+      "equipment:1465211": 0.006,
+      "equipment:1465311": 0.006,
+      "equipment:1465411": 0.006,
+      "equipment:1467711": 0.006,
+      "equipment:1467811": 0.006,
+      "equipment:1460611": 0.006,
+      "equipment:1469511": 0.006,
+      "equipment:1469011": 0.016,
+      "equipment:1468311": 0.016
+     },
+     "dropId": "660041",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    }
+   ],
+   "ranchSources": [],
+   "collectionSources": [],
+   "acquisition": [
+    {
+     "relation": "获取方式",
+     "target": "家园-锻造铺",
+     "to": "/home/facility-20241",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "60050"
+    },
+    {
+     "relation": "获取方式",
+     "target": "委托-烈炎之佑Ⅲ",
+     "to": "/dungeon/material-30203",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "6112"
+    },
+    {
+     "relation": "获取方式",
+     "target": "委托-丘薮之陲Ⅲ",
+     "to": "/dungeon/material-31002",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "6124"
+    },
+    {
+     "relation": "获取方式",
+     "target": "委托-烈炎之佑Ⅱ",
+     "to": "/dungeon/material-30202",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "6111"
+    },
+    {
+     "relation": "获取方式",
+     "target": "委托-丘薮之陲Ⅱ",
+     "to": "/dungeon/material-31001",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "6123"
+    }
+   ]
+  },
+  "farms": {
+   "material-30202": {
+    "id": "material-30202",
+    "name": "烈炎之佑 · 难度 2",
+    "href": "/dungeon/material-30202",
+    "category": "材料副本",
+    "level": 50,
+    "requiredPlayerLevel": 20,
+    "difficulty": 2,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#20|13112#30201#1",
+    "assumptions": []
+   },
+   "material-30203": {
+    "id": "material-30203",
+    "name": "烈炎之佑 · 难度 3",
+    "href": "/dungeon/material-30203",
+    "category": "材料副本",
+    "level": 60,
+    "requiredPlayerLevel": 30,
+    "difficulty": 3,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#30|13112#30202#1",
+    "assumptions": []
+   },
+   "material-30204": {
+    "id": "material-30204",
+    "name": "烈炎之佑 · 难度 4",
+    "href": "/dungeon/material-30204",
+    "category": "材料副本",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 4,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#40|13112#30203#1",
+    "assumptions": []
+   },
+   "material-30205": {
+    "id": "material-30205",
+    "name": "烈炎之佑 · 难度 5",
+    "href": "/dungeon/material-30205",
+    "category": "材料副本",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 5,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#50|13112#30204#1",
+    "assumptions": []
+   },
+   "material-30303": {
+    "id": "material-30303",
+    "name": "长风之护 · 难度 4",
+    "href": "/dungeon/material-30303",
+    "category": "材料副本",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 4,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#40|12045#106015#24",
+    "assumptions": []
+   },
+   "material-30304": {
+    "id": "material-30304",
+    "name": "长风之护 · 难度 5",
+    "href": "/dungeon/material-30304",
+    "category": "材料副本",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 5,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#50|13112#30303#1",
+    "assumptions": []
+   },
+   "material-30903": {
+    "id": "material-30903",
+    "name": "急炽之御 · 难度 4",
+    "href": "/dungeon/material-30903",
+    "category": "材料副本",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 4,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#40|12045#106015#24",
+    "assumptions": []
+   },
+   "material-30904": {
+    "id": "material-30904",
+    "name": "急炽之御 · 难度 5",
+    "href": "/dungeon/material-30904",
+    "category": "材料副本",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 5,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#50|13112#30903#1",
+    "assumptions": []
+   },
+   "material-31001": {
+    "id": "material-31001",
+    "name": "丘薮之陲 · 难度 2",
+    "href": "/dungeon/material-31001",
+    "category": "材料副本",
+    "level": 50,
+    "requiredPlayerLevel": 20,
+    "difficulty": 2,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#20|12045#106015#24",
+    "assumptions": []
+   },
+   "material-31002": {
+    "id": "material-31002",
+    "name": "丘薮之陲 · 难度 3",
+    "href": "/dungeon/material-31002",
+    "category": "材料副本",
+    "level": 60,
+    "requiredPlayerLevel": 30,
+    "difficulty": 3,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#30|13112#31001#1",
+    "assumptions": []
+   },
+   "material-31003": {
+    "id": "material-31003",
+    "name": "丘薮之陲 · 难度 4",
+    "href": "/dungeon/material-31003",
+    "category": "材料副本",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 4,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#40|13112#31002#1",
+    "assumptions": []
+   },
+   "material-31004": {
+    "id": "material-31004",
+    "name": "丘薮之陲 · 难度 5",
+    "href": "/dungeon/material-31004",
+    "category": "材料副本",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 5,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#50|13112#31003#1",
+    "assumptions": []
+   },
+   "crisis-10303": {
+    "id": "crisis-10303",
+    "name": "猪王争霸",
+    "href": "/dungeon/crisis-10303",
+    "category": "危机战役",
+    "level": 50,
+    "requiredPlayerLevel": 20,
+    "difficulty": 3,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#20",
+    "assumptions": []
+   },
+   "crisis-10304": {
+    "id": "crisis-10304",
+    "name": "好机会",
+    "href": "/dungeon/crisis-10304",
+    "category": "危机战役",
+    "level": 50,
+    "requiredPlayerLevel": 20,
+    "difficulty": 3,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#20",
+    "assumptions": []
+   },
+   "crisis-10403": {
+    "id": "crisis-10403",
+    "name": "吓唬一下就好",
+    "href": "/dungeon/crisis-10403",
+    "category": "危机战役",
+    "level": 60,
+    "requiredPlayerLevel": 30,
+    "difficulty": 4,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#30",
+    "assumptions": []
+   },
+   "crisis-10404": {
+    "id": "crisis-10404",
+    "name": "抓住机会",
+    "href": "/dungeon/crisis-10404",
+    "category": "危机战役",
+    "level": 60,
+    "requiredPlayerLevel": 30,
+    "difficulty": 4,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#30",
+    "assumptions": []
+   },
+   "crisis-10503": {
+    "id": "crisis-10503",
+    "name": "……能不能留几只",
+    "href": "/dungeon/crisis-10503",
+    "category": "危机战役",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 5,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#40",
+    "assumptions": []
+   },
+   "crisis-10506": {
+    "id": "crisis-10506",
+    "name": "机会难得",
+    "href": "/dungeon/crisis-10506",
+    "category": "危机战役",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 5,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#40",
+    "assumptions": []
+   },
+   "crisis-10509": {
+    "id": "crisis-10509",
+    "name": "我就是笑了它一下",
+    "href": "/dungeon/crisis-10509",
+    "category": "危机战役",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 5,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#40",
+    "assumptions": []
+   },
+   "crisis-10603": {
+    "id": "crisis-10603",
+    "name": "拿蝶练手",
+    "href": "/dungeon/crisis-10603",
+    "category": "危机战役",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 6,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#50",
+    "assumptions": []
+   },
+   "crisis-10606": {
+    "id": "crisis-10606",
+    "name": "别怪我没拦着",
+    "href": "/dungeon/crisis-10606",
+    "category": "危机战役",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 6,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#50",
+    "assumptions": []
+   },
+   "crisis-10609": {
+    "id": "crisis-10609",
+    "name": "卷土重来",
+    "href": "/dungeon/crisis-10609",
+    "category": "危机战役",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 6,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#50",
+    "assumptions": []
+   },
+   "crisis-30301": {
+    "id": "crisis-30301",
+    "name": "逐风舞步",
+    "href": "/dungeon/crisis-30301",
+    "category": "危机战役",
+    "level": 50,
+    "requiredPlayerLevel": 20,
+    "difficulty": 3,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "412",
+      "name": "异辉晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#20",
+    "assumptions": []
+   },
+   "crisis-30401": {
+    "id": "crisis-30401",
+    "name": "光线聚集",
+    "href": "/dungeon/crisis-30401",
+    "category": "危机战役",
+    "level": 60,
+    "requiredPlayerLevel": 30,
+    "difficulty": 4,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "412",
+      "name": "异辉晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#30",
+    "assumptions": []
+   },
+   "crisis-30501": {
+    "id": "crisis-30501",
+    "name": "锤子啊！！！",
+    "href": "/dungeon/crisis-30501",
+    "category": "危机战役",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 5,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "412",
+      "name": "异辉晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#40",
+    "assumptions": []
+   },
+   "crisis-30601": {
+    "id": "crisis-30601",
+    "name": "已确认目标",
+    "href": "/dungeon/crisis-30601",
+    "category": "危机战役",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 6,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "412",
+      "name": "异辉晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#50",
+    "assumptions": []
+   }
+  },
+  "resources": {
+   "3:313013": {
+    "kind": "3",
+    "id": "313013",
+    "name": "月麻布",
+    "href": "/items/313013",
+    "image": "/media/cbt3/Tex_icon_item_textile03.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353016": {
+    "kind": "3",
+    "id": "353016",
+    "name": "青铜锭",
+    "href": "/items/353016",
+    "image": "/media/cbt3/Tex_icon_item_metal07.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:702": {
+    "kind": "10",
+    "id": "702",
+    "name": "火元素微粒",
+    "href": "/items/702",
+    "image": "/media/cbt3/Tex_icon_currency_particle04.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353007": {
+    "kind": "3",
+    "id": "353007",
+    "name": "黄玉",
+    "href": "/items/353007",
+    "image": "/media/cbt3/Tex_icon_item_metal09.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353012": {
+    "kind": "3",
+    "id": "353012",
+    "name": "蓝晶",
+    "href": "/items/353012",
+    "image": "/media/cbt3/Tex_icon_item_metal16.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:605111": {
+    "kind": "3",
+    "id": "605111",
+    "name": "织造图谱",
+    "href": "/items/605111",
+    "image": "/media/cbt3-items/tex_icon_item_accessory_material_01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:313011": {
+    "kind": "3",
+    "id": "313011",
+    "name": "云棉布",
+    "href": "/items/313011",
+    "image": "/media/cbt3/Tex_icon_item_textile01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353002": {
+    "kind": "3",
+    "id": "353002",
+    "name": "镜铁锭",
+    "href": "/items/353002",
+    "image": "/media/cbt3/Tex_icon_item_metal10.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:313002": {
+    "kind": "3",
+    "id": "313002",
+    "name": "精鞣皮革",
+    "href": "/items/313002",
+    "image": "/media/cbt3/Tex_icon_item_leather02.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:303018": {
+    "kind": "3",
+    "id": "303018",
+    "name": "白银",
+    "href": "/items/303018",
+    "image": "/media/cbt3/Tex_icon_item_ore06.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:703": {
+    "kind": "10",
+    "id": "703",
+    "name": "风元素微粒",
+    "href": "/items/703",
+    "image": "/media/cbt3/Tex_icon_currency_particle05.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353005": {
+    "kind": "3",
+    "id": "353005",
+    "name": "空铁锭",
+    "href": "/items/353005",
+    "image": "/media/cbt3/Tex_icon_item_metal01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:313001": {
+    "kind": "3",
+    "id": "313001",
+    "name": "粗糙皮革",
+    "href": "/items/313001",
+    "image": "/media/cbt3/Tex_icon_item_leather01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:700": {
+    "kind": "10",
+    "id": "700",
+    "name": "地元素微粒",
+    "href": "/items/700",
+    "image": "/media/cbt3/Tex_icon_currency_particle02.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:411": {
+    "kind": "10",
+    "id": "411",
+    "name": "晶钥石",
+    "href": "/items/411",
+    "image": "/media/cbt3/Tex_icon_currency_gongdou_ticket_type_01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:412": {
+    "kind": "10",
+    "id": "412",
+    "name": "异辉晶钥石",
+    "href": "/items/412",
+    "image": "/media/cbt3/Tex_icon_currency_gongdou_ticket_type_02.png",
+    "imageSource": "CN_PC_3217420"
+   }
+  }
+ },
+ "_catalogFacets": {
+  "元素": [
+   "无元素加成"
+  ],
+  "稀有度": [
+   "4星"
+  ],
+  "部位": [
+   "武器"
+  ],
+  "职业": [
+   "全职业通用"
+  ]
+ }
+}

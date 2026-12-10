@@ -1,0 +1,2336 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10122",
+ "uid": "soulessence:10122",
+ "title": "花之舞",
+ "subtitle": "猛攻 · 5星",
+ "summary": "桃花水母美丽的身姿令人目眩神迷。 在这之中，能否看到这位少女想要寻找的「缘分」呢？",
+ "body": "桃花水母美丽的身姿令人目眩神迷。\n在这之中，能否看到这位少女想要寻找的「缘分」呢？",
+ "category": "猛攻",
+ "tags": [
+  "5星",
+  "猛攻"
+ ],
+ "image": {
+  "url": "/api/media/v1/88dfa5adc3ada949b20d52db7873e1b8ba77d5b4d6785c5f737bc3f43e4a6d46",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 2274592,
+  "sha256": "88dfa5adc3ada949b20d52db7873e1b8ba77d5b4d6785c5f737bc3f43e4a6d46",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "花之舞 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "猛攻"
+  },
+  {
+   "label": "属性",
+   "value": "超限强度固定加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "430"
+  },
+  {
+   "label": "基础攻击",
+   "value": "78"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2960"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "534"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "超限强度固定加成",
+   "value": "41"
+  },
+  {
+   "label": "80超限强度固定加成",
+   "value": "224"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10122",
+  "primaryId": "10122"
+ },
+ "soulCover": {
+  "sha256": "88dfa5adc3ada949b20d52db7873e1b8ba77d5b4d6785c5f737bc3f43e4a6d46",
+  "sourceHandle": "native:3271113:soulessence:10122:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:CubismModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10122",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     78,
+     83,
+     89,
+     95,
+     101,
+     107,
+     112,
+     118,
+     124,
+     130,
+     135,
+     141,
+     147,
+     153,
+     159,
+     164,
+     170,
+     176,
+     182,
+     187,
+     193,
+     199,
+     205,
+     211,
+     216,
+     222,
+     228,
+     234,
+     239,
+     245,
+     251,
+     257,
+     263,
+     268,
+     274,
+     280,
+     286,
+     292,
+     297,
+     303,
+     309,
+     315,
+     320,
+     326,
+     332,
+     338,
+     344,
+     349,
+     355,
+     361,
+     367,
+     372,
+     378,
+     384,
+     390,
+     396,
+     401,
+     407,
+     413,
+     419,
+     425,
+     430,
+     436,
+     442,
+     448,
+     453,
+     459,
+     465,
+     471,
+     477,
+     482,
+     488,
+     494,
+     500,
+     505,
+     511,
+     517,
+     523,
+     529,
+     534,
+     540,
+     546,
+     552,
+     557,
+     563,
+     569,
+     575,
+     581,
+     586,
+     592,
+     598,
+     604,
+     610,
+     615,
+     621,
+     627,
+     633,
+     638,
+     644,
+     650
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     430,
+     462,
+     494,
+     526,
+     558,
+     590,
+     622,
+     654,
+     686,
+     718,
+     750,
+     782,
+     814,
+     846,
+     878,
+     910,
+     942,
+     974,
+     1006,
+     1038,
+     1070,
+     1102,
+     1134,
+     1166,
+     1198,
+     1230,
+     1262,
+     1294,
+     1326,
+     1358,
+     1391,
+     1423,
+     1455,
+     1487,
+     1519,
+     1551,
+     1583,
+     1615,
+     1647,
+     1679,
+     1711,
+     1743,
+     1775,
+     1807,
+     1839,
+     1871,
+     1903,
+     1935,
+     1967,
+     1999,
+     2031,
+     2063,
+     2095,
+     2127,
+     2159,
+     2191,
+     2223,
+     2255,
+     2287,
+     2319,
+     2351,
+     2383,
+     2415,
+     2447,
+     2479,
+     2511,
+     2543,
+     2575,
+     2607,
+     2639,
+     2671,
+     2703,
+     2735,
+     2767,
+     2799,
+     2831,
+     2864,
+     2896,
+     2928,
+     2960,
+     2992,
+     3024,
+     3056,
+     3088,
+     3120,
+     3152,
+     3184,
+     3216,
+     3248,
+     3280,
+     3312,
+     3344,
+     3376,
+     3408,
+     3440,
+     3472,
+     3504,
+     3536,
+     3568,
+     3600
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "2229",
+    "name": "超限强度固定加成",
+    "isRatio": false,
+    "values": [
+     41,
+     41,
+     41,
+     41,
+     52,
+     52,
+     52,
+     52,
+     52,
+     63,
+     63,
+     63,
+     63,
+     63,
+     75,
+     75,
+     75,
+     75,
+     75,
+     86,
+     86,
+     86,
+     86,
+     86,
+     98,
+     98,
+     98,
+     98,
+     98,
+     109,
+     109,
+     109,
+     109,
+     109,
+     121,
+     121,
+     121,
+     121,
+     121,
+     132,
+     132,
+     132,
+     132,
+     132,
+     144,
+     144,
+     144,
+     144,
+     144,
+     155,
+     155,
+     155,
+     155,
+     155,
+     167,
+     167,
+     167,
+     167,
+     167,
+     178,
+     178,
+     178,
+     178,
+     178,
+     190,
+     190,
+     190,
+     190,
+     190,
+     201,
+     201,
+     201,
+     201,
+     201,
+     213,
+     213,
+     213,
+     213,
+     213,
+     224,
+     224,
+     224,
+     224,
+     224,
+     236,
+     236,
+     236,
+     236,
+     236,
+     247,
+     247,
+     247,
+     247,
+     247,
+     259,
+     259,
+     259,
+     259,
+     259,
+     270
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900570",
+    "level": 1,
+    "name": "花之舞",
+    "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高20%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高6.5%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+     },
+     {
+      "text": "6.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900570",
+    "level": 2,
+    "name": "花之舞",
+    "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高25%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高8.13%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+     },
+     {
+      "text": "25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+     },
+     {
+      "text": "8.13%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900570",
+    "level": 3,
+    "name": "花之舞",
+    "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高30%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高9.75%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+     },
+     {
+      "text": "30%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+     },
+     {
+      "text": "9.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900570",
+    "level": 4,
+    "name": "花之舞",
+    "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高35%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高11.38%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+     },
+     {
+      "text": "35%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+     },
+     {
+      "text": "11.38%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900570",
+    "level": 5,
+    "name": "花之舞",
+    "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高40%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高13%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+     },
+     {
+      "text": "40%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+     },
+     {
+      "text": "13%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "猛攻"
+ },
+ "skills": [
+  {
+   "id": "1900570",
+   "title": "花之舞",
+   "body": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高20%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高6.5%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "花之舞",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高20%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高6.5%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+      },
+      {
+       "text": "6.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高25%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高8.13%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+      },
+      {
+       "text": "25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+      },
+      {
+       "text": "8.13%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高30%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高9.75%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+      },
+      {
+       "text": "30%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+      },
+      {
+       "text": "9.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高35%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高11.38%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+      },
+      {
+       "text": "35%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+      },
+      {
+       "text": "11.38%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高40%，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高13%，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害或光超限伤害时，自身超限强度提高"
+      },
+      {
+       "text": "40%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续8秒。施放普攻后，自身获得1层「花舞」效果：超限会心率提高"
+      },
+      {
+       "text": "13%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续4秒，可叠加3层；施放星鸣技或星决技后，自身获得3层「花舞」效果。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "712200",
+  "title": "花之舞",
+  "sourceRowCount": 21,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "71220001",
+       "speaker": "涂山小玉",
+       "text": "轻飘飘、亮晶晶，有着桃花一般美丽色彩的可爱奇波——\n桃花水母和小桃子！\n由它们一同献上的、无比珍贵的「花之舞」！",
+       "audio": [
+        {
+         "url": "/api/media/v1/672a44a5a48e242e9414abf3356d7dcf6debe97c27644ea00f2831c21922e274?offset=7761&length=50822",
+         "label": "中文语音",
+         "duration": 13.014396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_101010_122_usm:712200:1",
+       "kind": "video",
+       "url": "/api/video/v1/318acd2077a7ae48221c211f060e0d01a869a3fd4fe8420dd4023f8480d1b23b",
+       "posterUrl": "/api/media/v1/1b52831c769c394d0ba50f5743d867868e4df1d0e10f06bdaee757a3f6788189",
+       "duration": 16.433,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "712200",
+       "fragmentId": "1",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:318acd2077a7ae48221c211f060e0d01a869a3fd4fe8420dd4023f8480d1b23b",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "b67e89530b006a1bdeafc88323c99c40862c214b5774dff4d5e1f02848a289bd",
+         "ivfSha256": "8e129c30ca0107ad0c50ed315f72cc88ae259a9c4a0e4ca8f5870d869d2e50fb",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71220002",
+       "speaker": "涂山小玉",
+       "text": "这难得一见的「花之舞」，还请尽情欣赏吧！",
+       "audio": [
+        {
+         "url": "/api/media/v1/ab6d337e11cb9a7f8ed7f483c863e10119f261fd47e7b65e1b931c514661333c?offset=527839&length=14643",
+         "label": "中文语音",
+         "duration": 3.663792,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71220003",
+       "speaker": "涂山小玉",
+       "text": "唔…不过仔细一想，镜花洲似乎并没有关于其象征意义的说法。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=1109559&length=23364",
+         "label": "中文语音",
+         "duration": 5.958458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71220004",
+       "speaker": "涂山小玉",
+       "text": "那不如由我们来定义「花之舞」所代表的缘分吧！",
+       "audio": [
+        {
+         "url": "/api/media/v1/2e47e7fd90b7694289d4a3dee1ebe3ee3920b1b8a32a805bac9b7c9fe3962aee?offset=753345&length=14555",
+         "label": "中文语音",
+         "duration": 3.583479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "缘分…",
+       "next": "5:0"
+      },
+      {
+       "text": "由我们决定？",
+       "next": "5:0"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71220005",
+       "speaker": "涂山小玉",
+       "text": "嗯！你想啊，我们之前听说的例子，不也是由人所定义的吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=1112542&length=21887",
+         "label": "中文语音",
+         "duration": 5.582917,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71220006",
+       "speaker": "涂山小玉",
+       "text": "浮云和财富、摩空球和领航…实际上并不存在必然的关系。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=951417&length=22964",
+         "label": "中文语音",
+         "duration": 5.950646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "visuals": [
+      {
+       "id": "abd201900fe19f97ef282bb7",
+       "kind": "live2d",
+       "url": "/api/media/v1/0bec8ed43c26bbe9f6de9bc4048d4290647ce394b6eb2ee981de2e7196517a2d",
+       "posterUrl": "/api/media/v1/b2f124450e07a5daaf40e39b12a11db23cf1bf93560f810071f2b64d6669f892",
+       "duration": 6,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action3_loop"
+       ],
+       "storyId": "712200",
+       "fragmentId": "6",
+       "visualKey": "live2d:l2d_101010_122",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71220007",
+       "speaker": "涂山小玉",
+       "text": "浮云悠闲度日，是第一个用辛勤劳动制作毛毯的人，找到了财富的窍门。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4d129ccbfae31a26e591749c3048b69b842f3e8f80f62b19e88462367b80fdeb?offset=6134&length=24733",
+         "label": "中文语音",
+         "duration": 6.222313,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71220008",
+       "speaker": "涂山小玉",
+       "text": "摩空球并非天生就会领航，是第一个愿意用心训练它的人发现了它的特长。",
+       "audio": [
+        {
+         "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=111373&length=25503",
+         "label": "中文语音",
+         "duration": 6.45525,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71220009",
+       "speaker": "涂山小玉",
+       "text": "让它们产生关联的，其实是人们的心。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7d3d2e632b17db7fe0eedd3519678cc6e46a7443d41bb269d6a16c466f0cff09?offset=954360&length=12786",
+         "label": "中文语音",
+         "duration": 3.206,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0",
+     "choices": [
+      {
+       "text": "不愧是狐仙…",
+       "next": "10:0"
+      },
+      {
+       "text": "看问题直击本质…",
+       "next": "10:0"
+      }
+     ]
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71220010",
+       "speaker": "涂山小玉",
+       "text": "毕竟我常常要跟「缘分」打交道嘛，看不到问题的本质，就没法真正为大家牵起因缘。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=882286&length=30672",
+         "label": "中文语音",
+         "duration": 7.83025,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71220011",
+       "speaker": "涂山小玉",
+       "text": "许多时候，我都要从种种「象征」中，找到人们真正想要相信的东西。",
+       "audio": [
+        {
+         "url": "/api/media/v1/63eb61f71ec4e74879a9608e6aed3e6b967688a641400ea5f58d87d0c9df38c9?offset=1238573&length=22412",
+         "label": "中文语音",
+         "duration": 5.613438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71220012",
+       "speaker": "涂山小玉",
+       "text": "相同的事情，落在不同人眼中，也会有不同的意义。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=1049670&length=16451",
+         "label": "中文语音",
+         "duration": 4.054354,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71220013",
+       "speaker": "涂山小玉",
+       "text": "…就比如，我们面前的桃花水母和小桃子。",
+       "audio": [
+        {
+         "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=916612&length=16219",
+         "label": "中文语音",
+         "duration": 3.989438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "71220014",
+       "speaker": "涂山小玉",
+       "text": "虽然是用法术创造出的幻象，但在我的记忆里，它们就是这样喜欢跳漂亮的舞。",
+       "audio": [
+        {
+         "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=760751&length=25873",
+         "label": "中文语音",
+         "duration": 6.542271,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "71220015",
+       "speaker": "涂山小玉",
+       "text": "我觉得它们的「花之舞」，代表「美丽而难忘的相遇」…或者说是「邂逅」吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=51354&length=30793",
+         "label": "中文语音",
+         "duration": 7.766167,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "71220016",
+       "speaker": "涂山小玉",
+       "text": "…星临者又会怎么定义这一幕呢？",
+       "audio": [
+        {
+         "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=1022950&length=13064",
+         "label": "中文语音",
+         "duration": 3.118667,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0",
+     "choices": [
+      {
+       "text": "「天赐良缘」。",
+       "next": "17:0"
+      },
+      {
+       "text": "「命中注定」。",
+       "next": "17:0"
+      }
+     ]
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "71220017",
+       "speaker": "涂山小玉",
+       "text": "欸…这是…有什么理由…吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=878109&length=15934",
+         "label": "中文语音",
+         "duration": 4.031292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0",
+     "choices": [
+      {
+       "text": "除了「想要这么相信」之外。",
+       "next": "18:0"
+      },
+      {
+       "text": "没有别的理由。",
+       "next": "18:0"
+      }
+     ]
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "71220018",
+       "speaker": "涂山小玉",
+       "text": "哈哈，的确是这样。\n我反而把自己绕进去了…",
+       "audio": [
+        {
+         "url": "/api/media/v1/113d72e6c98162917de5accc07fb256bdcceb99722a3d8226ddfe5f48079963a?offset=385699&length=18692",
+         "label": "中文语音",
+         "duration": 4.802958,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "71220019",
+       "speaker": "涂山小玉",
+       "text": "那么，不如就将这一幕定义为「命运」吧…如何？",
+       "audio": [
+        {
+         "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=329190&length=21665",
+         "label": "中文语音",
+         "duration": 5.958417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0",
+     "visuals": [
+      {
+       "id": "b2c3737542755523c9a88313",
+       "kind": "live2d",
+       "url": "/api/media/v1/9581e14418f346f88450cf0880f9cd9261b82f4ceebcf068fbd52b1c0adbf585",
+       "posterUrl": "/api/media/v1/fe534bdaf2f9aaa63ecf0fea82cb5e863a0f3c62196148b7676923d2e7658392",
+       "duration": 6.716666666666667,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_happy",
+        "action8_action"
+       ],
+       "storyId": "712200",
+       "fragmentId": "19",
+       "visualKey": "live2d:l2d_101010_122",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "71220020",
+       "speaker": "旁白",
+       "text": "直到幻象即将消散的前一秒，「花之舞」依旧未曾停歇。"
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "71220021",
+       "speaker": "旁白",
+       "text": "小桃子与桃花水母不知疲倦地舞动着。\n仿佛在诉说，二人相识相知的命运将永远延续下去…"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "3dbe8f6a75fbe0d80b3034d68408f38469c156905fcd02473a9de00ec1aeec9d"
+  },
+  "optionCount": 8,
+  "lines": [
+   {
+    "id": "71220001",
+    "speaker": "涂山小玉",
+    "text": "轻飘飘、亮晶晶，有着桃花一般美丽色彩的可爱奇波——\n桃花水母和小桃子！\n由它们一同献上的、无比珍贵的「花之舞」！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_01_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/672a44a5a48e242e9414abf3356d7dcf6debe97c27644ea00f2831c21922e274?offset=7761&length=50822",
+      "label": "中文语音",
+      "duration": 13.014396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220002",
+    "speaker": "涂山小玉",
+    "text": "这难得一见的「花之舞」，还请尽情欣赏吧！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_02_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/ab6d337e11cb9a7f8ed7f483c863e10119f261fd47e7b65e1b931c514661333c?offset=527839&length=14643",
+      "label": "中文语音",
+      "duration": 3.663792,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220003",
+    "speaker": "涂山小玉",
+    "text": "唔…不过仔细一想，镜花洲似乎并没有关于其象征意义的说法。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_03_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=1109559&length=23364",
+      "label": "中文语音",
+      "duration": 5.958458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220004",
+    "speaker": "涂山小玉",
+    "text": "那不如由我们来定义「花之舞」所代表的缘分吧！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "缘分…"
+     },
+     {
+      "slot": 1,
+      "text": "由我们决定？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_122_04_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/2e47e7fd90b7694289d4a3dee1ebe3ee3920b1b8a32a805bac9b7c9fe3962aee?offset=753345&length=14555",
+      "label": "中文语音",
+      "duration": 3.583479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220005",
+    "speaker": "涂山小玉",
+    "text": "嗯！你想啊，我们之前听说的例子，不也是由人所定义的吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_05_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=1112542&length=21887",
+      "label": "中文语音",
+      "duration": 5.582917,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220006",
+    "speaker": "涂山小玉",
+    "text": "浮云和财富、摩空球和领航…实际上并不存在必然的关系。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_06_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=951417&length=22964",
+      "label": "中文语音",
+      "duration": 5.950646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220007",
+    "speaker": "涂山小玉",
+    "text": "浮云悠闲度日，是第一个用辛勤劳动制作毛毯的人，找到了财富的窍门。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_07_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/4d129ccbfae31a26e591749c3048b69b842f3e8f80f62b19e88462367b80fdeb?offset=6134&length=24733",
+      "label": "中文语音",
+      "duration": 6.222313,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220008",
+    "speaker": "涂山小玉",
+    "text": "摩空球并非天生就会领航，是第一个愿意用心训练它的人发现了它的特长。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_08_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=111373&length=25503",
+      "label": "中文语音",
+      "duration": 6.45525,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220009",
+    "speaker": "涂山小玉",
+    "text": "让它们产生关联的，其实是人们的心。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "不愧是狐仙…"
+     },
+     {
+      "slot": 1,
+      "text": "看问题直击本质…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_122_09_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/7d3d2e632b17db7fe0eedd3519678cc6e46a7443d41bb269d6a16c466f0cff09?offset=954360&length=12786",
+      "label": "中文语音",
+      "duration": 3.206,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220010",
+    "speaker": "涂山小玉",
+    "text": "毕竟我常常要跟「缘分」打交道嘛，看不到问题的本质，就没法真正为大家牵起因缘。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_10_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=882286&length=30672",
+      "label": "中文语音",
+      "duration": 7.83025,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220011",
+    "speaker": "涂山小玉",
+    "text": "许多时候，我都要从种种「象征」中，找到人们真正想要相信的东西。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_11_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/63eb61f71ec4e74879a9608e6aed3e6b967688a641400ea5f58d87d0c9df38c9?offset=1238573&length=22412",
+      "label": "中文语音",
+      "duration": 5.613438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220012",
+    "speaker": "涂山小玉",
+    "text": "相同的事情，落在不同人眼中，也会有不同的意义。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_12_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=1049670&length=16451",
+      "label": "中文语音",
+      "duration": 4.054354,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220013",
+    "speaker": "涂山小玉",
+    "text": "…就比如，我们面前的桃花水母和小桃子。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_13_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=916612&length=16219",
+      "label": "中文语音",
+      "duration": 3.989438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220014",
+    "speaker": "涂山小玉",
+    "text": "虽然是用法术创造出的幻象，但在我的记忆里，它们就是这样喜欢跳漂亮的舞。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_14_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=760751&length=25873",
+      "label": "中文语音",
+      "duration": 6.542271,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220015",
+    "speaker": "涂山小玉",
+    "text": "我觉得它们的「花之舞」，代表「美丽而难忘的相遇」…或者说是「邂逅」吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_15_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=51354&length=30793",
+      "label": "中文语音",
+      "duration": 7.766167,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220016",
+    "speaker": "涂山小玉",
+    "text": "…星临者又会怎么定义这一幕呢？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "「天赐良缘」。"
+     },
+     {
+      "slot": 1,
+      "text": "「命中注定」。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_122_16_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=1022950&length=13064",
+      "label": "中文语音",
+      "duration": 3.118667,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220017",
+    "speaker": "涂山小玉",
+    "text": "欸…这是…有什么理由…吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "除了「想要这么相信」之外。"
+     },
+     {
+      "slot": 1,
+      "text": "没有别的理由。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_122_17_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=878109&length=15934",
+      "label": "中文语音",
+      "duration": 4.031292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220018",
+    "speaker": "涂山小玉",
+    "text": "哈哈，的确是这样。\n我反而把自己绕进去了…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_18_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/113d72e6c98162917de5accc07fb256bdcceb99722a3d8226ddfe5f48079963a?offset=385699&length=18692",
+      "label": "中文语音",
+      "duration": 4.802958,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220019",
+    "speaker": "涂山小玉",
+    "text": "那么，不如就将这一幕定义为「命运」吧…如何？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_122_19_101010",
+    "audio": [
+     {
+      "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=329190&length=21665",
+      "label": "中文语音",
+      "duration": 5.958417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71220020",
+    "speaker": "旁白",
+    "text": "直到幻象即将消散的前一秒，「花之舞」依旧未曾停歇。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "71220021",
+    "speaker": "旁白",
+    "text": "小桃子与桃花水母不知疲倦地舞动着。\n仿佛在诉说，二人相识相知的命运将永远延续下去…",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10122",
+   "storyId": "712200",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "涂山小玉-花之舞",
+   "href": "/reading/9000022"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "猛攻"
+  ],
+  "属性": [
+   "超限强度固定加成"
+  ]
+ }
+}

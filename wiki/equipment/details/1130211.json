@@ -1,0 +1,489 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "equipment",
+ "id": "1130211",
+ "uid": "accessory:1130211",
+ "title": "巡林者之裤",
+ "subtitle": "下装 · 2星",
+ "summary": "一条便于行动的裤子，能在遮挡风雨的同时不妨碍林间穿行。",
+ "body": "一条便于行动的裤子，能在遮挡风雨的同时不妨碍林间穿行。",
+ "category": "下装",
+ "tags": [
+  "下装",
+  "2星"
+ ],
+ "image": {
+  "url": "/media/cbt3/Tex_icon_equipment_item_suit4_5.png",
+  "alt": "tex_icon_equipment_item_suit4_5.png",
+  "contentType": "image/png",
+  "source": "CN_PC_3217420"
+ },
+ "attributes": [
+  {
+   "label": "类型",
+   "value": "下装"
+  },
+  {
+   "label": "稀有度",
+   "value": "2星"
+  },
+  {
+   "label": "主属性1",
+   "value": "防御"
+  },
+  {
+   "label": "主属性1值",
+   "value": "5,22"
+  },
+  {
+   "label": "适用职业",
+   "value": "全职业通用"
+  }
+ ],
+ "relations": [
+  {
+   "relation": "获取方式",
+   "target": "便携手工",
+   "to": "/home/product-200013",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "10054"
+  }
+ ],
+ "source": {
+  "entityUid": "accessory:1130211",
+  "primaryId": "1130211"
+ },
+ "numeric": {
+  "id": "1130211",
+  "rarity": 1,
+  "maxLevel": 5,
+  "levels": [
+   {
+    "level": 0,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 2,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302014",
+      "name": "幽光鳞片",
+      "quantity": 8,
+      "href": "/items/302014"
+     },
+     {
+      "kind": "10",
+      "id": "703",
+      "name": "风元素微粒",
+      "quantity": 100,
+      "href": "/items/703"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 500,
+      "href": "/items/2-2"
+     }
+    ],
+    "smeltPoint": 2
+   },
+   {
+    "level": 1,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 4,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302014",
+      "name": "幽光鳞片",
+      "quantity": 12,
+      "href": "/items/302014"
+     },
+     {
+      "kind": "10",
+      "id": "703",
+      "name": "风元素微粒",
+      "quantity": 100,
+      "href": "/items/703"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#2|3#302014#8|10#703#100|10#2#500",
+    "smeltPoint": 3
+   },
+   {
+    "level": 2,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 8,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302014",
+      "name": "幽光鳞片",
+      "quantity": 16,
+      "href": "/items/302014"
+     },
+     {
+      "kind": "10",
+      "id": "703",
+      "name": "风元素微粒",
+      "quantity": 100,
+      "href": "/items/703"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1500,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#6|3#302014#20|10#703#200|10#2#1500",
+    "smeltPoint": 4
+   },
+   {
+    "level": 3,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 2,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302014",
+      "name": "幽光鳞片",
+      "quantity": 20,
+      "href": "/items/302014"
+     },
+     {
+      "kind": "10",
+      "id": "703",
+      "name": "风元素微粒",
+      "quantity": 200,
+      "href": "/items/703"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 2000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#14|3#302014#36|10#703#300|10#2#3000",
+    "smeltPoint": 5
+   },
+   {
+    "level": 4,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 4,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302014",
+      "name": "幽光鳞片",
+      "quantity": 24,
+      "href": "/items/302014"
+     },
+     {
+      "kind": "10",
+      "id": "703",
+      "name": "风元素微粒",
+      "quantity": 200,
+      "href": "/items/703"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 3000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#2|3#1600031#14|3#302014#56|10#703#500|10#2#5000",
+    "smeltPoint": 6
+   },
+   {
+    "level": 5,
+    "unlockedSubAttributes": 0,
+    "returnItems": "3#1600032#6|3#1600031#14|3#302014#80|10#703#700|10#2#8000",
+    "smeltPoint": 7
+   }
+  ],
+  "main": [
+   {
+    "id": "1",
+    "name": "防御",
+    "battleInfo": "2003",
+    "ratio": false,
+    "levels": [
+     {
+      "level": 0,
+      "value": 5
+     },
+     {
+      "level": 1,
+      "value": 8
+     },
+     {
+      "level": 2,
+      "value": 12
+     },
+     {
+      "level": 3,
+      "value": 15
+     },
+     {
+      "level": 4,
+      "value": 19
+     },
+     {
+      "level": 5,
+      "value": 22
+     }
+    ]
+   }
+  ],
+  "entries": [
+   {
+    "star": 1,
+    "id": "1013",
+    "level": 1,
+    "name": "聚能",
+    "summary": "能量回复增幅",
+    "description": "星决蓄能恢复速度提高3%",
+    "icon": {
+     "sha256": "defaaf646fc47afe605fdb81690311357b0a32cf4b1f4f4acb689255ff1eb6ad",
+     "url": "/api/media/v1/defaaf646fc47afe605fdb81690311357b0a32cf4b1f4f4acb689255ff1eb6ad",
+     "alt": "tex_icon_status_skill_entry_13.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 572,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "星决蓄能恢复速度提高3%"
+     },
+     {
+      "level": 2,
+      "description": "星决蓄能恢复速度提高4%"
+     },
+     {
+      "level": 3,
+      "description": "星决蓄能恢复速度提高5%"
+     },
+     {
+      "level": 4,
+      "description": "星决蓄能恢复速度提高7%"
+     },
+     {
+      "level": 5,
+      "description": "星决蓄能恢复速度提高9.5%"
+     },
+     {
+      "level": 6,
+      "description": "星决蓄能恢复速度提高12%"
+     },
+     {
+      "level": 7,
+      "description": "星决蓄能恢复速度提高15%"
+     },
+     {
+      "level": 8,
+      "description": "星决蓄能恢复速度提高17%"
+     },
+     {
+      "level": 9,
+      "description": "星决蓄能恢复速度提高19%"
+     },
+     {
+      "level": 10,
+      "description": "星决蓄能恢复速度提高20%"
+     }
+    ]
+   }
+  ],
+  "quality": [
+   {
+    "grade": 1,
+    "name": "新手",
+    "multiplier": 1.6,
+    "increase": 0.6
+   },
+   {
+    "grade": 2,
+    "name": "进阶",
+    "multiplier": 1.7,
+    "increase": 0.7
+   },
+   {
+    "grade": 3,
+    "name": "精良",
+    "multiplier": 1.8,
+    "increase": 0.8
+   },
+   {
+    "grade": 4,
+    "name": "史诗",
+    "multiplier": 1.9,
+    "increase": 0.9
+   },
+   {
+    "grade": 5,
+    "name": "传奇",
+    "multiplier": 2,
+    "increase": 1
+   }
+  ],
+  "upgrades": [
+   {
+    "star": 1,
+    "copies": 1,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 3000,
+      "href": "/items/2-2"
+     }
+    ]
+   }
+  ],
+  "fixedSubAttributes": [],
+  "refreshCosts": [
+   {
+    "option": 1,
+    "costs": []
+   },
+   {
+    "option": 2,
+    "costs": []
+   }
+  ],
+  "smeltReturns": [
+   {
+    "kind": "3",
+    "id": "302001",
+    "name": "破损的兽皮",
+    "quantity": 15,
+    "href": "/items/302001"
+   }
+  ],
+  "scoreRange": {
+   "min": 35,
+   "max": 75
+  },
+  "maxStar": 1
+ },
+ "growthSources": {
+  "sourceVersion": "CN_PC_1.0.0.30_3217420_NATIVE_CHS",
+  "key": "equipment:1130211",
+  "item": {
+   "farms": [],
+   "periodic": [],
+   "recipe": {
+    "costs": [
+     {
+      "kind": "3",
+      "id": "313013",
+      "name": "月麻布",
+      "quantity": 5
+     },
+     {
+      "kind": "3",
+      "id": "313001",
+      "name": "粗糙皮革",
+      "quantity": 5
+     }
+    ],
+    "quantity": 1,
+    "timeSeconds": 10,
+    "condition": "2004#15",
+    "href": "/home/product-200013"
+   },
+   "homeCrafts": [],
+   "ranchSources": [],
+   "collectionSources": [],
+   "acquisition": [
+    {
+     "relation": "获取方式",
+     "target": "便携手工",
+     "to": "/home/product-200013",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "10054"
+    }
+   ]
+  },
+  "farms": {},
+  "resources": {
+   "3:313013": {
+    "kind": "3",
+    "id": "313013",
+    "name": "月麻布",
+    "href": "/items/313013",
+    "image": "/media/cbt3/Tex_icon_item_textile03.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:313001": {
+    "kind": "3",
+    "id": "313001",
+    "name": "粗糙皮革",
+    "href": "/items/313001",
+    "image": "/media/cbt3/Tex_icon_item_leather01.png",
+    "imageSource": "CN_PC_3217420"
+   }
+  }
+ },
+ "_catalogFacets": {
+  "元素": [
+   "无元素加成"
+  ],
+  "稀有度": [
+   "2星"
+  ],
+  "部位": [
+   "下装"
+  ],
+  "职业": [
+   "全职业通用"
+  ]
+ }
+}

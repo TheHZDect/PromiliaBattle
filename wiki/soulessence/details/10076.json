@@ -1,0 +1,2358 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10076",
+ "uid": "soulessence:10076",
+ "title": "碧空之下",
+ "subtitle": "破坏 · 5星",
+ "summary": "在如洗的碧空之下，年轻的霍克加尔不断地训练着。 即使已经疲惫至极，也绝不停歇。 究竟什么才能让她停下来呢？",
+ "body": "在如洗的碧空之下，年轻的霍克加尔不断地训练着。\n即使已经疲惫至极，也绝不停歇。\n究竟什么才能让她停下来呢？",
+ "category": "破坏",
+ "tags": [
+  "5星",
+  "破坏"
+ ],
+ "image": {
+  "url": "/api/media/v1/76e55499f1e281bab813907f1d79ca2684a554ea40dfccc1ea3452cfd7d467b6",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 2215414,
+  "sha256": "76e55499f1e281bab813907f1d79ca2684a554ea40dfccc1ea3452cfd7d467b6",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "碧空之下 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "破坏"
+  },
+  {
+   "label": "属性",
+   "value": "破韧值"
+  },
+  {
+   "label": "基础生命",
+   "value": "443"
+  },
+  {
+   "label": "基础攻击",
+   "value": "76"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "破韧值",
+   "value": "27"
+  },
+  {
+   "label": "80基础生命",
+   "value": "3048"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "522"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "80破韧值",
+   "value": "149"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10076",
+  "primaryId": "10076"
+ },
+ "soulCover": {
+  "sha256": "76e55499f1e281bab813907f1d79ca2684a554ea40dfccc1ea3452cfd7d467b6",
+  "sourceHandle": "native:3271113:soulessence:10076:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:CubismModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10076",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     76,
+     81,
+     87,
+     93,
+     98,
+     104,
+     110,
+     115,
+     121,
+     127,
+     132,
+     138,
+     144,
+     149,
+     155,
+     161,
+     166,
+     172,
+     177,
+     183,
+     189,
+     194,
+     200,
+     206,
+     211,
+     217,
+     223,
+     228,
+     234,
+     240,
+     245,
+     251,
+     257,
+     262,
+     268,
+     274,
+     279,
+     285,
+     290,
+     296,
+     302,
+     307,
+     313,
+     319,
+     324,
+     330,
+     336,
+     341,
+     347,
+     353,
+     358,
+     364,
+     370,
+     375,
+     381,
+     386,
+     392,
+     398,
+     403,
+     409,
+     415,
+     420,
+     426,
+     432,
+     437,
+     443,
+     449,
+     454,
+     460,
+     466,
+     471,
+     477,
+     482,
+     488,
+     494,
+     499,
+     505,
+     511,
+     516,
+     522,
+     528,
+     533,
+     539,
+     545,
+     550,
+     556,
+     562,
+     567,
+     573,
+     579,
+     584,
+     590,
+     595,
+     601,
+     607,
+     612,
+     618,
+     624,
+     629,
+     635
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     443,
+     476,
+     509,
+     542,
+     575,
+     608,
+     641,
+     674,
+     707,
+     740,
+     773,
+     806,
+     839,
+     872,
+     904,
+     937,
+     970,
+     1003,
+     1036,
+     1069,
+     1102,
+     1135,
+     1168,
+     1201,
+     1234,
+     1267,
+     1300,
+     1333,
+     1366,
+     1399,
+     1432,
+     1465,
+     1498,
+     1531,
+     1564,
+     1597,
+     1630,
+     1663,
+     1696,
+     1729,
+     1762,
+     1795,
+     1828,
+     1861,
+     1894,
+     1927,
+     1960,
+     1993,
+     2026,
+     2059,
+     2092,
+     2125,
+     2158,
+     2191,
+     2224,
+     2257,
+     2290,
+     2323,
+     2356,
+     2389,
+     2422,
+     2455,
+     2488,
+     2521,
+     2554,
+     2587,
+     2620,
+     2653,
+     2686,
+     2719,
+     2752,
+     2784,
+     2817,
+     2850,
+     2883,
+     2916,
+     2949,
+     2982,
+     3015,
+     3048,
+     3081,
+     3114,
+     3147,
+     3180,
+     3213,
+     3246,
+     3279,
+     3312,
+     3345,
+     3378,
+     3411,
+     3444,
+     3477,
+     3510,
+     3543,
+     3576,
+     3609,
+     3642,
+     3675,
+     3708
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "values": [
+     27,
+     27,
+     27,
+     27,
+     35,
+     35,
+     35,
+     35,
+     35,
+     42,
+     42,
+     42,
+     42,
+     42,
+     50,
+     50,
+     50,
+     50,
+     50,
+     58,
+     58,
+     58,
+     58,
+     58,
+     65,
+     65,
+     65,
+     65,
+     65,
+     73,
+     73,
+     73,
+     73,
+     73,
+     81,
+     81,
+     81,
+     81,
+     81,
+     88,
+     88,
+     88,
+     88,
+     88,
+     96,
+     96,
+     96,
+     96,
+     96,
+     104,
+     104,
+     104,
+     104,
+     104,
+     111,
+     111,
+     111,
+     111,
+     111,
+     119,
+     119,
+     119,
+     119,
+     119,
+     126,
+     126,
+     126,
+     126,
+     126,
+     134,
+     134,
+     134,
+     134,
+     134,
+     142,
+     142,
+     142,
+     142,
+     142,
+     149,
+     149,
+     149,
+     149,
+     149,
+     157,
+     157,
+     157,
+     157,
+     157,
+     165,
+     165,
+     165,
+     165,
+     165,
+     172,
+     172,
+     172,
+     172,
+     172,
+     180
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900190",
+    "level": 1,
+    "name": "碧空之下",
+    "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高10%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高10%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+     },
+     {
+      "text": "10%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+     },
+     {
+      "text": "10%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900190",
+    "level": 2,
+    "name": "碧空之下",
+    "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高12.5%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高12.5%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+     },
+     {
+      "text": "12.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+     },
+     {
+      "text": "12.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900190",
+    "level": 3,
+    "name": "碧空之下",
+    "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高15%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高15%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900190",
+    "level": 4,
+    "name": "碧空之下",
+    "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高17.5%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高17.5%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900190",
+    "level": 5,
+    "name": "碧空之下",
+    "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高20%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高20%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "破坏"
+ },
+ "skills": [
+  {
+   "id": "1900190",
+   "title": "碧空之下",
+   "body": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高10%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高10%，持续24秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "碧空之下",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高10%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高10%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+      },
+      {
+       "text": "10%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+      },
+      {
+       "text": "10%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高12.5%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高12.5%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+      },
+      {
+       "text": "12.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+      },
+      {
+       "text": "12.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高15%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高15%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高17.5%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高17.5%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高20%，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高20%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放普攻时，自身获得1层「威势」效果：架势破坏效率提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加2层；携带者消耗风印记时，消耗2层「威势」效果，使全队攻击力提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "707605",
+  "title": "碧空之下",
+  "sourceRowCount": 21,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "70760501",
+       "speaker": "法兰塔",
+       "text": "必须磨练自身，变得更加强大。只有这样，才能够保护——",
+       "audio": [
+        {
+         "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=211768&length=30920",
+         "label": "中文语音",
+         "duration": 8.929292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_111001_076_usm:707605:1",
+       "kind": "video",
+       "url": "/api/video/v1/0f2b73eb9f09c6f56e192f947c97356368eb0bdda639c886b6f7b16a7f37d695",
+       "posterUrl": "/api/media/v1/32df978155ee96b2bff846a234bdc856e6cc3a31d867c61bed2bea321b1a7c33",
+       "duration": 13.166,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "707605",
+       "fragmentId": "1",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:0f2b73eb9f09c6f56e192f947c97356368eb0bdda639c886b6f7b16a7f37d695",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "8c6b1d581db8e2661e8e3635b22f2b2a43783e8d17eb3ac288b345f1af4ccf91",
+         "ivfSha256": "fa81d38be799f7e63adbe8357f24df74942a207d794ae553dc50eb42b21b49f1",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70760502",
+       "speaker": "法兰塔",
+       "text": "是谁？",
+       "audio": [
+        {
+         "url": "/api/media/v1/1b625ae59b1e05f8c18562c390c8019b486e626f3f89884a72bb082cff628519?offset=300097&length=2710",
+         "label": "中文语音",
+         "duration": 0.756229,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "是霍克加尔认可的盟友。",
+       "next": "3:0"
+      },
+      {
+       "text": "是路过的无辜人士。",
+       "next": "3:0"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70760503",
+       "speaker": "法兰塔",
+       "text": "原来是你…抱歉，我一直在训练，没注意到你来了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=344468&length=20094",
+         "label": "中文语音",
+         "duration": 5.502479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70760504",
+       "speaker": "法兰塔",
+       "text": "今天的训练任务还没完成，请你…",
+       "audio": [
+        {
+         "url": "/api/media/v1/98d8122a71817778cc7ff9d50f475687a9e4ba29d87a29df6270f303fde31958?offset=447829&length=12586",
+         "label": "中文语音",
+         "duration": 3.421104,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "你的状态很差。",
+       "next": "5:0"
+      },
+      {
+       "text": "你在过度训练自己。",
+       "next": "5:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "966abd04677f1ff375811004",
+       "kind": "live2d",
+       "url": "/api/media/v1/c62d4e3b9abaf9257d7fd3d4bb8a7fcb6a0677dcf7bd97a16654ab9b46fb6137",
+       "posterUrl": "/api/media/v1/d17725d0b9b1d9e2ee65172ebf7c2265c4da72f03818f385687351ce7d79af69",
+       "duration": 5.983333333333333,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_tired"
+       ],
+       "storyId": "707605",
+       "fragmentId": "4",
+       "visualKey": "live2d:l2d_111001_076",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70760505",
+       "speaker": "法兰塔",
+       "text": "…我知道。但是，除了不停地练习，我不知道自己还能做什么。",
+       "audio": [
+        {
+         "url": "/api/media/v1/429b286f1927ce68ff0e03afc7084be410049c60cc029448f6830af5ac833533?offset=725905&length=23051",
+         "label": "中文语音",
+         "duration": 6.248979,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70760506",
+       "speaker": "法兰塔",
+       "text": "如果我拥有了力量，我就能阻止惨剧发生。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ac1d9e1463e4be343882e393f7890bcbbe2ab36c14da9961186856473c76d6a0?offset=162096&length=17818",
+         "label": "中文语音",
+         "duration": 4.674,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70760507",
+       "speaker": "法兰塔",
+       "text": "我发誓要成为最锐利的枪，击碎过去的阴影，带领族人们走向光明的未来。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=974381&length=29404",
+         "label": "中文语音",
+         "duration": 7.689917,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70760508",
+       "speaker": "法兰塔",
+       "text": "所以，我不能停下。",
+       "audio": [
+        {
+         "url": "/api/media/v1/113d72e6c98162917de5accc07fb256bdcceb99722a3d8226ddfe5f48079963a?offset=729473&length=13450",
+         "label": "中文语音",
+         "duration": 3.758875,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "choices": [
+      {
+       "text": "我很担心你。",
+       "next": "9:0"
+      },
+      {
+       "text": "我们都很担心你。",
+       "next": "9:0"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70760509",
+       "speaker": "法兰塔",
+       "text": "可是，我…",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=143006&length=9481",
+         "label": "中文语音",
+         "duration": 2.680208,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0",
+     "choices": [
+      {
+       "text": "再强大的战士也需要休息。",
+       "next": "10:0"
+      },
+      {
+       "text": "再锐利的枪也需要养护。",
+       "next": "10:0"
+      }
+     ]
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70760510",
+       "speaker": "法兰塔",
+       "text": "…一旦闭上眼睛，巨刺凶鸟袭击时发生的事情就会在我脑海中重演。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ef7f5516d736ea62f1596ed1ecbfa03dc2e82e58cb2589926a74c0e50593187b?offset=244893&length=28981",
+         "label": "中文语音",
+         "duration": 7.574333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70760511",
+       "speaker": "法兰塔",
+       "text": "只有拿起枪，才能驱散心中的恐惧与软弱。",
+       "audio": [
+        {
+         "url": "/api/media/v1/63eb61f71ec4e74879a9608e6aed3e6b967688a641400ea5f58d87d0c9df38c9?offset=510016&length=21627",
+         "label": "中文语音",
+         "duration": 5.790021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70760512",
+       "speaker": "法兰塔",
+       "text": "我明白自己需要休息，但不知道要怎样才能平静下来。",
+       "audio": [
+        {
+         "url": "/api/media/v1/b64a120b629265c5000789f90ecaa169c261a81c757d23ae85374271cfc94928?offset=564402&length=18869",
+         "label": "中文语音",
+         "duration": 5.373042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70760513",
+       "speaker": "法兰塔",
+       "text": "…现在，我该怎么做才好？",
+       "audio": [
+        {
+         "url": "/api/media/v1/a49b91a8afe70a98fb7dedd079df2625c63b4f545240b14f178a19afe617fd54?offset=504566&length=13703",
+         "label": "中文语音",
+         "duration": 4.022188,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0",
+     "choices": [
+      {
+       "text": "吃饭的时间到了。",
+       "next": "14:0"
+      },
+      {
+       "text": "不如一起去吃饭吧。",
+       "next": "14:0"
+      }
+     ]
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70760514",
+       "speaker": "法兰塔",
+       "text": "吃饭…",
+       "audio": [
+        {
+         "url": "/api/media/v1/672a44a5a48e242e9414abf3356d7dcf6debe97c27644ea00f2831c21922e274?offset=892408&length=3503",
+         "label": "中文语音",
+         "duration": 0.902563,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0",
+     "choices": [
+      {
+       "text": "我带了「五色煎椒」。",
+       "next": "15:0"
+      },
+      {
+       "text": "我带了「秘制辣椒酱」。",
+       "next": "15:0"
+      }
+     ]
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70760515",
+       "speaker": "法兰塔",
+       "text": "真的吗？我明明闻到了草药的味道。",
+       "audio": [
+        {
+         "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=487618&length=16792",
+         "label": "中文语音",
+         "duration": 4.515083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0",
+     "visuals": [
+      {
+       "id": "b4bc5f0e8d0a2fcdc85a9abe",
+       "kind": "live2d",
+       "url": "/api/media/v1/602d7fc30f437a286d3862565bdbe2cffc543e139d685a546df734e37b79963e",
+       "posterUrl": "/api/media/v1/fe626fa5060231cfc74523808e1ea9e02d22d2eec9479c34e081d9547f94dde7",
+       "duration": 11.983333333333334,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "watch_end",
+        "loop_think"
+       ],
+       "storyId": "707605",
+       "fragmentId": "15",
+       "visualKey": "live2d:l2d_111001_076",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70760516",
+       "speaker": "法兰塔",
+       "text": "…奇怪，只要跟你说话，我好像就忘记了那些纠缠不休的阴影。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=374194&length=23427",
+         "label": "中文语音",
+         "duration": 5.998583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70760517",
+       "speaker": "法兰塔",
+       "text": "心里也变得十分宁静…倒是肚子有些饿了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/98d8122a71817778cc7ff9d50f475687a9e4ba29d87a29df6270f303fde31958?offset=786614&length=19547",
+         "label": "中文语音",
+         "duration": 5.541375,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70760518",
+       "speaker": "法兰塔",
+       "text": "…走吧。等吃完饭，我会把你带来的草药也喝掉的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/e206c275e4a80039a24511413706c2dfa7ca1eeba39878da088b339ecf3c455d?offset=666771&length=18133",
+         "label": "中文语音",
+         "duration": 4.871646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70760519",
+       "speaker": "旁白",
+       "text": "法兰塔喝完草药后便沉沉睡去。"
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "70760520",
+       "speaker": "旁白",
+       "text": "从那平静的睡颜能够推断，年轻的霍克加尔并未回到那个噩梦之中。"
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "70760521",
+       "speaker": "旁白",
+       "text": "或许是一个在碧空之下，尽情舒展羽翼的美梦吧。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "9d3664527a18d89b3c9400d4a30d467f228f7b3bd0ab1893043a7ac10c4b76c6"
+  },
+  "optionCount": 12,
+  "lines": [
+   {
+    "id": "70760501",
+    "speaker": "法兰塔",
+    "text": "必须磨练自身，变得更加强大。只有这样，才能够保护——",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_01_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=211768&length=30920",
+      "label": "中文语音",
+      "duration": 8.929292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760502",
+    "speaker": "法兰塔",
+    "text": "是谁？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "是霍克加尔认可的盟友。"
+     },
+     {
+      "slot": 1,
+      "text": "是路过的无辜人士。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_076_02_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/1b625ae59b1e05f8c18562c390c8019b486e626f3f89884a72bb082cff628519?offset=300097&length=2710",
+      "label": "中文语音",
+      "duration": 0.756229,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760503",
+    "speaker": "法兰塔",
+    "text": "原来是你…抱歉，我一直在训练，没注意到你来了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_03_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=344468&length=20094",
+      "label": "中文语音",
+      "duration": 5.502479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760504",
+    "speaker": "法兰塔",
+    "text": "今天的训练任务还没完成，请你…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你的状态很差。"
+     },
+     {
+      "slot": 1,
+      "text": "你在过度训练自己。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_076_04_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/98d8122a71817778cc7ff9d50f475687a9e4ba29d87a29df6270f303fde31958?offset=447829&length=12586",
+      "label": "中文语音",
+      "duration": 3.421104,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760505",
+    "speaker": "法兰塔",
+    "text": "…我知道。但是，除了不停地练习，我不知道自己还能做什么。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_05_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/429b286f1927ce68ff0e03afc7084be410049c60cc029448f6830af5ac833533?offset=725905&length=23051",
+      "label": "中文语音",
+      "duration": 6.248979,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760506",
+    "speaker": "法兰塔",
+    "text": "如果我拥有了力量，我就能阻止惨剧发生。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_06_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/ac1d9e1463e4be343882e393f7890bcbbe2ab36c14da9961186856473c76d6a0?offset=162096&length=17818",
+      "label": "中文语音",
+      "duration": 4.674,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760507",
+    "speaker": "法兰塔",
+    "text": "我发誓要成为最锐利的枪，击碎过去的阴影，带领族人们走向光明的未来。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_07_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=974381&length=29404",
+      "label": "中文语音",
+      "duration": 7.689917,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760508",
+    "speaker": "法兰塔",
+    "text": "所以，我不能停下。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我很担心你。"
+     },
+     {
+      "slot": 1,
+      "text": "我们都很担心你。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_076_08_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/113d72e6c98162917de5accc07fb256bdcceb99722a3d8226ddfe5f48079963a?offset=729473&length=13450",
+      "label": "中文语音",
+      "duration": 3.758875,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760509",
+    "speaker": "法兰塔",
+    "text": "可是，我…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "再强大的战士也需要休息。"
+     },
+     {
+      "slot": 1,
+      "text": "再锐利的枪也需要养护。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_076_09_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=143006&length=9481",
+      "label": "中文语音",
+      "duration": 2.680208,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760510",
+    "speaker": "法兰塔",
+    "text": "…一旦闭上眼睛，巨刺凶鸟袭击时发生的事情就会在我脑海中重演。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_12_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/ef7f5516d736ea62f1596ed1ecbfa03dc2e82e58cb2589926a74c0e50593187b?offset=244893&length=28981",
+      "label": "中文语音",
+      "duration": 7.574333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760511",
+    "speaker": "法兰塔",
+    "text": "只有拿起枪，才能驱散心中的恐惧与软弱。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_13_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/63eb61f71ec4e74879a9608e6aed3e6b967688a641400ea5f58d87d0c9df38c9?offset=510016&length=21627",
+      "label": "中文语音",
+      "duration": 5.790021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760512",
+    "speaker": "法兰塔",
+    "text": "我明白自己需要休息，但不知道要怎样才能平静下来。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_14_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/b64a120b629265c5000789f90ecaa169c261a81c757d23ae85374271cfc94928?offset=564402&length=18869",
+      "label": "中文语音",
+      "duration": 5.373042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760513",
+    "speaker": "法兰塔",
+    "text": "…现在，我该怎么做才好？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "吃饭的时间到了。"
+     },
+     {
+      "slot": 1,
+      "text": "不如一起去吃饭吧。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_076_15_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/a49b91a8afe70a98fb7dedd079df2625c63b4f545240b14f178a19afe617fd54?offset=504566&length=13703",
+      "label": "中文语音",
+      "duration": 4.022188,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760514",
+    "speaker": "法兰塔",
+    "text": "吃饭…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我带了「五色煎椒」。"
+     },
+     {
+      "slot": 1,
+      "text": "我带了「秘制辣椒酱」。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_076_16_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/672a44a5a48e242e9414abf3356d7dcf6debe97c27644ea00f2831c21922e274?offset=892408&length=3503",
+      "label": "中文语音",
+      "duration": 0.902563,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760515",
+    "speaker": "法兰塔",
+    "text": "真的吗？我明明闻到了草药的味道。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_17_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=487618&length=16792",
+      "label": "中文语音",
+      "duration": 4.515083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760516",
+    "speaker": "法兰塔",
+    "text": "…奇怪，只要跟你说话，我好像就忘记了那些纠缠不休的阴影。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_18_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=374194&length=23427",
+      "label": "中文语音",
+      "duration": 5.998583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760517",
+    "speaker": "法兰塔",
+    "text": "心里也变得十分宁静…倒是肚子有些饿了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_19_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/98d8122a71817778cc7ff9d50f475687a9e4ba29d87a29df6270f303fde31958?offset=786614&length=19547",
+      "label": "中文语音",
+      "duration": 5.541375,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760518",
+    "speaker": "法兰塔",
+    "text": "…走吧。等吃完饭，我会把你带来的草药也喝掉的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_076_20_111001",
+    "audio": [
+     {
+      "url": "/api/media/v1/e206c275e4a80039a24511413706c2dfa7ca1eeba39878da088b339ecf3c455d?offset=666771&length=18133",
+      "label": "中文语音",
+      "duration": 4.871646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70760519",
+    "speaker": "旁白",
+    "text": "法兰塔喝完草药后便沉沉睡去。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70760520",
+    "speaker": "旁白",
+    "text": "从那平静的睡颜能够推断，年轻的霍克加尔并未回到那个噩梦之中。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70760521",
+    "speaker": "旁白",
+    "text": "或许是一个在碧空之下，尽情舒展羽翼的美梦吧。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10076",
+   "storyId": "707605",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "法兰塔-碧空之下",
+   "href": "/reading/9000005"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "破坏"
+  ],
+  "属性": [
+   "破韧值"
+  ]
+ }
+}

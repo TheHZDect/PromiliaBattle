@@ -1,0 +1,2051 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10149",
+ "uid": "soulessence:10149",
+ "title": "失控飞行",
+ "subtitle": "增幅 · 4星",
+ "summary": "天才机关师的得意之作，火力翻倍的高速机关鸢。 作为唯一被邀请参观此物试飞的对象，欣赏的同时务必要注意安全。",
+ "body": "天才机关师的得意之作，火力翻倍的高速机关鸢。\n作为唯一被邀请参观此物试飞的对象，欣赏的同时务必要注意安全。",
+ "category": "增幅",
+ "tags": [
+  "4星",
+  "增幅"
+ ],
+ "image": {
+  "url": "/api/media/v1/973e7b61104437ca075500df6d45901d12634f4acc5393fab40dafc384ff2a07",
+  "alt": "失控飞行 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "增幅"
+  },
+  {
+   "label": "属性",
+   "value": "超限强度固定加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "309"
+  },
+  {
+   "label": "基础攻击",
+   "value": "59"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "14"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2131"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "404"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "99"
+  },
+  {
+   "label": "超限强度固定加成",
+   "value": "31"
+  },
+  {
+   "label": "80超限强度固定加成",
+   "value": "170"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10149",
+  "primaryId": "10149"
+ },
+ "soulCover": {
+  "sha256": "973e7b61104437ca075500df6d45901d12634f4acc5393fab40dafc384ff2a07",
+  "sourceHandle": "native:2302423:soulessence:10149:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "3fe816c3b1e7abda97435b65727f0399f8be9d670742c02b76236f4eac9cc23e",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10149",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     59,
+     63,
+     67,
+     72,
+     76,
+     81,
+     85,
+     89,
+     94,
+     98,
+     103,
+     107,
+     111,
+     116,
+     120,
+     124,
+     129,
+     133,
+     138,
+     142,
+     146,
+     151,
+     155,
+     159,
+     164,
+     168,
+     173,
+     177,
+     181,
+     186,
+     190,
+     194,
+     199,
+     203,
+     208,
+     212,
+     216,
+     221,
+     225,
+     229,
+     234,
+     238,
+     243,
+     247,
+     251,
+     256,
+     260,
+     264,
+     269,
+     273,
+     278,
+     282,
+     286,
+     291,
+     295,
+     299,
+     304,
+     308,
+     313,
+     317,
+     321,
+     326,
+     330,
+     334,
+     339,
+     343,
+     348,
+     352,
+     356,
+     361,
+     365,
+     369,
+     374,
+     378,
+     383,
+     387,
+     391,
+     396,
+     400,
+     404,
+     409,
+     413,
+     418,
+     422,
+     426,
+     431,
+     435,
+     439,
+     444,
+     448,
+     453,
+     457,
+     461,
+     466,
+     470,
+     474,
+     479,
+     483,
+     488,
+     492
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     309,
+     333,
+     356,
+     379,
+     402,
+     425,
+     448,
+     471,
+     494,
+     517,
+     540,
+     563,
+     586,
+     609,
+     632,
+     655,
+     678,
+     701,
+     724,
+     748,
+     771,
+     794,
+     817,
+     840,
+     863,
+     886,
+     909,
+     932,
+     955,
+     978,
+     1001,
+     1024,
+     1047,
+     1070,
+     1093,
+     1116,
+     1139,
+     1163,
+     1186,
+     1209,
+     1232,
+     1255,
+     1278,
+     1301,
+     1324,
+     1347,
+     1370,
+     1393,
+     1416,
+     1439,
+     1462,
+     1485,
+     1508,
+     1531,
+     1554,
+     1578,
+     1601,
+     1624,
+     1647,
+     1670,
+     1693,
+     1716,
+     1739,
+     1762,
+     1785,
+     1808,
+     1831,
+     1854,
+     1877,
+     1900,
+     1923,
+     1946,
+     1969,
+     1993,
+     2016,
+     2039,
+     2062,
+     2085,
+     2108,
+     2131,
+     2154,
+     2177,
+     2200,
+     2223,
+     2246,
+     2269,
+     2292,
+     2315,
+     2338,
+     2361,
+     2384,
+     2408,
+     2431,
+     2454,
+     2477,
+     2500,
+     2523,
+     2546,
+     2569,
+     2592
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "2229",
+    "name": "超限强度固定加成",
+    "isRatio": false,
+    "values": [
+     31,
+     31,
+     31,
+     31,
+     39,
+     39,
+     39,
+     39,
+     39,
+     48,
+     48,
+     48,
+     48,
+     48,
+     57,
+     57,
+     57,
+     57,
+     57,
+     66,
+     66,
+     66,
+     66,
+     66,
+     74,
+     74,
+     74,
+     74,
+     74,
+     83,
+     83,
+     83,
+     83,
+     83,
+     92,
+     92,
+     92,
+     92,
+     92,
+     100,
+     100,
+     100,
+     100,
+     100,
+     109,
+     109,
+     109,
+     109,
+     109,
+     118,
+     118,
+     118,
+     118,
+     118,
+     127,
+     127,
+     127,
+     127,
+     127,
+     135,
+     135,
+     135,
+     135,
+     135,
+     144,
+     144,
+     144,
+     144,
+     144,
+     153,
+     153,
+     153,
+     153,
+     153,
+     161,
+     161,
+     161,
+     161,
+     161,
+     170,
+     170,
+     170,
+     170,
+     170,
+     179,
+     179,
+     179,
+     179,
+     179,
+     188,
+     188,
+     188,
+     188,
+     188,
+     196,
+     196,
+     196,
+     196,
+     196,
+     205
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900220",
+    "level": 1,
+    "name": "失控飞行",
+    "description": "携带者在场，获得火印记时，全队超限强度提高7%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者在场，获得火印记时，全队超限强度提高"
+     },
+     {
+      "text": "7%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900220",
+    "level": 2,
+    "name": "失控飞行",
+    "description": "携带者在场，获得火印记时，全队超限强度提高8.75%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者在场，获得火印记时，全队超限强度提高"
+     },
+     {
+      "text": "8.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900220",
+    "level": 3,
+    "name": "失控飞行",
+    "description": "携带者在场，获得火印记时，全队超限强度提高10.5%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者在场，获得火印记时，全队超限强度提高"
+     },
+     {
+      "text": "10.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900220",
+    "level": 4,
+    "name": "失控飞行",
+    "description": "携带者在场，获得火印记时，全队超限强度提高12.25%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者在场，获得火印记时，全队超限强度提高"
+     },
+     {
+      "text": "12.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900220",
+    "level": 5,
+    "name": "失控飞行",
+    "description": "携带者在场，获得火印记时，全队超限强度提高14%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者在场，获得火印记时，全队超限强度提高"
+     },
+     {
+      "text": "14%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "增幅"
+ },
+ "skills": [
+  {
+   "id": "1900220",
+   "title": "失控飞行",
+   "body": "携带者在场，获得火印记时，全队超限强度提高7%，持续24秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "失控飞行",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者在场，获得火印记时，全队超限强度提高7%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者在场，获得火印记时，全队超限强度提高"
+      },
+      {
+       "text": "7%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者在场，获得火印记时，全队超限强度提高8.75%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者在场，获得火印记时，全队超限强度提高"
+      },
+      {
+       "text": "8.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者在场，获得火印记时，全队超限强度提高10.5%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者在场，获得火印记时，全队超限强度提高"
+      },
+      {
+       "text": "10.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者在场，获得火印记时，全队超限强度提高12.25%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者在场，获得火印记时，全队超限强度提高"
+      },
+      {
+       "text": "12.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者在场，获得火印记时，全队超限强度提高14%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者在场，获得火印记时，全队超限强度提高"
+      },
+      {
+       "text": "14%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "714900",
+  "title": "失控飞行",
+  "sourceRowCount": 17,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "18:0",
+   "nodes": {
+    "18:0": {
+     "lines": [
+      {
+       "id": "71490001",
+       "speaker": "寒悠悠",
+       "text": "虽说从开始设计到制作完成花了本小姐不少的时间…",
+       "audio": [
+        {
+         "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=847202&length=14961",
+         "label": "中文语音",
+         "duration": 3.653583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71490002",
+       "speaker": "寒悠悠",
+       "text": "但效果还算可以嘛！",
+       "audio": [
+        {
+         "url": "/api/media/v1/ef7f5516d736ea62f1596ed1ecbfa03dc2e82e58cb2589926a74c0e50593187b?offset=29936&length=7594",
+         "label": "中文语音",
+         "duration": 1.862583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71490003",
+       "speaker": "寒悠悠",
+       "text": "这个爆发力和速度，普通的机关鸢根本比不上…哼哼。",
+       "audio": [
+        {
+         "url": "/api/media/v1/89008d2f341e4fc1fd068616b4b5878ee1ab76c9d4691e87a006e0650a02ce81?offset=881758&length=18270",
+         "label": "中文语音",
+         "duration": 4.421417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "好厉害！",
+       "next": "4:0"
+      },
+      {
+       "text": "一下子就飞出去了。",
+       "next": "4:0"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71490004",
+       "speaker": "寒悠悠",
+       "text": "要说可以改进的地方那还是有的…比如目前还不能载人。",
+       "audio": [
+        {
+         "url": "/api/media/v1/a9387de7b91bb43329dc1efef58dfddb6af51659e840538fea9fe2abe8bc6290?offset=671768&length=21454",
+         "label": "中文语音",
+         "duration": 5.102146,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71490005",
+       "speaker": "寒悠悠",
+       "text": "所以只好辛苦你借助奇波的力量在旁边陪我啦！",
+       "audio": [
+        {
+         "url": "/api/media/v1/ac1d9e1463e4be343882e393f7890bcbbe2ab36c14da9961186856473c76d6a0?offset=245983&length=14116",
+         "label": "中文语音",
+         "duration": 3.422188,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71490006",
+       "speaker": "寒悠悠",
+       "text": "…这样也算是两个人一起兜风吧？",
+       "audio": [
+        {
+         "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1127262&length=12875",
+         "label": "中文语音",
+         "duration": 3.214063,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71490007",
+       "speaker": "寒悠悠",
+       "text": "——欸？！",
+       "audio": [
+        {
+         "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=272638&length=3139",
+         "label": "中文语音",
+         "duration": 0.740729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "choices": [
+      {
+       "text": "怎么了？",
+       "next": "8:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "6d7084e1daf47ee844a6a7ba",
+       "kind": "spine",
+       "url": "/api/media/v1/a4340e8ea74f2a256b431dc2c6dd9632188b7f18998c2fba19358676a2768486",
+       "posterUrl": "/api/media/v1/a26819bcb59ebdf80b12f549f42876a6af5781f8fe8a1fe12840de6b80ebf816",
+       "duration": 6.516666666666667,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action2_action",
+        "action2_loop"
+       ],
+       "storyId": "714900",
+       "fragmentId": "7",
+       "visualKey": "spine:spi_101003_149_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71490008",
+       "speaker": "寒悠悠",
+       "text": "——不、不好了！机关鸢的把手…断掉了啊！",
+       "audio": [
+        {
+         "url": "/api/media/v1/2fae98d97575836e2c68346dde72158a60ab869350780cf0e81722bab64e3d5c?offset=587096&length=20777",
+         "label": "中文语音",
+         "duration": 4.286625,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71490009",
+       "speaker": "寒悠悠",
+       "text": "怎么办，要怎么办？先保持平衡吗？这可是在天上啊！",
+       "audio": [
+        {
+         "url": "/api/media/v1/8f26aeee91524727cc04909ff863ba15a819f6ea62eb2df65999f6d9d77fe192?offset=75288&length=24713",
+         "label": "中文语音",
+         "duration": 5.005083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0",
+     "choices": [
+      {
+       "text": "先把速度降下来！",
+       "next": "10:0"
+      },
+      {
+       "text": "等我过去接应你！",
+       "next": "10:0"
+      }
+     ]
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71490010",
+       "speaker": "寒悠悠",
+       "text": "欸？你是笨蛋吗？万一撞到的话你也会受伤的啊！",
+       "audio": [
+        {
+         "url": "/api/media/v1/fc79f81fa4225981c7f23761fffcc7cdb143b19b995c50f561dfc8d181cecbb2?offset=697851&length=20894",
+         "label": "中文语音",
+         "duration": 4.396688,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0",
+     "choices": [
+      {
+       "text": "相信我，不会的。",
+       "next": "11:0"
+      },
+      {
+       "text": "我一定能接住你的。",
+       "next": "11:0"
+      }
+     ]
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71490011",
+       "speaker": "寒悠悠",
+       "text": "…我知道了，根本劝不动你嘛。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1b4e2511d140585f15c03b43e796d9609f72c2ddd63a2baa40d40e90ed6ca0c2?offset=281812&length=16716",
+         "label": "中文语音",
+         "duration": 3.790458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71490012",
+       "speaker": "寒悠悠",
+       "text": "本小姐可是机关方面的天才，一次测试失误根本算不了什么！",
+       "audio": [
+        {
+         "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=398326&length=19061",
+         "label": "中文语音",
+         "duration": 4.582229,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71490013",
+       "speaker": "寒悠悠",
+       "text": "我一定会控制好它让你靠过来的…",
+       "audio": [
+        {
+         "url": "/api/media/v1/ba66beff30c51930450036c78b46353eef90f9cbf6a61705b2c67a25300b03e5?offset=31644&length=10885",
+         "label": "中文语音",
+         "duration": 2.678604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "71490014",
+       "speaker": "寒悠悠",
+       "text": "所以，到时候你也一定要好好接住我才行！",
+       "audio": [
+        {
+         "url": "/api/media/v1/e206c275e4a80039a24511413706c2dfa7ca1eeba39878da088b339ecf3c455d?offset=426829&length=12856",
+         "label": "中文语音",
+         "duration": 3.367583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0",
+     "choices": [
+      {
+       "text": "没问题！",
+       "next": "15:0"
+      },
+      {
+       "text": "我保证！",
+       "next": "15:0"
+      }
+     ]
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "71490015",
+       "speaker": "旁白",
+       "text": "少女的神情变得专注，她调动着全身的力量用来保持平衡。"
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "71490016",
+       "speaker": "旁白",
+       "text": "在失控的机关鸢放缓速度之后，飞翔的奇波慢慢靠近了她。"
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "71490017",
+       "speaker": "旁白",
+       "text": "少女鼓足勇气，轻盈一跃——\n终于落入令人安心的怀抱之中。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "7c7c25a97edd14aa858499f3819ef7e9fa494c52258508dcdc1bcf5fffcdffff"
+  },
+  "optionCount": 9,
+  "lines": [
+   {
+    "id": "71490001",
+    "speaker": "寒悠悠",
+    "text": "虽说从开始设计到制作完成花了本小姐不少的时间…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_01_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=847202&length=14961",
+      "label": "中文语音",
+      "duration": 3.653583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490002",
+    "speaker": "寒悠悠",
+    "text": "但效果还算可以嘛！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_02_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/ef7f5516d736ea62f1596ed1ecbfa03dc2e82e58cb2589926a74c0e50593187b?offset=29936&length=7594",
+      "label": "中文语音",
+      "duration": 1.862583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490003",
+    "speaker": "寒悠悠",
+    "text": "这个爆发力和速度，普通的机关鸢根本比不上…哼哼。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "好厉害！"
+     },
+     {
+      "slot": 1,
+      "text": "一下子就飞出去了。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_149_03_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/89008d2f341e4fc1fd068616b4b5878ee1ab76c9d4691e87a006e0650a02ce81?offset=881758&length=18270",
+      "label": "中文语音",
+      "duration": 4.421417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490004",
+    "speaker": "寒悠悠",
+    "text": "要说可以改进的地方那还是有的…比如目前还不能载人。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_04_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/a9387de7b91bb43329dc1efef58dfddb6af51659e840538fea9fe2abe8bc6290?offset=671768&length=21454",
+      "label": "中文语音",
+      "duration": 5.102146,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490005",
+    "speaker": "寒悠悠",
+    "text": "所以只好辛苦你借助奇波的力量在旁边陪我啦！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_05_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/ac1d9e1463e4be343882e393f7890bcbbe2ab36c14da9961186856473c76d6a0?offset=245983&length=14116",
+      "label": "中文语音",
+      "duration": 3.422188,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490006",
+    "speaker": "寒悠悠",
+    "text": "…这样也算是两个人一起兜风吧？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_06_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1127262&length=12875",
+      "label": "中文语音",
+      "duration": 3.214063,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490007",
+    "speaker": "寒悠悠",
+    "text": "——欸？！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "怎么了？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_149_07_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=272638&length=3139",
+      "label": "中文语音",
+      "duration": 0.740729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490008",
+    "speaker": "寒悠悠",
+    "text": "——不、不好了！机关鸢的把手…断掉了啊！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_08_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/2fae98d97575836e2c68346dde72158a60ab869350780cf0e81722bab64e3d5c?offset=587096&length=20777",
+      "label": "中文语音",
+      "duration": 4.286625,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490009",
+    "speaker": "寒悠悠",
+    "text": "怎么办，要怎么办？先保持平衡吗？这可是在天上啊！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "先把速度降下来！"
+     },
+     {
+      "slot": 1,
+      "text": "等我过去接应你！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_149_09_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/8f26aeee91524727cc04909ff863ba15a819f6ea62eb2df65999f6d9d77fe192?offset=75288&length=24713",
+      "label": "中文语音",
+      "duration": 5.005083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490010",
+    "speaker": "寒悠悠",
+    "text": "欸？你是笨蛋吗？万一撞到的话你也会受伤的啊！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "相信我，不会的。"
+     },
+     {
+      "slot": 1,
+      "text": "我一定能接住你的。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_149_10_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/fc79f81fa4225981c7f23761fffcc7cdb143b19b995c50f561dfc8d181cecbb2?offset=697851&length=20894",
+      "label": "中文语音",
+      "duration": 4.396688,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490011",
+    "speaker": "寒悠悠",
+    "text": "…我知道了，根本劝不动你嘛。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_11_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/1b4e2511d140585f15c03b43e796d9609f72c2ddd63a2baa40d40e90ed6ca0c2?offset=281812&length=16716",
+      "label": "中文语音",
+      "duration": 3.790458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490012",
+    "speaker": "寒悠悠",
+    "text": "本小姐可是机关方面的天才，一次测试失误根本算不了什么！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_12_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=398326&length=19061",
+      "label": "中文语音",
+      "duration": 4.582229,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490013",
+    "speaker": "寒悠悠",
+    "text": "我一定会控制好它让你靠过来的…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_149_13_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/ba66beff30c51930450036c78b46353eef90f9cbf6a61705b2c67a25300b03e5?offset=31644&length=10885",
+      "label": "中文语音",
+      "duration": 2.678604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490014",
+    "speaker": "寒悠悠",
+    "text": "所以，到时候你也一定要好好接住我才行！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "没问题！"
+     },
+     {
+      "slot": 1,
+      "text": "我保证！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_149_14_101003",
+    "audio": [
+     {
+      "url": "/api/media/v1/e206c275e4a80039a24511413706c2dfa7ca1eeba39878da088b339ecf3c455d?offset=426829&length=12856",
+      "label": "中文语音",
+      "duration": 3.367583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71490015",
+    "speaker": "旁白",
+    "text": "少女的神情变得专注，她调动着全身的力量用来保持平衡。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "71490016",
+    "speaker": "旁白",
+    "text": "在失控的机关鸢放缓速度之后，飞翔的奇波慢慢靠近了她。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "71490017",
+    "speaker": "旁白",
+    "text": "少女鼓足勇气，轻盈一跃——\n终于落入令人安心的怀抱之中。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10149",
+   "storyId": "714900",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "寒悠悠-失控飞行",
+   "href": "/reading/9000025"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "增幅"
+  ],
+  "属性": [
+   "超限强度固定加成"
+  ]
+ }
+}

@@ -1,0 +1,2401 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10147",
+ "uid": "soulessence:10147",
+ "title": "充能时间",
+ "subtitle": "破坏 · 5星",
+ "summary": "「凉凉的石头，能吃饱。 漂亮的大树下，能乘凉。 星临者答应，陪着我…」",
+ "body": "「凉凉的石头，能吃饱。\n漂亮的大树下，能乘凉。\n星临者答应，陪着我…」",
+ "category": "破坏",
+ "tags": [
+  "5星",
+  "破坏"
+ ],
+ "image": {
+  "url": "/api/media/v1/3fcf82a2075489153c5bfb5575be05a30b49a935bb3df9785e287f746b0091ce",
+  "alt": "充能时间 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "破坏"
+  },
+  {
+   "label": "属性",
+   "value": "破韧值"
+  },
+  {
+   "label": "基础生命",
+   "value": "430"
+  },
+  {
+   "label": "基础攻击",
+   "value": "76"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "19"
+  },
+  {
+   "label": "破韧值",
+   "value": "27"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2960"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "522"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "132"
+  },
+  {
+   "label": "80破韧值",
+   "value": "149"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10147",
+  "primaryId": "10147"
+ },
+ "soulCover": {
+  "sha256": "3fcf82a2075489153c5bfb5575be05a30b49a935bb3df9785e287f746b0091ce",
+  "sourceHandle": "native:2302423:soulessence:10147:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "9e4e97fe9a218dbb9544e4fcebdc18297f5c740c67a81161d3e6399a1d379928",
+  "viewportSource": "CubismModelAdaption:parent-height",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10147",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     76,
+     81,
+     87,
+     93,
+     98,
+     104,
+     110,
+     115,
+     121,
+     127,
+     132,
+     138,
+     144,
+     149,
+     155,
+     161,
+     166,
+     172,
+     177,
+     183,
+     189,
+     194,
+     200,
+     206,
+     211,
+     217,
+     223,
+     228,
+     234,
+     240,
+     245,
+     251,
+     257,
+     262,
+     268,
+     274,
+     279,
+     285,
+     290,
+     296,
+     302,
+     307,
+     313,
+     319,
+     324,
+     330,
+     336,
+     341,
+     347,
+     353,
+     358,
+     364,
+     370,
+     375,
+     381,
+     386,
+     392,
+     398,
+     403,
+     409,
+     415,
+     420,
+     426,
+     432,
+     437,
+     443,
+     449,
+     454,
+     460,
+     466,
+     471,
+     477,
+     482,
+     488,
+     494,
+     499,
+     505,
+     511,
+     516,
+     522,
+     528,
+     533,
+     539,
+     545,
+     550,
+     556,
+     562,
+     567,
+     573,
+     579,
+     584,
+     590,
+     595,
+     601,
+     607,
+     612,
+     618,
+     624,
+     629,
+     635
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     19,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     29,
+     30,
+     32,
+     33,
+     35,
+     36,
+     38,
+     39,
+     40,
+     42,
+     43,
+     45,
+     46,
+     48,
+     49,
+     50,
+     52,
+     53,
+     55,
+     56,
+     58,
+     59,
+     60,
+     62,
+     63,
+     65,
+     66,
+     67,
+     69,
+     70,
+     72,
+     73,
+     75,
+     76,
+     77,
+     79,
+     80,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     92,
+     93,
+     95,
+     96,
+     97,
+     99,
+     100,
+     102,
+     103,
+     104,
+     106,
+     107,
+     109,
+     110,
+     112,
+     113,
+     114,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     129,
+     130,
+     132,
+     133,
+     134,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     146,
+     147,
+     149,
+     150,
+     151,
+     153,
+     154,
+     156,
+     157,
+     159,
+     160
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     430,
+     462,
+     494,
+     526,
+     558,
+     590,
+     622,
+     654,
+     686,
+     718,
+     750,
+     782,
+     814,
+     846,
+     878,
+     910,
+     942,
+     974,
+     1006,
+     1038,
+     1070,
+     1102,
+     1134,
+     1166,
+     1198,
+     1230,
+     1262,
+     1294,
+     1326,
+     1358,
+     1391,
+     1423,
+     1455,
+     1487,
+     1519,
+     1551,
+     1583,
+     1615,
+     1647,
+     1679,
+     1711,
+     1743,
+     1775,
+     1807,
+     1839,
+     1871,
+     1903,
+     1935,
+     1967,
+     1999,
+     2031,
+     2063,
+     2095,
+     2127,
+     2159,
+     2191,
+     2223,
+     2255,
+     2287,
+     2319,
+     2351,
+     2383,
+     2415,
+     2447,
+     2479,
+     2511,
+     2543,
+     2575,
+     2607,
+     2639,
+     2671,
+     2703,
+     2735,
+     2767,
+     2799,
+     2831,
+     2864,
+     2896,
+     2928,
+     2960,
+     2992,
+     3024,
+     3056,
+     3088,
+     3120,
+     3152,
+     3184,
+     3216,
+     3248,
+     3280,
+     3312,
+     3344,
+     3376,
+     3408,
+     3440,
+     3472,
+     3504,
+     3536,
+     3568,
+     3600
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "values": [
+     27,
+     27,
+     27,
+     27,
+     35,
+     35,
+     35,
+     35,
+     35,
+     42,
+     42,
+     42,
+     42,
+     42,
+     50,
+     50,
+     50,
+     50,
+     50,
+     58,
+     58,
+     58,
+     58,
+     58,
+     65,
+     65,
+     65,
+     65,
+     65,
+     73,
+     73,
+     73,
+     73,
+     73,
+     81,
+     81,
+     81,
+     81,
+     81,
+     88,
+     88,
+     88,
+     88,
+     88,
+     96,
+     96,
+     96,
+     96,
+     96,
+     104,
+     104,
+     104,
+     104,
+     104,
+     111,
+     111,
+     111,
+     111,
+     111,
+     119,
+     119,
+     119,
+     119,
+     119,
+     126,
+     126,
+     126,
+     126,
+     126,
+     134,
+     134,
+     134,
+     134,
+     134,
+     142,
+     142,
+     142,
+     142,
+     142,
+     149,
+     149,
+     149,
+     149,
+     149,
+     157,
+     157,
+     157,
+     157,
+     157,
+     165,
+     165,
+     165,
+     165,
+     165,
+     172,
+     172,
+     172,
+     172,
+     172,
+     180
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900110",
+    "level": 1,
+    "name": "充能时间",
+    "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高18%。携带者消耗水印记或木印记时，使全队重击伤害提高14%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+     },
+     {
+      "text": "18%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+     },
+     {
+      "text": "14%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900110",
+    "level": 2,
+    "name": "充能时间",
+    "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高22.5%。携带者消耗水印记或木印记时，使全队重击伤害提高17.5%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+     },
+     {
+      "text": "22.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900110",
+    "level": 3,
+    "name": "充能时间",
+    "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高27%。携带者消耗水印记或木印记时，使全队重击伤害提高21%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+     },
+     {
+      "text": "27%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+     },
+     {
+      "text": "21%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900110",
+    "level": 4,
+    "name": "充能时间",
+    "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高31.5%。携带者消耗水印记或木印记时，使全队重击伤害提高24.5%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+     },
+     {
+      "text": "31.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+     },
+     {
+      "text": "24.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900110",
+    "level": 5,
+    "name": "充能时间",
+    "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高36%。携带者消耗水印记或木印记时，使全队重击伤害提高28%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+     },
+     {
+      "text": "36%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+     },
+     {
+      "text": "28%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "破坏"
+ },
+ "skills": [
+  {
+   "id": "1900110",
+   "title": "充能时间",
+   "body": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高18%。携带者消耗水印记或木印记时，使全队重击伤害提高14%，持续24秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "充能时间",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高18%。携带者消耗水印记或木印记时，使全队重击伤害提高14%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+      },
+      {
+       "text": "18%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+      },
+      {
+       "text": "14%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高22.5%。携带者消耗水印记或木印记时，使全队重击伤害提高17.5%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+      },
+      {
+       "text": "22.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高27%。携带者消耗水印记或木印记时，使全队重击伤害提高21%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+      },
+      {
+       "text": "27%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+      },
+      {
+       "text": "21%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高31.5%。携带者消耗水印记或木印记时，使全队重击伤害提高24.5%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+      },
+      {
+       "text": "31.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+      },
+      {
+       "text": "24.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高36%。携带者消耗水印记或木印记时，使全队重击伤害提高28%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放入场型星携技后6秒内，自身重击时的架势破坏效率提高"
+      },
+      {
+       "text": "36%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。携带者消耗水印记或木印记时，使全队重击伤害提高"
+      },
+      {
+       "text": "28%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "714700",
+  "title": "充能时间",
+  "sourceRowCount": 22,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "71470001",
+       "speaker": "阿比",
+       "text": "啊呜，啊呜…",
+       "audio": [
+        {
+         "url": "/api/media/v1/d7a70e7d3037b6f7ff44bb4150a93422432671d8a9fea659112dd8a32ca59a97?offset=1144490&length=26332",
+         "label": "中文语音",
+         "duration": 7.254396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_107003_147_usm:714700:1",
+       "kind": "video",
+       "url": "/api/video/v1/0da9bbca230118b3601e513e303f710b3f72c595c1d92151d2ddc809383af053",
+       "posterUrl": "/api/media/v1/592e9ce36f1e45666d0c5cd593c84eda9249a07a2e7fe65fd6a5afdba55e7e01",
+       "duration": 14.3,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "714700",
+       "fragmentId": "1",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:0da9bbca230118b3601e513e303f710b3f72c595c1d92151d2ddc809383af053",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "d769fb6dafe7dbaf719d16f0c2cb0299213b9144fb4d24284d14c72a77f66c1a",
+         "ivfSha256": "ec4e5c9217776552604b29189f19e243198b68ff2e961eacf4102eaedbc645db",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71470002",
+       "speaker": "阿比",
+       "text": "在故乡的大树下面，能找到那种青色的、亮亮的石头。很大一个，吃起来嘎嘣嘎嘣。",
+       "audio": [
+        {
+         "url": "/api/media/v1/b65e1b4aaeea5b0aeb13485e14478bb1053d678d66710f9bf72fa184fe847583?offset=93250&length=48788",
+         "label": "中文语音",
+         "duration": 11.286063,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71470003",
+       "speaker": "阿比",
+       "text": "宝蓝雏龙的伙伴们，都喜欢吃。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ac6f6bf34a25cd9f7b6c41d8f145ccd4c105ffefbe3a9143928a478af3e73240?offset=1007820&length=16872",
+         "label": "中文语音",
+         "duration": 3.695604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71470004",
+       "speaker": "阿比",
+       "text": "找到石头的话，大家就不用吃「营养剂」了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/d253b1eeb50267182bfb06a40ff5095fd992e5e5e7698cc1d3fe8be1a7fe9d9e?offset=0&length=22136",
+         "label": "中文语音",
+         "duration": 4.894417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "「营养剂」？",
+       "next": "5:0"
+      },
+      {
+       "text": "是洛斯兰瑟的食物吗？",
+       "next": "5:0"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71470005",
+       "speaker": "阿比",
+       "text": "嗯，但好像只有我们在吃。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1b4e2511d140585f15c03b43e796d9609f72c2ddd63a2baa40d40e90ed6ca0c2?offset=605059&length=17773",
+         "label": "中文语音",
+         "duration": 4.774896,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71470006",
+       "speaker": "阿比",
+       "text": "精灵姐姐们只要有水果就够了…不明白她们为什么不会饿。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=698477&length=29524",
+         "label": "中文语音",
+         "duration": 6.814333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "visuals": [
+      {
+       "id": "ebc0799684720013ec904b3d",
+       "kind": "live2d",
+       "url": "/api/media/v1/fe6805af4504a9ca1b59194609100b11e2cb7dba1906d97a92b0cf4ad86bb504",
+       "posterUrl": "/api/media/v1/ed27228530f3438cfeb332508602c13d412b13c64fe8343397e74a43b0c8e51d",
+       "duration": 7.166666666666667,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_normal2"
+       ],
+       "storyId": "714700",
+       "fragmentId": "6",
+       "visualKey": "live2d:l2d_107003_147",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71470007",
+       "speaker": "阿比",
+       "text": "「营养剂」能填饱肚子，却不能让大家开心起来。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1b625ae59b1e05f8c18562c390c8019b486e626f3f89884a72bb082cff628519?offset=54719&length=27080",
+         "label": "中文语音",
+         "duration": 6.518354,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "visuals": [
+      {
+       "id": "1e4688b48b37e543dbdf4171",
+       "kind": "live2d",
+       "url": "/api/media/v1/0139789f6668103cb301ab2fd75247c5a3c7dce56de217305c1477c930d78a9b",
+       "posterUrl": "/api/media/v1/ed27228530f3438cfeb332508602c13d412b13c64fe8343397e74a43b0c8e51d",
+       "duration": 6.816666666666666,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_normal2"
+       ],
+       "storyId": "714700",
+       "fragmentId": "7",
+       "visualKey": "live2d:l2d_107003_147",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71470008",
+       "speaker": "阿比",
+       "text": "…果然，还是石头更好。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ac1d9e1463e4be343882e393f7890bcbbe2ab36c14da9961186856473c76d6a0?offset=350156&length=17632",
+         "label": "中文语音",
+         "duration": 4.662438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "choices": [
+      {
+       "text": "石头…很好吃吗？",
+       "next": "9:0"
+      },
+      {
+       "text": "石头是什么味道？",
+       "next": "9:0"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71470009",
+       "speaker": "阿比",
+       "text": "唔…石头的味道有点凉，甜甜的，很好吃。",
+       "audio": [
+        {
+         "url": "/api/media/v1/40310bf86a57c4d778b1928f210493e2cb4cdafee7e82bc870a4fdab2f5482ff?offset=977079&length=30641",
+         "label": "中文语音",
+         "duration": 7.635042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71470010",
+       "speaker": "阿比",
+       "text": "咬开的时候，鼻子里也都是香味。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=1038215&length=17957",
+         "label": "中文语音",
+         "duration": 4.310688,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71470011",
+       "speaker": "阿比",
+       "text": "然后我会觉得很开心！",
+       "audio": [
+        {
+         "url": "/api/media/v1/ef7f5516d736ea62f1596ed1ecbfa03dc2e82e58cb2589926a74c0e50593187b?offset=436423&length=14402",
+         "label": "中文语音",
+         "duration": 3.098771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71470012",
+       "speaker": "阿比",
+       "text": "没有讨厌的饿肚子的感觉，身体也变得非常温暖…能动起来了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/63eb61f71ec4e74879a9608e6aed3e6b967688a641400ea5f58d87d0c9df38c9?offset=981194&length=42377",
+         "label": "中文语音",
+         "duration": 10.266042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71470013",
+       "speaker": "阿比",
+       "text": "星临者也一起吃吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6b8ecb00dedd8449d0209bfee1606af7453a4ffe2ab00c134099b096f8633332?offset=573707&length=9032",
+         "label": "中文语音",
+         "duration": 2.070375,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0",
+     "choices": [
+      {
+       "text": "谢谢，我不饿。",
+       "next": "14:0"
+      },
+      {
+       "text": "阿比吃就可以。",
+       "next": "14:0"
+      }
+     ]
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "71470014",
+       "speaker": "阿比",
+       "text": "为什么？星临者不会寂寞吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=481734&length=16730",
+         "label": "中文语音",
+         "duration": 4.238646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "71470015",
+       "speaker": "阿比",
+       "text": "刚刚在森林里，我又饿又困，还以为只能一个人难受地睡去…",
+       "audio": [
+        {
+         "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=459150&length=35340",
+         "label": "中文语音",
+         "duration": 8.799125,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "71470016",
+       "speaker": "阿比",
+       "text": "是你找到了我，一直陪着我到现在…这种感觉，比吃饱了还要开心。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fc79f81fa4225981c7f23761fffcc7cdb143b19b995c50f561dfc8d181cecbb2?offset=614412&length=38625",
+         "label": "中文语音",
+         "duration": 9.150479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0",
+     "visuals": [
+      {
+       "id": "9d3f283a465816f77c809354",
+       "kind": "live2d",
+       "url": "/api/media/v1/a62b0335355606881636a6343c5969500ae9308c155167515bfabaeeff1cf98e",
+       "posterUrl": "/api/media/v1/671d6f47ff2a76943134a4549476d3d0f47947e668db326bedd4cabe988a8241",
+       "duration": 9.416666666666666,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_sad"
+       ],
+       "storyId": "714700",
+       "fragmentId": "16",
+       "visualKey": "live2d:l2d_107003_147",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "71470017",
+       "speaker": "阿比",
+       "text": "如果只有我自己吃，那阿比不就是坏孩子了吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/571bcce635cc6688dda613dcb8b91cdca34bccb74e5751fd649751bdf00faa41?offset=327131&length=20977",
+         "label": "中文语音",
+         "duration": 5.214479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0",
+     "visuals": [
+      {
+       "id": "42298bfb2c7dc84bd327dd3f",
+       "kind": "live2d",
+       "url": "/api/media/v1/8633e97ada959fee7616de62e983f9f4d96bbfa6c8bbd98a577b8cef1630f3e7",
+       "posterUrl": "/api/media/v1/671d6f47ff2a76943134a4549476d3d0f47947e668db326bedd4cabe988a8241",
+       "duration": 5.983333333333333,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_sad"
+       ],
+       "storyId": "714700",
+       "fragmentId": "17",
+       "visualKey": "live2d:l2d_107003_147",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "71470018",
+       "speaker": "阿比",
+       "text": "我想要星临者开心，之后也想和你一起玩…不想和你分开…",
+       "audio": [
+        {
+         "url": "/api/media/v1/2fae98d97575836e2c68346dde72158a60ab869350780cf0e81722bab64e3d5c?offset=541410&length=34499",
+         "label": "中文语音",
+         "duration": 8.838313,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0",
+     "choices": [
+      {
+       "text": "我不会和阿比分开的。",
+       "next": "19:0"
+      },
+      {
+       "text": "我不会丢下阿比不管。",
+       "next": "19:0"
+      }
+     ]
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "71470019",
+       "speaker": "阿比",
+       "text": "不会分开…不会，只丢下我一个…？",
+       "audio": [
+        {
+         "url": "/api/media/v1/6b8ecb00dedd8449d0209bfee1606af7453a4ffe2ab00c134099b096f8633332?offset=486035&length=20172",
+         "label": "中文语音",
+         "duration": 5.189875,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "71470020",
+       "speaker": "阿比",
+       "text": "…嗯！约好了！",
+       "audio": [
+        {
+         "url": "/api/media/v1/9400e1fef9a8be3150ba75ef45c109cf7642530fd0d4686f822aa8652ea14bc9?offset=381740&length=6596",
+         "label": "中文语音",
+         "duration": 1.860521,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "71470021",
+       "speaker": "旁白",
+       "text": "阿比猛地扑了过来，开心得脸颊发红。\n她就像个害怕孤独的孩子，终于获得了「一直陪着你」的承诺。\n只是…"
+      }
+     ],
+     "next": "22:0"
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "71470022",
+       "speaker": "旁白",
+       "text": "没想到阿比个子小小，重量倒不轻，压得人完全喘不过气。\n这些…该不会都是刚刚吃进去的晶石的重量吧？"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "caee9016c38b0297e60ba7f2dcf3703d4ba478509e1874e6b4a5dc3b6a169195"
+  },
+  "optionCount": 8,
+  "lines": [
+   {
+    "id": "71470001",
+    "speaker": "阿比",
+    "text": "啊呜，啊呜…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_01_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/d7a70e7d3037b6f7ff44bb4150a93422432671d8a9fea659112dd8a32ca59a97?offset=1144490&length=26332",
+      "label": "中文语音",
+      "duration": 7.254396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470002",
+    "speaker": "阿比",
+    "text": "在故乡的大树下面，能找到那种青色的、亮亮的石头。很大一个，吃起来嘎嘣嘎嘣。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_02_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/b65e1b4aaeea5b0aeb13485e14478bb1053d678d66710f9bf72fa184fe847583?offset=93250&length=48788",
+      "label": "中文语音",
+      "duration": 11.286063,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470003",
+    "speaker": "阿比",
+    "text": "宝蓝雏龙的伙伴们，都喜欢吃。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_03_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/ac6f6bf34a25cd9f7b6c41d8f145ccd4c105ffefbe3a9143928a478af3e73240?offset=1007820&length=16872",
+      "label": "中文语音",
+      "duration": 3.695604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470004",
+    "speaker": "阿比",
+    "text": "找到石头的话，大家就不用吃「营养剂」了。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "「营养剂」？"
+     },
+     {
+      "slot": 1,
+      "text": "是洛斯兰瑟的食物吗？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_147_04_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/d253b1eeb50267182bfb06a40ff5095fd992e5e5e7698cc1d3fe8be1a7fe9d9e?offset=0&length=22136",
+      "label": "中文语音",
+      "duration": 4.894417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470005",
+    "speaker": "阿比",
+    "text": "嗯，但好像只有我们在吃。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_05_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/1b4e2511d140585f15c03b43e796d9609f72c2ddd63a2baa40d40e90ed6ca0c2?offset=605059&length=17773",
+      "label": "中文语音",
+      "duration": 4.774896,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470006",
+    "speaker": "阿比",
+    "text": "精灵姐姐们只要有水果就够了…不明白她们为什么不会饿。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_06_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=698477&length=29524",
+      "label": "中文语音",
+      "duration": 6.814333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470007",
+    "speaker": "阿比",
+    "text": "「营养剂」能填饱肚子，却不能让大家开心起来。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_07_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/1b625ae59b1e05f8c18562c390c8019b486e626f3f89884a72bb082cff628519?offset=54719&length=27080",
+      "label": "中文语音",
+      "duration": 6.518354,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470008",
+    "speaker": "阿比",
+    "text": "…果然，还是石头更好。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "石头…很好吃吗？"
+     },
+     {
+      "slot": 1,
+      "text": "石头是什么味道？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_147_08_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/ac1d9e1463e4be343882e393f7890bcbbe2ab36c14da9961186856473c76d6a0?offset=350156&length=17632",
+      "label": "中文语音",
+      "duration": 4.662438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470009",
+    "speaker": "阿比",
+    "text": "唔…石头的味道有点凉，甜甜的，很好吃。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_09_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/40310bf86a57c4d778b1928f210493e2cb4cdafee7e82bc870a4fdab2f5482ff?offset=977079&length=30641",
+      "label": "中文语音",
+      "duration": 7.635042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470010",
+    "speaker": "阿比",
+    "text": "咬开的时候，鼻子里也都是香味。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_10_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=1038215&length=17957",
+      "label": "中文语音",
+      "duration": 4.310688,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470011",
+    "speaker": "阿比",
+    "text": "然后我会觉得很开心！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_11_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/ef7f5516d736ea62f1596ed1ecbfa03dc2e82e58cb2589926a74c0e50593187b?offset=436423&length=14402",
+      "label": "中文语音",
+      "duration": 3.098771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470012",
+    "speaker": "阿比",
+    "text": "没有讨厌的饿肚子的感觉，身体也变得非常温暖…能动起来了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_12_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/63eb61f71ec4e74879a9608e6aed3e6b967688a641400ea5f58d87d0c9df38c9?offset=981194&length=42377",
+      "label": "中文语音",
+      "duration": 10.266042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470013",
+    "speaker": "阿比",
+    "text": "星临者也一起吃吧。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "谢谢，我不饿。"
+     },
+     {
+      "slot": 1,
+      "text": "阿比吃就可以。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_147_13_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/6b8ecb00dedd8449d0209bfee1606af7453a4ffe2ab00c134099b096f8633332?offset=573707&length=9032",
+      "label": "中文语音",
+      "duration": 2.070375,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470014",
+    "speaker": "阿比",
+    "text": "为什么？星临者不会寂寞吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_14_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=481734&length=16730",
+      "label": "中文语音",
+      "duration": 4.238646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470015",
+    "speaker": "阿比",
+    "text": "刚刚在森林里，我又饿又困，还以为只能一个人难受地睡去…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_15_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=459150&length=35340",
+      "label": "中文语音",
+      "duration": 8.799125,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470016",
+    "speaker": "阿比",
+    "text": "是你找到了我，一直陪着我到现在…这种感觉，比吃饱了还要开心。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_16_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/fc79f81fa4225981c7f23761fffcc7cdb143b19b995c50f561dfc8d181cecbb2?offset=614412&length=38625",
+      "label": "中文语音",
+      "duration": 9.150479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470017",
+    "speaker": "阿比",
+    "text": "如果只有我自己吃，那阿比不就是坏孩子了吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_17_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/571bcce635cc6688dda613dcb8b91cdca34bccb74e5751fd649751bdf00faa41?offset=327131&length=20977",
+      "label": "中文语音",
+      "duration": 5.214479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470018",
+    "speaker": "阿比",
+    "text": "我想要星临者开心，之后也想和你一起玩…不想和你分开…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我不会和阿比分开的。"
+     },
+     {
+      "slot": 1,
+      "text": "我不会丢下阿比不管。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_147_18_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/2fae98d97575836e2c68346dde72158a60ab869350780cf0e81722bab64e3d5c?offset=541410&length=34499",
+      "label": "中文语音",
+      "duration": 8.838313,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470019",
+    "speaker": "阿比",
+    "text": "不会分开…不会，只丢下我一个…？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_19_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/6b8ecb00dedd8449d0209bfee1606af7453a4ffe2ab00c134099b096f8633332?offset=486035&length=20172",
+      "label": "中文语音",
+      "duration": 5.189875,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470020",
+    "speaker": "阿比",
+    "text": "…嗯！约好了！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_147_20_107003",
+    "audio": [
+     {
+      "url": "/api/media/v1/9400e1fef9a8be3150ba75ef45c109cf7642530fd0d4686f822aa8652ea14bc9?offset=381740&length=6596",
+      "label": "中文语音",
+      "duration": 1.860521,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71470021",
+    "speaker": "旁白",
+    "text": "阿比猛地扑了过来，开心得脸颊发红。\n她就像个害怕孤独的孩子，终于获得了「一直陪着你」的承诺。\n只是…",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "71470022",
+    "speaker": "旁白",
+    "text": "没想到阿比个子小小，重量倒不轻，压得人完全喘不过气。\n这些…该不会都是刚刚吃进去的晶石的重量吧？",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10147",
+   "storyId": "714700",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "阿比-充能时间",
+   "href": "/reading/9000008"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "破坏"
+  ],
+  "属性": [
+   "破韧值"
+  ]
+ }
+}

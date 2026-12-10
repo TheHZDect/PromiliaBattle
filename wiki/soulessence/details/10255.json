@@ -1,0 +1,2110 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10255",
+ "uid": "soulessence:10255",
+ "title": "彻底清理！",
+ "subtitle": "破坏 · 5星",
+ "summary": "女仆精心维护的府邸里，害虫无处藏身。 也许「扫除」的动静不小，但请相信，一切都应交给专业人士。",
+ "body": "女仆精心维护的府邸里，害虫无处藏身。\n也许「扫除」的动静不小，但请相信，一切都应交给专业人士。",
+ "category": "破坏",
+ "tags": [
+  "5星",
+  "破坏"
+ ],
+ "image": {
+  "url": "/api/media/v1/a9e5d3b96c9897170b45747248422c96b12ef18a0f6c6c45c33f8837000a9413",
+  "alt": "彻底清理！ · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "破坏"
+  },
+  {
+   "label": "属性",
+   "value": "破韧值"
+  },
+  {
+   "label": "基础生命",
+   "value": "443"
+  },
+  {
+   "label": "基础攻击",
+   "value": "76"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "破韧值",
+   "value": "27"
+  },
+  {
+   "label": "80基础生命",
+   "value": "3048"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "522"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "80破韧值",
+   "value": "149"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10255",
+  "primaryId": "10255"
+ },
+ "soulCover": {
+  "sha256": "a9e5d3b96c9897170b45747248422c96b12ef18a0f6c6c45c33f8837000a9413",
+  "sourceHandle": "native:2302423:soulessence:10255:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "bec6f73929f006a5b539e2dcabc479d81a7035c56e79ae64248673712c5bf72e",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10255",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     76,
+     81,
+     87,
+     93,
+     98,
+     104,
+     110,
+     115,
+     121,
+     127,
+     132,
+     138,
+     144,
+     149,
+     155,
+     161,
+     166,
+     172,
+     177,
+     183,
+     189,
+     194,
+     200,
+     206,
+     211,
+     217,
+     223,
+     228,
+     234,
+     240,
+     245,
+     251,
+     257,
+     262,
+     268,
+     274,
+     279,
+     285,
+     290,
+     296,
+     302,
+     307,
+     313,
+     319,
+     324,
+     330,
+     336,
+     341,
+     347,
+     353,
+     358,
+     364,
+     370,
+     375,
+     381,
+     386,
+     392,
+     398,
+     403,
+     409,
+     415,
+     420,
+     426,
+     432,
+     437,
+     443,
+     449,
+     454,
+     460,
+     466,
+     471,
+     477,
+     482,
+     488,
+     494,
+     499,
+     505,
+     511,
+     516,
+     522,
+     528,
+     533,
+     539,
+     545,
+     550,
+     556,
+     562,
+     567,
+     573,
+     579,
+     584,
+     590,
+     595,
+     601,
+     607,
+     612,
+     618,
+     624,
+     629,
+     635
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     443,
+     476,
+     509,
+     542,
+     575,
+     608,
+     641,
+     674,
+     707,
+     740,
+     773,
+     806,
+     839,
+     872,
+     904,
+     937,
+     970,
+     1003,
+     1036,
+     1069,
+     1102,
+     1135,
+     1168,
+     1201,
+     1234,
+     1267,
+     1300,
+     1333,
+     1366,
+     1399,
+     1432,
+     1465,
+     1498,
+     1531,
+     1564,
+     1597,
+     1630,
+     1663,
+     1696,
+     1729,
+     1762,
+     1795,
+     1828,
+     1861,
+     1894,
+     1927,
+     1960,
+     1993,
+     2026,
+     2059,
+     2092,
+     2125,
+     2158,
+     2191,
+     2224,
+     2257,
+     2290,
+     2323,
+     2356,
+     2389,
+     2422,
+     2455,
+     2488,
+     2521,
+     2554,
+     2587,
+     2620,
+     2653,
+     2686,
+     2719,
+     2752,
+     2784,
+     2817,
+     2850,
+     2883,
+     2916,
+     2949,
+     2982,
+     3015,
+     3048,
+     3081,
+     3114,
+     3147,
+     3180,
+     3213,
+     3246,
+     3279,
+     3312,
+     3345,
+     3378,
+     3411,
+     3444,
+     3477,
+     3510,
+     3543,
+     3576,
+     3609,
+     3642,
+     3675,
+     3708
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "values": [
+     27,
+     27,
+     27,
+     27,
+     35,
+     35,
+     35,
+     35,
+     35,
+     42,
+     42,
+     42,
+     42,
+     42,
+     50,
+     50,
+     50,
+     50,
+     50,
+     58,
+     58,
+     58,
+     58,
+     58,
+     65,
+     65,
+     65,
+     65,
+     65,
+     73,
+     73,
+     73,
+     73,
+     73,
+     81,
+     81,
+     81,
+     81,
+     81,
+     88,
+     88,
+     88,
+     88,
+     88,
+     96,
+     96,
+     96,
+     96,
+     96,
+     104,
+     104,
+     104,
+     104,
+     104,
+     111,
+     111,
+     111,
+     111,
+     111,
+     119,
+     119,
+     119,
+     119,
+     119,
+     126,
+     126,
+     126,
+     126,
+     126,
+     134,
+     134,
+     134,
+     134,
+     134,
+     142,
+     142,
+     142,
+     142,
+     142,
+     149,
+     149,
+     149,
+     149,
+     149,
+     157,
+     157,
+     157,
+     157,
+     157,
+     165,
+     165,
+     165,
+     165,
+     165,
+     172,
+     172,
+     172,
+     172,
+     172,
+     180
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1901040",
+    "level": 1,
+    "name": "彻底清理！",
+    "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高9%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高12%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "9%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+     },
+     {
+      "text": "12%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1901040",
+    "level": 2,
+    "name": "彻底清理！",
+    "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高11.25%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高15%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "11.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1901040",
+    "level": 3,
+    "name": "彻底清理！",
+    "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高13.5%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高18%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "13.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+     },
+     {
+      "text": "18%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1901040",
+    "level": 4,
+    "name": "彻底清理！",
+    "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高15.75%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高21%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "15.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+     },
+     {
+      "text": "21%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1901040",
+    "level": 5,
+    "name": "彻底清理！",
+    "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高18%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高24%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+     },
+     {
+      "text": "18%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+     },
+     {
+      "text": "24%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "破坏"
+ },
+ "skills": [
+  {
+   "id": "1901040",
+   "title": "彻底清理！",
+   "body": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高9%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高12%，持续24秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "彻底清理！",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高9%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高12%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "9%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+      },
+      {
+       "text": "12%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高11.25%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高15%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "11.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高13.5%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高18%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "13.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+      },
+      {
+       "text": "18%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高15.75%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高21%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "15.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+      },
+      {
+       "text": "21%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高18%，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高24%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击消耗雷印记或暗印记时，自身架势破坏效率提高"
+      },
+      {
+       "text": "18%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒；施放星决技消耗雷印记或暗印记时，全队暴击率提高"
+      },
+      {
+       "text": "24%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "725500",
+  "title": "彻底清理！",
+  "sourceRowCount": 16,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "17:0",
+   "nodes": {
+    "17:0": {
+     "lines": [],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_112001_255_usm:725500:17",
+       "kind": "video",
+       "url": "/api/video/v1/541785fb02f06a4cf57005dfbcaaeaa3af4be299097d5cb4af6c4302621e5919",
+       "posterUrl": "/api/media/v1/3b958fd6bced6fda4778d217ae6eb46a0507c8c6e411171fb315f7488146813b",
+       "duration": 14.966,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "725500",
+       "fragmentId": "17",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:541785fb02f06a4cf57005dfbcaaeaa3af4be299097d5cb4af6c4302621e5919",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "26548f5aa7540bc1aba7b3ee094a34b0d9f44699c91c7857e7159735d81d075c",
+         "ivfSha256": "d5451f528b21766dbd93eddbea9a9280cdb122c17158a6c405526de56d166907",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "72550002",
+       "speaker": "姬瑟贝露",
+       "text": "受死吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/691f28f5e9ff08a659b2af3fc5174776d8ad8645e4b24e59eb5becade8b677b5?offset=29416&length=3590",
+         "label": "中文语音",
+         "duration": 0.867354,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "姬瑟贝露？！",
+       "next": "3:0"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "72550003",
+       "speaker": "姬瑟贝露",
+       "text": "您身边出现了害虫，请挪开少许。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5a5c82cb175382d696c60c988fc0bf641a15c63d45678ac1d88bd7e390dfab53?offset=457885&length=10824",
+         "label": "中文语音",
+         "duration": 2.755813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "（松了一口气。）",
+       "next": "4:0"
+      },
+      {
+       "text": "光是眼神就能消灭害虫。",
+       "next": "4:0"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "72550004",
+       "speaker": "姬瑟贝露",
+       "text": "阴暗处滋生的败类，不彻底消灭，就会污染环境。",
+       "audio": [
+        {
+         "url": "/api/media/v1/571bcce635cc6688dda613dcb8b91cdca34bccb74e5751fd649751bdf00faa41?offset=67948&length=18870",
+         "label": "中文语音",
+         "duration": 4.865708,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "72550005",
+       "speaker": "姬瑟贝露",
+       "text": "「打扫」的重要性，您一定也能理解吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/82660b5ec6e679c15a877e54781798c4854ec94a105348e7665ab7a3a772b355?offset=501180&length=11285",
+         "label": "中文语音",
+         "duration": 2.827188,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "72550006",
+       "speaker": "姬瑟贝露",
+       "text": "洁净的环境能体现主人的品格。",
+       "audio": [
+        {
+         "url": "/api/media/v1/c7d29cca1d79f0b98e05c93d1d138d995b2f1a400dec6575174f9523c7498ab1?offset=640270&length=11352",
+         "label": "中文语音",
+         "duration": 2.764042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "72550007",
+       "speaker": "姬瑟贝露",
+       "text": "哪怕出现了一粒灰尘，都是对贵客的不敬。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4777050c3b2edba3bff1f5b073ffba86155b1d7d5653270de5553fa602da68d0?offset=911879&length=14052",
+         "label": "中文语音",
+         "duration": 3.579063,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "choices": [
+      {
+       "text": "连鞋底都一尘不染。",
+       "next": "8:0"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "72550008",
+       "speaker": "姬瑟贝露",
+       "text": "这是女仆必要的修养。",
+       "audio": [
+        {
+         "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=991207&length=6739",
+         "label": "中文语音",
+         "duration": 1.625771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "72550009",
+       "speaker": "姬瑟贝露",
+       "text": "失礼，让您见到了不够优雅的场面。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=1035298&length=14372",
+         "label": "中文语音",
+         "duration": 3.855083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "72550010",
+       "speaker": "姬瑟贝露",
+       "text": "在您面前，本应展现更完美的一面。",
+       "audio": [
+        {
+         "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=842556&length=12960",
+         "label": "中文语音",
+         "duration": 3.263021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "72550011",
+       "speaker": "姬瑟贝露",
+       "text": "作为赔礼，您有任何要求，我都会尽力满足。",
+       "audio": [
+        {
+         "url": "/api/media/v1/a3a9f00d8d71831243d12a4edb4d3a00a5cad9dd86a63f60a734dbd4406359b5?offset=803822&length=16533",
+         "label": "中文语音",
+         "duration": 4.291792,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "72550012",
+       "speaker": "姬瑟贝露",
+       "text": "当然，您不会想要提不合理的要求吧…",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=457066&length=13703",
+         "label": "中文语音",
+         "duration": 3.453167,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0",
+     "choices": [
+      {
+       "text": "能帮我打扫房间吗？",
+       "next": "13:0"
+      },
+      {
+       "text": "呃，那你来决定吧。",
+       "next": "13:0"
+      }
+     ]
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "72550013",
+       "speaker": "姬瑟贝露",
+       "text": "您那收纳方式非常独特的房间，请交由我彻底清扫。",
+       "audio": [
+        {
+         "url": "/api/media/v1/a695958058490c283a964f2aba35be3fb21d5328018f5e7dfab9d7a15b28e78b?offset=1046489&length=17325",
+         "label": "中文语音",
+         "duration": 4.348604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "72550014",
+       "speaker": "姬瑟贝露",
+       "text": "身为海尔温府邸的女仆，我定会让它焕然一新。",
+       "audio": [
+        {
+         "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=138859&length=17544",
+         "label": "中文语音",
+         "duration": 4.425833,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "72550015",
+       "speaker": "旁白",
+       "text": "姬瑟贝露守礼但不容拒绝地仔细为你收拾好房间，连枕头都拍得更松软了。",
+       "audioNote": "此句音频尚未匹配，保留原生对白。"
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "72550016",
+       "speaker": "旁白",
+       "text": "她一丝不苟的认真态度堪称女仆的典范。只有嘴角不易察觉的笑容，隐约透露出她此刻的好心情。",
+       "audioNote": "此句音频尚未匹配，保留原生对白。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "4a03ae8b9a222595003a973783d7120febf86e9cfd8ad4e15d7d541a17c08018"
+  },
+  "optionCount": 6,
+  "lines": [
+   {
+    "id": "72550001",
+    "speaker": "旁白",
+    "text": "…嗯？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_01a_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/691f28f5e9ff08a659b2af3fc5174776d8ad8645e4b24e59eb5becade8b677b5?offset=29416&length=3590",
+      "label": "中文语音",
+      "duration": 0.867354,
+      "sourcePackageVersion": "2302423"
+     }
+    ]
+   },
+   {
+    "id": "72550002",
+    "speaker": "姬瑟贝露",
+    "text": "受死吧。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "姬瑟贝露？！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_255_01_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/691f28f5e9ff08a659b2af3fc5174776d8ad8645e4b24e59eb5becade8b677b5?offset=29416&length=3590",
+      "label": "中文语音",
+      "duration": 0.867354,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550003",
+    "speaker": "姬瑟贝露",
+    "text": "您身边出现了害虫，请挪开少许。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "（松了一口气。）"
+     },
+     {
+      "slot": 1,
+      "text": "光是眼神就能消灭害虫。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_255_03_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/5a5c82cb175382d696c60c988fc0bf641a15c63d45678ac1d88bd7e390dfab53?offset=457885&length=10824",
+      "label": "中文语音",
+      "duration": 2.755813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550004",
+    "speaker": "姬瑟贝露",
+    "text": "阴暗处滋生的败类，不彻底消灭，就会污染环境。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_06_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/571bcce635cc6688dda613dcb8b91cdca34bccb74e5751fd649751bdf00faa41?offset=67948&length=18870",
+      "label": "中文语音",
+      "duration": 4.865708,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550005",
+    "speaker": "姬瑟贝露",
+    "text": "「打扫」的重要性，您一定也能理解吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_07_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/82660b5ec6e679c15a877e54781798c4854ec94a105348e7665ab7a3a772b355?offset=501180&length=11285",
+      "label": "中文语音",
+      "duration": 2.827188,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550006",
+    "speaker": "姬瑟贝露",
+    "text": "洁净的环境能体现主人的品格。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_08_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/c7d29cca1d79f0b98e05c93d1d138d995b2f1a400dec6575174f9523c7498ab1?offset=640270&length=11352",
+      "label": "中文语音",
+      "duration": 2.764042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550007",
+    "speaker": "姬瑟贝露",
+    "text": "哪怕出现了一粒灰尘，都是对贵客的不敬。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "连鞋底都一尘不染。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_255_09_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/4777050c3b2edba3bff1f5b073ffba86155b1d7d5653270de5553fa602da68d0?offset=911879&length=14052",
+      "label": "中文语音",
+      "duration": 3.579063,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550008",
+    "speaker": "姬瑟贝露",
+    "text": "这是女仆必要的修养。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_11_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=991207&length=6739",
+      "label": "中文语音",
+      "duration": 1.625771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550009",
+    "speaker": "姬瑟贝露",
+    "text": "失礼，让您见到了不够优雅的场面。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_12_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=1035298&length=14372",
+      "label": "中文语音",
+      "duration": 3.855083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550010",
+    "speaker": "姬瑟贝露",
+    "text": "在您面前，本应展现更完美的一面。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_13_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=842556&length=12960",
+      "label": "中文语音",
+      "duration": 3.263021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550011",
+    "speaker": "姬瑟贝露",
+    "text": "作为赔礼，您有任何要求，我都会尽力满足。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_14_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/a3a9f00d8d71831243d12a4edb4d3a00a5cad9dd86a63f60a734dbd4406359b5?offset=803822&length=16533",
+      "label": "中文语音",
+      "duration": 4.291792,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550012",
+    "speaker": "姬瑟贝露",
+    "text": "当然，您不会想要提不合理的要求吧…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "能帮我打扫房间吗？"
+     },
+     {
+      "slot": 1,
+      "text": "呃，那你来决定吧。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_255_15_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=457066&length=13703",
+      "label": "中文语音",
+      "duration": 3.453167,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550013",
+    "speaker": "姬瑟贝露",
+    "text": "您那收纳方式非常独特的房间，请交由我彻底清扫。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_18_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/a695958058490c283a964f2aba35be3fb21d5328018f5e7dfab9d7a15b28e78b?offset=1046489&length=17325",
+      "label": "中文语音",
+      "duration": 4.348604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550014",
+    "speaker": "姬瑟贝露",
+    "text": "身为海尔温府邸的女仆，我定会让它焕然一新。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_19_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=138859&length=17544",
+      "label": "中文语音",
+      "duration": 4.425833,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72550015",
+    "speaker": "旁白",
+    "text": "姬瑟贝露守礼但不容拒绝地仔细为你收拾好房间，连枕头都拍得更松软了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_20_112001",
+    "audioNote": "此句音频尚未匹配，保留原生对白。"
+   },
+   {
+    "id": "72550016",
+    "speaker": "旁白",
+    "text": "她一丝不苟的认真态度堪称女仆的典范。只有嘴角不易察觉的笑容，隐约透露出她此刻的好心情。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_255_21_112001",
+    "audioNote": "此句音频尚未匹配，保留原生对白。"
+   }
+  ],
+  "source": {
+   "soulId": "10255",
+   "storyId": "725500",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "2302423",
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "姬瑟贝露-彻底清理！",
+   "href": "/reading/9000032"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "破坏"
+  ],
+  "属性": [
+   "破韧值"
+  ]
+ }
+}

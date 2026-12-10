@@ -1,0 +1,1721 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10123",
+ "title": "桃芳春笺",
+ "subtitle": "猛攻 · 4星",
+ "summary": "桃红的笺纸随风摇曳。 少女欲说还休，面颊绯红。 她想要传递的话语，究竟为何？",
+ "body": "桃红的笺纸随风摇曳。\n少女欲说还休，面颊绯红。\n她想要传递的话语，究竟为何？",
+ "category": "猛攻",
+ "tags": [
+  "4星",
+  "猛攻"
+ ],
+ "image": {
+  "url": "/api/media/v1/97ab3bf5851eaf8e5d20f4229950b367b17f5fa98abba7c7bb9934b9fdbcd5be",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 1861622,
+  "sha256": "97ab3bf5851eaf8e5d20f4229950b367b17f5fa98abba7c7bb9934b9fdbcd5be",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "桃芳春笺 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "猛攻"
+  },
+  {
+   "label": "属性",
+   "value": "攻击加成"
+  },
+  {
+   "label": "基础攻击",
+   "value": "53"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "366"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "13"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "92"
+  },
+  {
+   "label": "基础生命",
+   "value": "301"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2072"
+  },
+  {
+   "label": "攻击加成",
+   "value": "2.52%"
+  },
+  {
+   "label": "80攻击加成",
+   "value": "13.94%"
+  }
+ ],
+ "source": {
+  "entityUid": "native:soulessence:10123",
+  "primaryId": "10123",
+  "table": "soulessence"
+ },
+ "soulCover": {
+  "sha256": "97ab3bf5851eaf8e5d20f4229950b367b17f5fa98abba7c7bb9934b9fdbcd5be",
+  "sourceHandle": "native:3271113:soulessence:10123:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10123",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     53,
+     57,
+     61,
+     65,
+     69,
+     73,
+     77,
+     81,
+     85,
+     89,
+     93,
+     97,
+     101,
+     105,
+     109,
+     113,
+     116,
+     120,
+     124,
+     128,
+     132,
+     136,
+     140,
+     144,
+     148,
+     152,
+     156,
+     160,
+     164,
+     168,
+     172,
+     176,
+     180,
+     184,
+     188,
+     192,
+     196,
+     200,
+     204,
+     208,
+     211,
+     215,
+     219,
+     223,
+     227,
+     231,
+     235,
+     239,
+     243,
+     247,
+     251,
+     255,
+     259,
+     263,
+     267,
+     271,
+     275,
+     279,
+     283,
+     287,
+     291,
+     295,
+     299,
+     303,
+     306,
+     310,
+     314,
+     318,
+     322,
+     326,
+     330,
+     334,
+     338,
+     342,
+     346,
+     350,
+     354,
+     358,
+     362,
+     366,
+     370,
+     374,
+     378,
+     382,
+     386,
+     390,
+     394,
+     398,
+     401,
+     405,
+     409,
+     413,
+     417,
+     421,
+     425,
+     429,
+     433,
+     437,
+     441,
+     445
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     301,
+     323,
+     346,
+     368,
+     391,
+     413,
+     435,
+     458,
+     480,
+     503,
+     525,
+     547,
+     570,
+     592,
+     615,
+     637,
+     660,
+     682,
+     704,
+     727,
+     749,
+     772,
+     794,
+     816,
+     839,
+     861,
+     884,
+     906,
+     929,
+     951,
+     973,
+     996,
+     1018,
+     1041,
+     1063,
+     1085,
+     1108,
+     1130,
+     1153,
+     1175,
+     1198,
+     1220,
+     1242,
+     1265,
+     1287,
+     1310,
+     1332,
+     1354,
+     1377,
+     1399,
+     1422,
+     1444,
+     1466,
+     1489,
+     1511,
+     1534,
+     1556,
+     1579,
+     1601,
+     1623,
+     1646,
+     1668,
+     1691,
+     1713,
+     1735,
+     1758,
+     1780,
+     1803,
+     1825,
+     1848,
+     1870,
+     1892,
+     1915,
+     1937,
+     1960,
+     1982,
+     2004,
+     2027,
+     2049,
+     2072,
+     2094,
+     2117,
+     2139,
+     2161,
+     2184,
+     2206,
+     2229,
+     2251,
+     2273,
+     2296,
+     2318,
+     2341,
+     2363,
+     2386,
+     2408,
+     2430,
+     2453,
+     2475,
+     2498,
+     2520
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "1001",
+    "name": "攻击加成",
+    "isRatio": true,
+    "values": [
+     252,
+     252,
+     252,
+     252,
+     323,
+     323,
+     323,
+     323,
+     323,
+     395,
+     395,
+     395,
+     395,
+     395,
+     466,
+     466,
+     466,
+     466,
+     466,
+     538,
+     538,
+     538,
+     538,
+     538,
+     609,
+     609,
+     609,
+     609,
+     609,
+     680,
+     680,
+     680,
+     680,
+     680,
+     752,
+     752,
+     752,
+     752,
+     752,
+     823,
+     823,
+     823,
+     823,
+     823,
+     895,
+     895,
+     895,
+     895,
+     895,
+     966,
+     966,
+     966,
+     966,
+     966,
+     1037,
+     1037,
+     1037,
+     1037,
+     1037,
+     1109,
+     1109,
+     1109,
+     1109,
+     1109,
+     1180,
+     1180,
+     1180,
+     1180,
+     1180,
+     1252,
+     1252,
+     1252,
+     1252,
+     1252,
+     1323,
+     1323,
+     1323,
+     1323,
+     1323,
+     1394,
+     1394,
+     1394,
+     1394,
+     1394,
+     1466,
+     1466,
+     1466,
+     1466,
+     1466,
+     1537,
+     1537,
+     1537,
+     1537,
+     1537,
+     1609,
+     1609,
+     1609,
+     1609,
+     1609,
+     1680
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900590",
+    "level": 1,
+    "name": "桃芳春笺",
+    "description": "携带者造成风超限伤害时，自身风属性伤害提高10%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+     },
+     {
+      "text": "10%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900590",
+    "level": 2,
+    "name": "桃芳春笺",
+    "description": "携带者造成风超限伤害时，自身风属性伤害提高12.5%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+     },
+     {
+      "text": "12.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900590",
+    "level": 3,
+    "name": "桃芳春笺",
+    "description": "携带者造成风超限伤害时，自身风属性伤害提高15%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900590",
+    "level": 4,
+    "name": "桃芳春笺",
+    "description": "携带者造成风超限伤害时，自身风属性伤害提高17.5%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900590",
+    "level": 5,
+    "name": "桃芳春笺",
+    "description": "携带者造成风超限伤害时，自身风属性伤害提高20%，持续12秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续12秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "猛攻"
+ },
+ "skills": [
+  {
+   "id": "1900590",
+   "title": "桃芳春笺",
+   "body": "携带者造成风超限伤害时，自身风属性伤害提高10%，持续12秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "桃芳春笺",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者造成风超限伤害时，自身风属性伤害提高10%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+      },
+      {
+       "text": "10%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者造成风超限伤害时，自身风属性伤害提高12.5%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+      },
+      {
+       "text": "12.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者造成风超限伤害时，自身风属性伤害提高15%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者造成风超限伤害时，自身风属性伤害提高17.5%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者造成风超限伤害时，自身风属性伤害提高20%，持续12秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成风超限伤害时，自身风属性伤害提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续12秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "712300",
+  "title": "桃芳春笺",
+  "sourceRowCount": 17,
+  "emptyRowIds": [],
+  "optionCount": 12,
+  "lines": [
+   {
+    "id": "71230001",
+    "speaker": "涂山小玉",
+    "text": "哈哈，看来知道这个秘密赏桃地的人不止我们。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_01_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/d34f57b257f4234b2dc9c313ffbacdad519683bdc61b0a8822d28d39b737568c.ogg",
+      "label": "中文语音",
+      "duration": 4.752,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230002",
+    "speaker": "涂山小玉",
+    "text": "往常只有在镜花洲才能看得到的桃花笺，都挂到这里来了呢。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_02_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/f01fbc19f15cb1531f4a5eb4c16a891e0fbc731538f5f35cc647b51ef601b7e6.ogg",
+      "label": "中文语音",
+      "duration": 4.464,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230003",
+    "speaker": "涂山小玉",
+    "text": "嗯…这一封有些意思。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "写了什么？"
+     },
+     {
+      "slot": 1,
+      "text": "我也想看看！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_123_03_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/437ddf2c7c31766689e7c0c9f1c04c8a4623de0b014fa5b7198ab88e14db912d.ogg",
+      "label": "中文语音",
+      "duration": 2.248,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230004",
+    "speaker": "涂山小玉",
+    "text": "嘿嘿，很好奇里面的内容吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_04_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/507a31b3edd2140c310d4e8d3de1abc4b8ed80cb37ac8f6e8273d3dd62ea0d60.ogg",
+      "label": "中文语音",
+      "duration": 3.336,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230005",
+    "speaker": "涂山小玉",
+    "text": "还不能给你看哟，暂时。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "（盯着小玉看。）"
+     },
+     {
+      "slot": 1,
+      "text": "（充满好奇地盯着小玉看。）"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_123_05_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/8b2ccdcc2391f2370a7bc584ca6eaa0f5757b53b62f69eec316dc156633455f0.ogg",
+      "label": "中文语音",
+      "duration": 2.46,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230006",
+    "speaker": "涂山小玉",
+    "text": "噗…好啦好啦，我暂时不给你看是有原因的！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_06_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/8ebab477ccc7205e781c3e6d215a0ce688135d82bce632a27954339b1d23da6b.ogg",
+      "label": "中文语音",
+      "duration": 4.88,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230007",
+    "speaker": "涂山小玉",
+    "text": "你瞧桃花笺的色泽，是不是与桃花一致？\n它们正是用桃花瓣浸染而成的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_07_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/664e6bd80ece9424d7747b7dfe268e5b2adeb1d4bd06f67897a2ce780cec1fb3.ogg",
+      "label": "中文语音",
+      "duration": 7.048,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230008",
+    "speaker": "涂山小玉",
+    "text": "而在传说当中，桃花树跟结缘树也有着千丝万缕的联系。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_08_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/05831556808626bb0d0b17bf3e0a66507f625f24db7ae2cab7ae60dea5995774.ogg",
+      "label": "中文语音",
+      "duration": 5.24,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230009",
+    "speaker": "涂山小玉",
+    "text": "…你知道，这意味着什么吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "不知道…"
+     },
+     {
+      "slot": 1,
+      "text": "厉害的桃花仙人，请告诉我吧！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_123_09_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/c5d83141db3aaaafc49779d506a5df003a22b08340f23b6ea40b82b5aef8b1b8.ogg",
+      "label": "中文语音",
+      "duration": 1.815,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230010",
+    "speaker": "涂山小玉",
+    "text": "哈哈~这就说明，每张桃花笺上，都系着满满的缘分呢。\n看了笺文内容，就会跟写下这枚桃花笺的人产生「缘牵」哦。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_10_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/6fbcb85439b17fa87899d7e0af9dca9ba4723c0eaccc97b0aaaabab566ba1335.ogg",
+      "label": "中文语音",
+      "duration": 12.796,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230011",
+    "speaker": "涂山小玉",
+    "text": "怎么样，这份「缘」，你要接下吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "在回答你的问题之前。"
+     },
+     {
+      "slot": 1,
+      "text": "我也有一个问题。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_123_11_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/ceaa1e1754a1c662cece2387b1584cdfac4d05cb1d46794f4a92feca2e62244d.ogg",
+      "label": "中文语音",
+      "duration": 3.92,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230012",
+    "speaker": "涂山小玉",
+    "text": "嗯？你问吧。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你一开始就看了桃花笺…"
+     },
+     {
+      "slot": 1,
+      "text": "你已经和桃花笺的主人结缘了啊…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_123_12_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/559c3bb0aa0820940c2496c993b7d7c1760c2bc9d0ef44f73351cfc1b69e2e79.ogg",
+      "label": "中文语音",
+      "duration": 1.8,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230013",
+    "speaker": "涂山小玉",
+    "text": "我没关系的啦，毕竟这桃花笺可是我自己亲手写下，又亲手挂到树上…\n唔…说、说漏嘴了…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你的桃花笺…"
+     },
+     {
+      "slot": 1,
+      "text": "我看定了！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_123_13_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/98c1ee3b7670c7da39ce750f14e158ceb4cad4c67982a67182d1fd9ecd4d65d7.ogg",
+      "label": "中文语音",
+      "duration": 9.329,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230014",
+    "speaker": "涂山小玉",
+    "text": "其实，也无非是些祈求平安、健康的话…没什么好看的…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_14_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/52a8c77764a6ffa8037031f916ebaf78507c6c473aa6c057f630d24aa3974716.ogg",
+      "label": "中文语音",
+      "duration": 5.894,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230015",
+    "speaker": "涂山小玉",
+    "text": "啊~糟糕，居然被风吹走了！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_15_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/492bd1dfbf665b699276919b25d37d574ae896451198ed5a6ee113d9357d318a.ogg",
+      "label": "中文语音",
+      "duration": 3.464,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71230016",
+    "speaker": "旁白",
+    "text": "一阵风吹过，桃花笺随花瓣一同飘落…\n却正好挂在了身上。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "71230017",
+    "speaker": "涂山小玉",
+    "text": "…你看，我们之间的缘，早已深深地牵绊在一处了呢。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_123_16_101010",
+    "audio": [
+     {
+      "url": "/media/obt-cn-3217420/soul-story/9e5adc0f1574b7655c700b20ea313f0e873b32c25b4e0e30b37ceef81dd47090.ogg",
+      "label": "中文语音",
+      "duration": 5.288,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   }
+  ],
+  "source": {
+   "soulId": "10123",
+   "storyId": "712300",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [],
+   "audioVersions": [
+    "3217420"
+   ]
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "猛攻"
+  ],
+  "属性": [
+   "攻击加成"
+  ]
+ }
+}

@@ -1,0 +1,2381 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10248",
+ "uid": "soulessence:10248",
+ "title": "精打细算",
+ "subtitle": "爆发 · 4星",
+ "summary": "派派抱稳，尤尼举高。 佩佩很认真—— 因为「侠」，绝不会在买东西的时候出错。",
+ "body": "派派抱稳，尤尼举高。\n佩佩很认真——\n因为「侠」，绝不会在买东西的时候出错。",
+ "category": "爆发",
+ "tags": [
+  "4星",
+  "爆发"
+ ],
+ "image": {
+  "url": "/api/media/v1/986f1fefa3d525301c22c16315d3ac4b2b97dc68718dc69fa55da11eecbe9bae",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 2034026,
+  "sha256": "986f1fefa3d525301c22c16315d3ac4b2b97dc68718dc69fa55da11eecbe9bae",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "精打细算 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "爆发"
+  },
+  {
+   "label": "属性",
+   "value": "攻击加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "322"
+  },
+  {
+   "label": "基础攻击",
+   "value": "57"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "14"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2220"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "392"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "99"
+  },
+  {
+   "label": "攻击加成",
+   "value": "2.7%"
+  },
+  {
+   "label": "80攻击加成",
+   "value": "14.94%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10248",
+  "primaryId": "10248"
+ },
+ "soulCover": {
+  "sha256": "986f1fefa3d525301c22c16315d3ac4b2b97dc68718dc69fa55da11eecbe9bae",
+  "sourceHandle": "native:3271113:soulessence:10248:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10248",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     57,
+     61,
+     65,
+     70,
+     74,
+     78,
+     82,
+     87,
+     91,
+     95,
+     99,
+     104,
+     108,
+     112,
+     116,
+     121,
+     125,
+     129,
+     133,
+     138,
+     142,
+     146,
+     150,
+     155,
+     159,
+     163,
+     167,
+     172,
+     176,
+     180,
+     184,
+     188,
+     193,
+     197,
+     201,
+     205,
+     210,
+     214,
+     218,
+     222,
+     227,
+     231,
+     235,
+     239,
+     244,
+     248,
+     252,
+     256,
+     261,
+     265,
+     269,
+     273,
+     278,
+     282,
+     286,
+     290,
+     295,
+     299,
+     303,
+     307,
+     312,
+     316,
+     320,
+     324,
+     328,
+     333,
+     337,
+     341,
+     345,
+     350,
+     354,
+     358,
+     362,
+     367,
+     371,
+     375,
+     379,
+     384,
+     388,
+     392,
+     396,
+     401,
+     405,
+     409,
+     413,
+     418,
+     422,
+     426,
+     430,
+     435,
+     439,
+     443,
+     447,
+     452,
+     456,
+     460,
+     464,
+     469,
+     473,
+     477
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     322,
+     346,
+     370,
+     394,
+     418,
+     442,
+     466,
+     491,
+     515,
+     539,
+     563,
+     587,
+     611,
+     635,
+     659,
+     683,
+     707,
+     731,
+     755,
+     779,
+     803,
+     827,
+     851,
+     875,
+     899,
+     923,
+     947,
+     971,
+     995,
+     1019,
+     1043,
+     1067,
+     1091,
+     1115,
+     1139,
+     1163,
+     1187,
+     1211,
+     1235,
+     1259,
+     1283,
+     1307,
+     1331,
+     1355,
+     1379,
+     1403,
+     1427,
+     1451,
+     1475,
+     1499,
+     1523,
+     1547,
+     1571,
+     1595,
+     1619,
+     1643,
+     1667,
+     1691,
+     1715,
+     1739,
+     1763,
+     1787,
+     1811,
+     1835,
+     1859,
+     1883,
+     1907,
+     1931,
+     1955,
+     1980,
+     2004,
+     2028,
+     2052,
+     2076,
+     2100,
+     2124,
+     2148,
+     2172,
+     2196,
+     2220,
+     2244,
+     2268,
+     2292,
+     2316,
+     2340,
+     2364,
+     2388,
+     2412,
+     2436,
+     2460,
+     2484,
+     2508,
+     2532,
+     2556,
+     2580,
+     2604,
+     2628,
+     2652,
+     2676,
+     2700
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "1001",
+    "name": "攻击加成",
+    "isRatio": true,
+    "values": [
+     270,
+     270,
+     270,
+     270,
+     347,
+     347,
+     347,
+     347,
+     347,
+     423,
+     423,
+     423,
+     423,
+     423,
+     500,
+     500,
+     500,
+     500,
+     500,
+     576,
+     576,
+     576,
+     576,
+     576,
+     653,
+     653,
+     653,
+     653,
+     653,
+     729,
+     729,
+     729,
+     729,
+     729,
+     806,
+     806,
+     806,
+     806,
+     806,
+     882,
+     882,
+     882,
+     882,
+     882,
+     959,
+     959,
+     959,
+     959,
+     959,
+     1035,
+     1035,
+     1035,
+     1035,
+     1035,
+     1112,
+     1112,
+     1112,
+     1112,
+     1112,
+     1188,
+     1188,
+     1188,
+     1188,
+     1188,
+     1265,
+     1265,
+     1265,
+     1265,
+     1265,
+     1341,
+     1341,
+     1341,
+     1341,
+     1341,
+     1418,
+     1418,
+     1418,
+     1418,
+     1418,
+     1494,
+     1494,
+     1494,
+     1494,
+     1494,
+     1571,
+     1571,
+     1571,
+     1571,
+     1571,
+     1647,
+     1647,
+     1647,
+     1647,
+     1647,
+     1724,
+     1724,
+     1724,
+     1724,
+     1724,
+     1800
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900940",
+    "level": 1,
+    "name": "精打细算",
+    "description": "携带者施放重击时，自身地属性伤害提高3.2%，持续5秒，可叠加4层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击时，自身地属性伤害提高"
+     },
+     {
+      "text": "3.2%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加4层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900940",
+    "level": 2,
+    "name": "精打细算",
+    "description": "携带者施放重击时，自身地属性伤害提高4%，持续5秒，可叠加4层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击时，自身地属性伤害提高"
+     },
+     {
+      "text": "4%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加4层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900940",
+    "level": 3,
+    "name": "精打细算",
+    "description": "携带者施放重击时，自身地属性伤害提高4.8%，持续5秒，可叠加4层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击时，自身地属性伤害提高"
+     },
+     {
+      "text": "4.8%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加4层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900940",
+    "level": 4,
+    "name": "精打细算",
+    "description": "携带者施放重击时，自身地属性伤害提高5.6%，持续5秒，可叠加4层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击时，自身地属性伤害提高"
+     },
+     {
+      "text": "5.6%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加4层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900940",
+    "level": 5,
+    "name": "精打细算",
+    "description": "携带者施放重击时，自身地属性伤害提高6.4%，持续5秒，可叠加4层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放重击时，自身地属性伤害提高"
+     },
+     {
+      "text": "6.4%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加4层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "爆发"
+ },
+ "skills": [
+  {
+   "id": "1900940",
+   "title": "精打细算",
+   "body": "携带者施放重击时，自身地属性伤害提高3.2%，持续5秒，可叠加4层。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "精打细算",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放重击时，自身地属性伤害提高3.2%，持续5秒，可叠加4层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击时，自身地属性伤害提高"
+      },
+      {
+       "text": "3.2%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加4层。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放重击时，自身地属性伤害提高4%，持续5秒，可叠加4层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击时，自身地属性伤害提高"
+      },
+      {
+       "text": "4%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加4层。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放重击时，自身地属性伤害提高4.8%，持续5秒，可叠加4层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击时，自身地属性伤害提高"
+      },
+      {
+       "text": "4.8%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加4层。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放重击时，自身地属性伤害提高5.6%，持续5秒，可叠加4层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击时，自身地属性伤害提高"
+      },
+      {
+       "text": "5.6%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加4层。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放重击时，自身地属性伤害提高6.4%，持续5秒，可叠加4层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放重击时，自身地属性伤害提高"
+      },
+      {
+       "text": "6.4%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加4层。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "724800",
+  "title": "精打细算",
+  "sourceRowCount": 27,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "72480001",
+       "speaker": "旁白",
+       "text": "几次深呼吸之后，佩佩终于鼓起勇气：\n「你好，我要这个…派派！」"
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "72480002",
+       "speaker": "佩佩",
+       "text": "嗯…派派…是这个名字没错的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=532087&length=19104",
+         "label": "中文语音",
+         "duration": 4.286479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "72480003",
+       "speaker": "佩佩",
+       "text": "名字…和我好像。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=728168&length=10418",
+         "label": "中文语音",
+         "duration": 2.759542,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "72480004",
+       "speaker": "佩佩",
+       "text": "派派、佩佩…要是念快了，会不会分不清？",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=876579&length=24592",
+         "label": "中文语音",
+         "duration": 6.197208,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "应该不会吧。",
+       "next": "5:0"
+      },
+      {
+       "text": "反正我不会。",
+       "next": "5:0"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "72480005",
+       "speaker": "佩佩",
+       "text": "要是有人喊「佩佩」，我会回头。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=275894&length=12846",
+         "label": "中文语音",
+         "duration": 3.229292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "72480006",
+       "speaker": "佩佩",
+       "text": "要是有人喊「派派」，我就把这个交出去。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=431915&length=15666",
+         "label": "中文语音",
+         "duration": 3.717813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "72480007",
+       "speaker": "佩佩",
+       "text": "…职责分明。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=171187&length=5471",
+         "label": "中文语音",
+         "duration": 1.382479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "72480008",
+       "speaker": "佩佩",
+       "text": "对了…！泉师傅说，要确认数量。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=629935&length=15178",
+         "label": "中文语音",
+         "duration": 3.273208,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "72480009",
+       "speaker": "佩佩",
+       "text": "这一袋子是对的，没有多，也没有少。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=540337&length=15661",
+         "label": "中文语音",
+         "duration": 4.067771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "72480010",
+       "speaker": "佩佩",
+       "text": "然后…然后是要给钱…",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=319333&length=14154",
+         "label": "中文语音",
+         "duration": 3.671458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0",
+     "choices": [
+      {
+       "text": "慢慢来，不着急。",
+       "next": "11:0"
+      },
+      {
+       "text": "你已经做得很好了。",
+       "next": "11:0"
+      }
+     ]
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "72480011",
+       "speaker": "佩佩",
+       "text": "嗯！我会慢慢来的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=412014&length=11748",
+         "label": "中文语音",
+         "duration": 2.741708,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "72480012",
+       "speaker": "佩佩",
+       "text": "买东西也要稳扎稳打…这是基本功。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=457151&length=17353",
+         "label": "中文语音",
+         "duration": 4.197083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "72480013",
+       "speaker": "佩佩",
+       "text": "这、这个，是买派派的钱。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=185914&length=15381",
+         "label": "中文语音",
+         "duration": 4.510667,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "72480014",
+       "speaker": "佩佩",
+       "text": "要好好递过去才礼貌，对吧？泉师傅就是这样教的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=971866&length=22935",
+         "label": "中文语音",
+         "duration": 5.509833,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0",
+     "choices": [
+      {
+       "text": "这些尤尼刚刚好哦。",
+       "next": "15:0"
+      }
+     ]
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "72480015",
+       "speaker": "佩佩",
+       "text": "真的？呼…太好了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=396955&length=15059",
+         "label": "中文语音",
+         "duration": 3.758604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "72480016",
+       "speaker": "佩佩",
+       "text": "要是算错的话，会很失礼的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=382963&length=13992",
+         "label": "中文语音",
+         "duration": 3.530333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "72480017",
+       "speaker": "佩佩",
+       "text": "真正的「侠」…是不会算错账的。…应该是吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=688268&length=21642",
+         "label": "中文语音",
+         "duration": 5.253813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "72480018",
+       "speaker": "佩佩",
+       "text": "唔…派派闻起来，有点辣。但也香香的…",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=916763&length=29105",
+         "label": "中文语音",
+         "duration": 7.571979,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "72480019",
+       "speaker": "佩佩",
+       "text": "我不会偷吃的…！这是要带回去给泉师傅的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=142810&length=19537",
+         "label": "中文语音",
+         "duration": 4.540458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0",
+     "visuals": [
+      {
+       "id": "8af13f4b8208e7a774f5230f",
+       "kind": "spine",
+       "url": "/api/media/v1/0646c2257a831dcb62522d7dfa882564a7479ec38e7ce3554ad67fd6bce46c42",
+       "posterUrl": "/api/media/v1/f0c9e570fe215a7e3a9c691318d46f30ca7e579cdb9c1c5398be8ac7d31c92d2",
+       "duration": 10.666666984558105,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action5_end",
+        "idle_smile"
+       ],
+       "storyId": "724800",
+       "fragmentId": "19",
+       "visualKey": "spine:spi_101008_248_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "72480020",
+       "speaker": "佩佩",
+       "text": "答应过的事情，就要做到。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=49486&length=9992",
+         "label": "中文语音",
+         "duration": 2.423104,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "72480021",
+       "speaker": "佩佩",
+       "text": "欸唔唔唔…",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=770129&length=16086",
+         "label": "中文语音",
+         "duration": 4.023,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "22:0",
+     "choices": [
+      {
+       "text": "你抱得动吗？",
+       "next": "22:0"
+      },
+      {
+       "text": "需要我帮你拿吗？",
+       "next": "22:0"
+      }
+     ]
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "72480022",
+       "speaker": "佩佩",
+       "text": "啊，不、不用！我可以的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=72317&length=12705",
+         "label": "中文语音",
+         "duration": 3.2795,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "23:0"
+    },
+    "23:0": {
+     "lines": [
+      {
+       "id": "72480023",
+       "speaker": "佩佩",
+       "text": "你看，我这样抱着，刚刚好。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=810872&length=17187",
+         "label": "中文语音",
+         "duration": 4.132417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "24:0"
+    },
+    "24:0": {
+     "lines": [
+      {
+       "id": "72480024",
+       "speaker": "佩佩",
+       "text": "这是修行…买东西的修行。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=646710&length=14446",
+         "label": "中文语音",
+         "duration": 3.341667,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "25:0"
+    },
+    "25:0": {
+     "lines": [
+      {
+       "id": "72480025",
+       "speaker": "佩佩",
+       "text": "等完成之后，我就离「侠」又近一点点了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=484377&length=17074",
+         "label": "中文语音",
+         "duration": 4.237542,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "26:0"
+    },
+    "26:0": {
+     "lines": [
+      {
+       "id": "72480026",
+       "speaker": "佩佩",
+       "text": "一点点，也很好。",
+       "audio": [
+        {
+         "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=447581&length=9570",
+         "label": "中文语音",
+         "duration": 2.462,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "27:0"
+    },
+    "27:0": {
+     "lines": [
+      {
+       "id": "72480027",
+       "speaker": "旁白",
+       "text": "佩佩合拢自己的小包，抱紧怀中的派派，蹦蹦跳跳地踏上了返程。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "addb9f04b69481060e73b41473b1ccb6dea20a9ac0dbde2f1425551a31e90cd7"
+  },
+  "optionCount": 7,
+  "lines": [
+   {
+    "id": "72480001",
+    "speaker": "旁白",
+    "text": "几次深呼吸之后，佩佩终于鼓起勇气：\n「你好，我要这个…派派！」",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "72480002",
+    "speaker": "佩佩",
+    "text": "嗯…派派…是这个名字没错的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_01_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=532087&length=19104",
+      "label": "中文语音",
+      "duration": 4.286479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480003",
+    "speaker": "佩佩",
+    "text": "名字…和我好像。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_02_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=728168&length=10418",
+      "label": "中文语音",
+      "duration": 2.759542,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480004",
+    "speaker": "佩佩",
+    "text": "派派、佩佩…要是念快了，会不会分不清？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "应该不会吧。"
+     },
+     {
+      "slot": 1,
+      "text": "反正我不会。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_248_03_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=876579&length=24592",
+      "label": "中文语音",
+      "duration": 6.197208,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480005",
+    "speaker": "佩佩",
+    "text": "要是有人喊「佩佩」，我会回头。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_04_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=275894&length=12846",
+      "label": "中文语音",
+      "duration": 3.229292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480006",
+    "speaker": "佩佩",
+    "text": "要是有人喊「派派」，我就把这个交出去。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_05_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=431915&length=15666",
+      "label": "中文语音",
+      "duration": 3.717813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480007",
+    "speaker": "佩佩",
+    "text": "…职责分明。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_06_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=171187&length=5471",
+      "label": "中文语音",
+      "duration": 1.382479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480008",
+    "speaker": "佩佩",
+    "text": "对了…！泉师傅说，要确认数量。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_07_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=629935&length=15178",
+      "label": "中文语音",
+      "duration": 3.273208,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480009",
+    "speaker": "佩佩",
+    "text": "这一袋子是对的，没有多，也没有少。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_08_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=540337&length=15661",
+      "label": "中文语音",
+      "duration": 4.067771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480010",
+    "speaker": "佩佩",
+    "text": "然后…然后是要给钱…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "慢慢来，不着急。"
+     },
+     {
+      "slot": 1,
+      "text": "你已经做得很好了。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_248_09_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=319333&length=14154",
+      "label": "中文语音",
+      "duration": 3.671458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480011",
+    "speaker": "佩佩",
+    "text": "嗯！我会慢慢来的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_10_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=412014&length=11748",
+      "label": "中文语音",
+      "duration": 2.741708,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480012",
+    "speaker": "佩佩",
+    "text": "买东西也要稳扎稳打…这是基本功。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_11_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=457151&length=17353",
+      "label": "中文语音",
+      "duration": 4.197083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480013",
+    "speaker": "佩佩",
+    "text": "这、这个，是买派派的钱。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_12_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=185914&length=15381",
+      "label": "中文语音",
+      "duration": 4.510667,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480014",
+    "speaker": "佩佩",
+    "text": "要好好递过去才礼貌，对吧？泉师傅就是这样教的。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "这些尤尼刚刚好哦。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_248_13_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=971866&length=22935",
+      "label": "中文语音",
+      "duration": 5.509833,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480015",
+    "speaker": "佩佩",
+    "text": "真的？呼…太好了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_14_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=396955&length=15059",
+      "label": "中文语音",
+      "duration": 3.758604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480016",
+    "speaker": "佩佩",
+    "text": "要是算错的话，会很失礼的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_15_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=382963&length=13992",
+      "label": "中文语音",
+      "duration": 3.530333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480017",
+    "speaker": "佩佩",
+    "text": "真正的「侠」…是不会算错账的。…应该是吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_16_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=688268&length=21642",
+      "label": "中文语音",
+      "duration": 5.253813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480018",
+    "speaker": "佩佩",
+    "text": "唔…派派闻起来，有点辣。但也香香的…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_17_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=916763&length=29105",
+      "label": "中文语音",
+      "duration": 7.571979,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480019",
+    "speaker": "佩佩",
+    "text": "我不会偷吃的…！这是要带回去给泉师傅的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_18_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=142810&length=19537",
+      "label": "中文语音",
+      "duration": 4.540458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480020",
+    "speaker": "佩佩",
+    "text": "答应过的事情，就要做到。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_19_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=49486&length=9992",
+      "label": "中文语音",
+      "duration": 2.423104,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480021",
+    "speaker": "佩佩",
+    "text": "欸唔唔唔…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你抱得动吗？"
+     },
+     {
+      "slot": 1,
+      "text": "需要我帮你拿吗？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_248_20_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=770129&length=16086",
+      "label": "中文语音",
+      "duration": 4.023,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480022",
+    "speaker": "佩佩",
+    "text": "啊，不、不用！我可以的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_21_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/02d4f668d756b9005db2a0f6c323db5862ddc71256000b49a1d7d34d0a27b34c?offset=72317&length=12705",
+      "label": "中文语音",
+      "duration": 3.2795,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480023",
+    "speaker": "佩佩",
+    "text": "你看，我这样抱着，刚刚好。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_22_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=810872&length=17187",
+      "label": "中文语音",
+      "duration": 4.132417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480024",
+    "speaker": "佩佩",
+    "text": "这是修行…买东西的修行。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_23_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/fda44ac10b512bfdebd3af3a98509ba69945eaa0a983c9e250b04fda9cef31f9?offset=646710&length=14446",
+      "label": "中文语音",
+      "duration": 3.341667,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480025",
+    "speaker": "佩佩",
+    "text": "等完成之后，我就离「侠」又近一点点了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_24_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=484377&length=17074",
+      "label": "中文语音",
+      "duration": 4.237542,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480026",
+    "speaker": "佩佩",
+    "text": "一点点，也很好。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_248_25_101008",
+    "audio": [
+     {
+      "url": "/api/media/v1/7f826b63019fbb8839cd780b610099138c7962d377bb09f9cc79dc588942b82a?offset=447581&length=9570",
+      "label": "中文语音",
+      "duration": 2.462,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "72480027",
+    "speaker": "旁白",
+    "text": "佩佩合拢自己的小包，抱紧怀中的派派，蹦蹦跳跳地踏上了返程。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10248",
+   "storyId": "724800",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "佩佩-精打细算",
+   "href": "/reading/9000031"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "攻击加成"
+  ]
+ }
+}

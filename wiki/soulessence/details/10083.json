@@ -1,0 +1,2330 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10083",
+ "uid": "soulessence:10083",
+ "title": "一梦千约",
+ "subtitle": "增幅 · 5星",
+ "summary": "时光荏苒，世事流转，幸得与君相伴，方知此世可栖。",
+ "body": "时光荏苒，世事流转，幸得与君相伴，方知此世可栖。",
+ "category": "增幅",
+ "tags": [
+  "5星",
+  "增幅"
+ ],
+ "image": {
+  "url": "/api/media/v1/6586c9bfc6d0174d6d146b369eab985c72ba7c1035a8dd91657744c6514e044c",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 2156306,
+  "sha256": "6586c9bfc6d0174d6d146b369eab985c72ba7c1035a8dd91657744c6514e044c",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "一梦千约 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "增幅"
+  },
+  {
+   "label": "属性",
+   "value": "超限强度固定加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "417"
+  },
+  {
+   "label": "基础攻击",
+   "value": "76"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "21"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2871"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "522"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "142"
+  },
+  {
+   "label": "超限强度固定加成",
+   "value": "41"
+  },
+  {
+   "label": "80超限强度固定加成",
+   "value": "224"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10083",
+  "primaryId": "10083"
+ },
+ "soulCover": {
+  "sha256": "6586c9bfc6d0174d6d146b369eab985c72ba7c1035a8dd91657744c6514e044c",
+  "sourceHandle": "native:3271113:soulessence:10083:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:CubismModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10083",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     76,
+     81,
+     87,
+     93,
+     98,
+     104,
+     110,
+     115,
+     121,
+     127,
+     132,
+     138,
+     144,
+     149,
+     155,
+     161,
+     166,
+     172,
+     177,
+     183,
+     189,
+     194,
+     200,
+     206,
+     211,
+     217,
+     223,
+     228,
+     234,
+     240,
+     245,
+     251,
+     257,
+     262,
+     268,
+     274,
+     279,
+     285,
+     290,
+     296,
+     302,
+     307,
+     313,
+     319,
+     324,
+     330,
+     336,
+     341,
+     347,
+     353,
+     358,
+     364,
+     370,
+     375,
+     381,
+     386,
+     392,
+     398,
+     403,
+     409,
+     415,
+     420,
+     426,
+     432,
+     437,
+     443,
+     449,
+     454,
+     460,
+     466,
+     471,
+     477,
+     482,
+     488,
+     494,
+     499,
+     505,
+     511,
+     516,
+     522,
+     528,
+     533,
+     539,
+     545,
+     550,
+     556,
+     562,
+     567,
+     573,
+     579,
+     584,
+     590,
+     595,
+     601,
+     607,
+     612,
+     618,
+     624,
+     629,
+     635
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     21,
+     22,
+     24,
+     25,
+     27,
+     28,
+     30,
+     31,
+     33,
+     35,
+     36,
+     38,
+     39,
+     41,
+     42,
+     44,
+     45,
+     47,
+     48,
+     50,
+     51,
+     53,
+     55,
+     56,
+     58,
+     59,
+     61,
+     62,
+     64,
+     65,
+     67,
+     68,
+     70,
+     71,
+     73,
+     75,
+     76,
+     78,
+     79,
+     81,
+     82,
+     84,
+     85,
+     87,
+     88,
+     90,
+     91,
+     93,
+     95,
+     96,
+     98,
+     99,
+     101,
+     102,
+     104,
+     105,
+     107,
+     108,
+     110,
+     111,
+     113,
+     115,
+     116,
+     118,
+     119,
+     121,
+     122,
+     124,
+     125,
+     127,
+     128,
+     130,
+     131,
+     133,
+     135,
+     136,
+     138,
+     139,
+     141,
+     142,
+     144,
+     145,
+     147,
+     148,
+     150,
+     151,
+     153,
+     155,
+     156,
+     158,
+     159,
+     161,
+     162,
+     164,
+     165,
+     167,
+     168,
+     170,
+     171,
+     173
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     417,
+     448,
+     479,
+     510,
+     541,
+     572,
+     603,
+     634,
+     665,
+     697,
+     728,
+     759,
+     790,
+     821,
+     852,
+     883,
+     914,
+     945,
+     976,
+     1007,
+     1038,
+     1069,
+     1100,
+     1131,
+     1162,
+     1193,
+     1225,
+     1256,
+     1287,
+     1318,
+     1349,
+     1380,
+     1411,
+     1442,
+     1473,
+     1504,
+     1535,
+     1566,
+     1597,
+     1628,
+     1659,
+     1690,
+     1722,
+     1753,
+     1784,
+     1815,
+     1846,
+     1877,
+     1908,
+     1939,
+     1970,
+     2001,
+     2032,
+     2063,
+     2094,
+     2125,
+     2156,
+     2187,
+     2218,
+     2250,
+     2281,
+     2312,
+     2343,
+     2374,
+     2405,
+     2436,
+     2467,
+     2498,
+     2529,
+     2560,
+     2591,
+     2622,
+     2653,
+     2684,
+     2715,
+     2747,
+     2778,
+     2809,
+     2840,
+     2871,
+     2902,
+     2933,
+     2964,
+     2995,
+     3026,
+     3057,
+     3088,
+     3119,
+     3150,
+     3181,
+     3212,
+     3244,
+     3275,
+     3306,
+     3337,
+     3368,
+     3399,
+     3430,
+     3461,
+     3492
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "2229",
+    "name": "超限强度固定加成",
+    "isRatio": false,
+    "values": [
+     41,
+     41,
+     41,
+     41,
+     52,
+     52,
+     52,
+     52,
+     52,
+     63,
+     63,
+     63,
+     63,
+     63,
+     75,
+     75,
+     75,
+     75,
+     75,
+     86,
+     86,
+     86,
+     86,
+     86,
+     98,
+     98,
+     98,
+     98,
+     98,
+     109,
+     109,
+     109,
+     109,
+     109,
+     121,
+     121,
+     121,
+     121,
+     121,
+     132,
+     132,
+     132,
+     132,
+     132,
+     144,
+     144,
+     144,
+     144,
+     144,
+     155,
+     155,
+     155,
+     155,
+     155,
+     167,
+     167,
+     167,
+     167,
+     167,
+     178,
+     178,
+     178,
+     178,
+     178,
+     190,
+     190,
+     190,
+     190,
+     190,
+     201,
+     201,
+     201,
+     201,
+     201,
+     213,
+     213,
+     213,
+     213,
+     213,
+     224,
+     224,
+     224,
+     224,
+     224,
+     236,
+     236,
+     236,
+     236,
+     236,
+     247,
+     247,
+     247,
+     247,
+     247,
+     259,
+     259,
+     259,
+     259,
+     259,
+     270
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1901000",
+    "level": 1,
+    "name": "一梦千约",
+    "description": "携带者造成暗属性伤害后，使全队攻击力提高4.4%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+     },
+     {
+      "text": "4.4%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1901000",
+    "level": 2,
+    "name": "一梦千约",
+    "description": "携带者造成暗属性伤害后，使全队攻击力提高5.5%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+     },
+     {
+      "text": "5.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1901000",
+    "level": 3,
+    "name": "一梦千约",
+    "description": "携带者造成暗属性伤害后，使全队攻击力提高6.6%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+     },
+     {
+      "text": "6.6%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1901000",
+    "level": 4,
+    "name": "一梦千约",
+    "description": "携带者造成暗属性伤害后，使全队攻击力提高7.7%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+     },
+     {
+      "text": "7.7%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1901000",
+    "level": 5,
+    "name": "一梦千约",
+    "description": "携带者造成暗属性伤害后，使全队攻击力提高8.8%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+     },
+     {
+      "text": "8.8%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "增幅"
+ },
+ "skills": [
+  {
+   "id": "1901000",
+   "title": "一梦千约",
+   "body": "携带者造成暗属性伤害后，使全队攻击力提高4.4%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "一梦千约",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者造成暗属性伤害后，使全队攻击力提高4.4%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+      },
+      {
+       "text": "4.4%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者造成暗属性伤害后，使全队攻击力提高5.5%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+      },
+      {
+       "text": "5.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者造成暗属性伤害后，使全队攻击力提高6.6%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+      },
+      {
+       "text": "6.6%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者造成暗属性伤害后，使全队攻击力提高7.7%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+      },
+      {
+       "text": "7.7%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者造成暗属性伤害后，使全队攻击力提高8.8%，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成暗属性伤害后，使全队攻击力提高"
+      },
+      {
+       "text": "8.8%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，至多叠加5层，每隔2.8秒才能触发一次。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "708300",
+  "title": "一梦千约",
+  "sourceRowCount": 22,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "70830001",
+       "speaker": "兰香子",
+       "text": "呃啊，怎，怎么回事…嗯…这是！",
+       "audio": [
+        {
+         "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=1086111&length=44949",
+         "label": "中文语音",
+         "duration": 12.448146,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_101014_083_usm:708300:1",
+       "kind": "video",
+       "url": "/api/video/v1/f951947c159ed9bf9b4f68a1a2680a8d450fcdec98d49cc80805d8c39e4cf755",
+       "posterUrl": "/api/media/v1/7a475b1e9b22cecc2f21ffb6334a4574da65e23bf1d77ae076eec090729d3b63",
+       "duration": 19.766,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "708300",
+       "fragmentId": "1",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:f951947c159ed9bf9b4f68a1a2680a8d450fcdec98d49cc80805d8c39e4cf755",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "59817a27342c788cc3a301bad491580f2bda79060b4ec549c8d17945cb9df4c7",
+         "ivfSha256": "faaea1e75e1bc45201068432b9099d21539768e691d642091aab2cf1858a243f",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70830002",
+       "speaker": "兰香子",
+       "text": "呜！这，这个法阵，是以前我用来让自己…",
+       "audio": [
+        {
+         "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=550780&length=49190",
+         "label": "中文语音",
+         "duration": 12.976104,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70830003",
+       "speaker": "兰香子",
+       "text": "不过，这样的话，就不需要思考，也不会感到痛苦了…",
+       "audio": [
+        {
+         "url": "/api/media/v1/8afdca14d58713606f423aac11436beaa23349ea1f5b781b2da5d247f6f0b24f?offset=571387&length=39993",
+         "label": "中文语音",
+         "duration": 12.016542,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "25:0"
+    },
+    "25:0": {
+     "lines": [
+      {
+       "id": "70830004",
+       "speaker": "兰香子",
+       "text": "干脆就这么一直沉睡下去…",
+       "audio": [
+        {
+         "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=221437&length=20342",
+         "label": "中文语音",
+         "duration": 5.709583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "兰香子！你没事吧？！",
+       "next": "5:0"
+      },
+      {
+       "text": "沉睡下去…那是什么意思？",
+       "next": "5:0"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70830005",
+       "speaker": "兰香子",
+       "text": "大、大人？！",
+       "audio": [
+        {
+         "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1041487&length=10396",
+         "label": "中文语音",
+         "duration": 3.533625,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70830006",
+       "speaker": "兰香子",
+       "text": "我…我不小心踩进了旧时布下的法阵…",
+       "audio": [
+        {
+         "url": "/api/media/v1/a3a9f00d8d71831243d12a4edb4d3a00a5cad9dd86a63f60a734dbd4406359b5?offset=823377&length=21513",
+         "label": "中文语音",
+         "duration": 5.629979,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "24:0",
+     "visuals": [
+      {
+       "id": "604d50b42d4e8024352ea81d",
+       "kind": "live2d",
+       "url": "/api/media/v1/57dbd3c15357c7363100c4dd2f62fbfb1ed5031512212b7dc8fe9a3120f42265",
+       "posterUrl": "/api/media/v1/58493bf00278cb4dade7e8f26bb3e8f22e2bbba3c73cd09ebfe28e9abdec24c5",
+       "duration": 6,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action2_loop"
+       ],
+       "storyId": "708300",
+       "fragmentId": "6",
+       "visualKey": "live2d:l2d_101014_083",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "24:0": {
+     "lines": [
+      {
+       "id": "70830007",
+       "speaker": "兰香子",
+       "text": "对，对不起，都怪我满脑子想着别的事情…",
+       "audio": [
+        {
+         "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=238044&length=34594",
+         "label": "中文语音",
+         "duration": 9.564771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "choices": [
+      {
+       "text": "旧时布下的法阵？",
+       "next": "8:0"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70830008",
+       "speaker": "兰香子",
+       "text": "是的，这是我守护玉璧的时候，为了能够长眠而设下的方术。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ab6d337e11cb9a7f8ed7f483c863e10119f261fd47e7b65e1b931c514661333c?offset=21139&length=33488",
+         "label": "中文语音",
+         "duration": 9.181646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70830009",
+       "speaker": "兰香子",
+       "text": "履行使命的时间太过漫长，我只有靠这样才能让自己不感到孤独…",
+       "audio": [
+        {
+         "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=494055&length=38638",
+         "label": "中文语音",
+         "duration": 10.893563,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0",
+     "choices": [
+      {
+       "text": "我很担心兰香子。",
+       "next": "10:0"
+      }
+     ]
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70830010",
+       "speaker": "兰香子",
+       "text": "担心…我？不，我这种人…不值得您这样费心…",
+       "audio": [
+        {
+         "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=299442&length=31917",
+         "label": "中文语音",
+         "duration": 8.837375,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70830011",
+       "speaker": "兰香子",
+       "text": "守护玉璧的任务已经完成，大家都已离去，却只有我这种人还留在这里。",
+       "audio": [
+        {
+         "url": "/api/media/v1/c7d29cca1d79f0b98e05c93d1d138d995b2f1a400dec6575174f9523c7498ab1?offset=332604&length=42636",
+         "label": "中文语音",
+         "duration": 11.853167,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0",
+     "visuals": [
+      {
+       "id": "7ae9f33cc1e55fc09b2388a1",
+       "kind": "live2d",
+       "url": "/api/media/v1/f5874e8b9363aa4e575388e25534b6c6bc8295c09aff71d6107cf254dc65f5ed",
+       "posterUrl": "/api/media/v1/52eef37a7aef904b9aafc8083a56028d1957b2b1f6d40b01fa1704977f413061",
+       "duration": 5.999999999999005,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action4_loop"
+       ],
+       "storyId": "708300",
+       "fragmentId": "11",
+       "visualKey": "live2d:l2d_101014_083",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70830012",
+       "speaker": "兰香子",
+       "text": "这样的我独活于这人世间，又有什么意义呢？",
+       "audio": [
+        {
+         "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=310372&length=30415",
+         "label": "中文语音",
+         "duration": 8.876563,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0",
+     "choices": [
+      {
+       "text": "这世界上有不少美丽的东西。",
+       "next": "13:0"
+      },
+      {
+       "text": "我们一起找，总有一天会找到的。",
+       "next": "13:0"
+      }
+     ]
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70830013",
+       "speaker": "兰香子",
+       "text": "星临大人——！",
+       "audio": [
+        {
+         "url": "/api/media/v1/498d005527fac9dc969e0f1e0c1015494096a2882bcd7d0ead4451517a5d3ff5?offset=717046&length=8049",
+         "label": "中文语音",
+         "duration": 2.053708,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70830014",
+       "speaker": "兰香子",
+       "text": "来到地上后，我总感到…十分孤独，不知自己应该做些什么…",
+       "audio": [
+        {
+         "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=876088&length=35616",
+         "label": "中文语音",
+         "duration": 10.533354,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70830015",
+       "speaker": "兰香子",
+       "text": "多谢您的提醒，我…想起来了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=563087&length=21175",
+         "label": "中文语音",
+         "duration": 6.229583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0",
+     "visuals": [
+      {
+       "id": "7a59df14da6d5dd3a5f1ab65",
+       "kind": "live2d",
+       "url": "/api/media/v1/2e94f8258c1205a034c2c3fec8136cb05ee22f38a4f0557fa5c441b2e1355d3e",
+       "posterUrl": "/api/media/v1/bbad5dbbb20301b7b89c281621d93e035b609bf48c5884c48ddbe7fa445e8047",
+       "duration": 9.8,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action5_to_action6",
+        "action6_loop"
+       ],
+       "storyId": "708300",
+       "fragmentId": "15",
+       "visualKey": "live2d:l2d_101014_083",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70830016",
+       "speaker": "兰香子",
+       "text": "明明…已经有了重要的人陪伴，我却还不知足。",
+       "audio": [
+        {
+         "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=384978&length=26281",
+         "label": "中文语音",
+         "duration": 7.4535,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70830017",
+       "speaker": "兰香子",
+       "text": "这条性命，是集合了大家的祝福与期待才留存于世的，如果没有好好使用，才真的是辜负了大家！",
+       "audio": [
+        {
+         "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=875559&length=53135",
+         "label": "中文语音",
+         "duration": 14.47775,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0",
+     "choices": [
+      {
+       "text": "兰香子应该多为自己考虑下。",
+       "next": "18:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "22b1a56b9adab835cf2b65d1",
+       "kind": "live2d",
+       "url": "/api/media/v1/d0bfb4eb9391e89e3a3df02dc7c97b6d7f5db3a261f6eef2511f7c67e5247409",
+       "posterUrl": "/api/media/v1/01cb4bfd6377ab276856f647fb7efd9733fefe172340945be2c3949751a8a6a9",
+       "duration": 6,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action6_loop"
+       ],
+       "storyId": "708300",
+       "fragmentId": "17",
+       "visualKey": "live2d:l2d_101014_083",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70830018",
+       "speaker": "兰香子",
+       "text": "我…我会试试看…",
+       "audio": [
+        {
+         "url": "/api/media/v1/a3a9f00d8d71831243d12a4edb4d3a00a5cad9dd86a63f60a734dbd4406359b5?offset=478950&length=12041",
+         "label": "中文语音",
+         "duration": 3.461813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70830019",
+       "speaker": "兰香子",
+       "text": "那，您…您说过会和我一同寻找…",
+       "audio": [
+        {
+         "url": "/api/media/v1/b6c2cf535c4cde80313be3ca1e3df3588977595bb0ec5ccd4afa7f290133e9ed?offset=1089189&length=29769",
+         "label": "中文语音",
+         "duration": 7.838625,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "70830020",
+       "speaker": "兰香子",
+       "text": "可，可以…请您千万别忘记这句话吗？说好了哟？",
+       "audio": [
+        {
+         "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=324225&length=31453",
+         "label": "中文语音",
+         "duration": 8.823188,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "70830021",
+       "speaker": "旁白",
+       "text": "前路漫漫无绝期，幸得有君相伴。"
+      }
+     ],
+     "next": "22:0"
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "70830022",
+       "speaker": "旁白",
+       "text": "胸中传来的阵阵悸动，正是活着的证明。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "642a42b7f466996ba5bd58f86662b68d7ab98a5790e3aa0c7e0ac3834c37b7ac"
+  },
+  "optionCount": 7,
+  "lines": [
+   {
+    "id": "70830001",
+    "speaker": "兰香子",
+    "text": "呃啊，怎，怎么回事…嗯…这是！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_01_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=1086111&length=44949",
+      "label": "中文语音",
+      "duration": 12.448146,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830002",
+    "speaker": "兰香子",
+    "text": "呜！这，这个法阵，是以前我用来让自己…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_02_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=550780&length=49190",
+      "label": "中文语音",
+      "duration": 12.976104,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830003",
+    "speaker": "兰香子",
+    "text": "不过，这样的话，就不需要思考，也不会感到痛苦了…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_03_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/8afdca14d58713606f423aac11436beaa23349ea1f5b781b2da5d247f6f0b24f?offset=571387&length=39993",
+      "label": "中文语音",
+      "duration": 12.016542,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830004",
+    "speaker": "兰香子",
+    "text": "干脆就这么一直沉睡下去…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "兰香子！你没事吧？！"
+     },
+     {
+      "slot": 1,
+      "text": "沉睡下去…那是什么意思？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_083_04_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=221437&length=20342",
+      "label": "中文语音",
+      "duration": 5.709583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830005",
+    "speaker": "兰香子",
+    "text": "大、大人？！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_07_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1041487&length=10396",
+      "label": "中文语音",
+      "duration": 3.533625,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830006",
+    "speaker": "兰香子",
+    "text": "我…我不小心踩进了旧时布下的法阵…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_08_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/a3a9f00d8d71831243d12a4edb4d3a00a5cad9dd86a63f60a734dbd4406359b5?offset=823377&length=21513",
+      "label": "中文语音",
+      "duration": 5.629979,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830007",
+    "speaker": "兰香子",
+    "text": "对，对不起，都怪我满脑子想着别的事情…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "旧时布下的法阵？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_083_09_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=238044&length=34594",
+      "label": "中文语音",
+      "duration": 9.564771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830008",
+    "speaker": "兰香子",
+    "text": "是的，这是我守护玉璧的时候，为了能够长眠而设下的方术。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_11_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/ab6d337e11cb9a7f8ed7f483c863e10119f261fd47e7b65e1b931c514661333c?offset=21139&length=33488",
+      "label": "中文语音",
+      "duration": 9.181646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830009",
+    "speaker": "兰香子",
+    "text": "履行使命的时间太过漫长，我只有靠这样才能让自己不感到孤独…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我很担心兰香子。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_083_12_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=494055&length=38638",
+      "label": "中文语音",
+      "duration": 10.893563,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830010",
+    "speaker": "兰香子",
+    "text": "担心…我？不，我这种人…不值得您这样费心…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_14_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=299442&length=31917",
+      "label": "中文语音",
+      "duration": 8.837375,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830011",
+    "speaker": "兰香子",
+    "text": "守护玉璧的任务已经完成，大家都已离去，却只有我这种人还留在这里。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_15_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/c7d29cca1d79f0b98e05c93d1d138d995b2f1a400dec6575174f9523c7498ab1?offset=332604&length=42636",
+      "label": "中文语音",
+      "duration": 11.853167,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830012",
+    "speaker": "兰香子",
+    "text": "这样的我独活于这人世间，又有什么意义呢？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "这世界上有不少美丽的东西。"
+     },
+     {
+      "slot": 1,
+      "text": "我们一起找，总有一天会找到的。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_083_16_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=310372&length=30415",
+      "label": "中文语音",
+      "duration": 8.876563,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830013",
+    "speaker": "兰香子",
+    "text": "星临大人——！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_19_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/498d005527fac9dc969e0f1e0c1015494096a2882bcd7d0ead4451517a5d3ff5?offset=717046&length=8049",
+      "label": "中文语音",
+      "duration": 2.053708,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830014",
+    "speaker": "兰香子",
+    "text": "来到地上后，我总感到…十分孤独，不知自己应该做些什么…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_20_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=876088&length=35616",
+      "label": "中文语音",
+      "duration": 10.533354,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830015",
+    "speaker": "兰香子",
+    "text": "多谢您的提醒，我…想起来了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_21_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=563087&length=21175",
+      "label": "中文语音",
+      "duration": 6.229583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830016",
+    "speaker": "兰香子",
+    "text": "明明…已经有了重要的人陪伴，我却还不知足。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_22_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=384978&length=26281",
+      "label": "中文语音",
+      "duration": 7.4535,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830017",
+    "speaker": "兰香子",
+    "text": "这条性命，是集合了大家的祝福与期待才留存于世的，如果没有好好使用，才真的是辜负了大家！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "兰香子应该多为自己考虑下。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_083_23_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=875559&length=53135",
+      "label": "中文语音",
+      "duration": 14.47775,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830018",
+    "speaker": "兰香子",
+    "text": "我…我会试试看…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_25_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/a3a9f00d8d71831243d12a4edb4d3a00a5cad9dd86a63f60a734dbd4406359b5?offset=478950&length=12041",
+      "label": "中文语音",
+      "duration": 3.461813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830019",
+    "speaker": "兰香子",
+    "text": "那，您…您说过会和我一同寻找…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_26_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/b6c2cf535c4cde80313be3ca1e3df3588977595bb0ec5ccd4afa7f290133e9ed?offset=1089189&length=29769",
+      "label": "中文语音",
+      "duration": 7.838625,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830020",
+    "speaker": "兰香子",
+    "text": "可，可以…请您千万别忘记这句话吗？说好了哟？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_083_27_101014",
+    "audio": [
+     {
+      "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=324225&length=31453",
+      "label": "中文语音",
+      "duration": 8.823188,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70830021",
+    "speaker": "旁白",
+    "text": "前路漫漫无绝期，幸得有君相伴。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70830022",
+    "speaker": "旁白",
+    "text": "胸中传来的阵阵悸动，正是活着的证明。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10083",
+   "storyId": "708300",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "兰香子-一梦千约",
+   "href": "/reading/9000015"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "增幅"
+  ],
+  "属性": [
+   "超限强度固定加成"
+  ]
+ }
+}

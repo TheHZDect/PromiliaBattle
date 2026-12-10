@@ -1,0 +1,2226 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10078",
+ "uid": "soulessence:10078",
+ "title": "星晚的追忆",
+ "subtitle": "猛攻 · 4星",
+ "summary": "少女星空下的身姿凛然而美丽。 只是，在这背后，她也有自己的小小烦恼。",
+ "body": "少女星空下的身姿凛然而美丽。\n只是，在这背后，她也有自己的小小烦恼。",
+ "category": "猛攻",
+ "tags": [
+  "4星",
+  "猛攻"
+ ],
+ "image": {
+  "url": "/api/media/v1/192b17ff8e52e4474ca1e9558a46e7cbee31f5c96f603e200e31e8a0f452a056",
+  "alt": "星晚的追忆 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "猛攻"
+  },
+  {
+   "label": "属性",
+   "value": "超限强度固定加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "322"
+  },
+  {
+   "label": "基础攻击",
+   "value": "59"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "13"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2220"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "404"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "89"
+  },
+  {
+   "label": "超限强度固定加成",
+   "value": "31"
+  },
+  {
+   "label": "80超限强度固定加成",
+   "value": "170"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10078",
+  "primaryId": "10078"
+ },
+ "soulCover": {
+  "sha256": "192b17ff8e52e4474ca1e9558a46e7cbee31f5c96f603e200e31e8a0f452a056",
+  "sourceHandle": "native:2302423:soulessence:10078:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "0ee9e314cd7509ed9d56ef2f4b35d74015121aa2450b2e493dd6d8c78d500a23",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10078",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     59,
+     63,
+     67,
+     72,
+     76,
+     81,
+     85,
+     89,
+     94,
+     98,
+     103,
+     107,
+     111,
+     116,
+     120,
+     124,
+     129,
+     133,
+     138,
+     142,
+     146,
+     151,
+     155,
+     159,
+     164,
+     168,
+     173,
+     177,
+     181,
+     186,
+     190,
+     194,
+     199,
+     203,
+     208,
+     212,
+     216,
+     221,
+     225,
+     229,
+     234,
+     238,
+     243,
+     247,
+     251,
+     256,
+     260,
+     264,
+     269,
+     273,
+     278,
+     282,
+     286,
+     291,
+     295,
+     299,
+     304,
+     308,
+     313,
+     317,
+     321,
+     326,
+     330,
+     334,
+     339,
+     343,
+     348,
+     352,
+     356,
+     361,
+     365,
+     369,
+     374,
+     378,
+     383,
+     387,
+     391,
+     396,
+     400,
+     404,
+     409,
+     413,
+     418,
+     422,
+     426,
+     431,
+     435,
+     439,
+     444,
+     448,
+     453,
+     457,
+     461,
+     466,
+     470,
+     474,
+     479,
+     483,
+     488,
+     492
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     322,
+     346,
+     370,
+     394,
+     418,
+     442,
+     466,
+     491,
+     515,
+     539,
+     563,
+     587,
+     611,
+     635,
+     659,
+     683,
+     707,
+     731,
+     755,
+     779,
+     803,
+     827,
+     851,
+     875,
+     899,
+     923,
+     947,
+     971,
+     995,
+     1019,
+     1043,
+     1067,
+     1091,
+     1115,
+     1139,
+     1163,
+     1187,
+     1211,
+     1235,
+     1259,
+     1283,
+     1307,
+     1331,
+     1355,
+     1379,
+     1403,
+     1427,
+     1451,
+     1475,
+     1499,
+     1523,
+     1547,
+     1571,
+     1595,
+     1619,
+     1643,
+     1667,
+     1691,
+     1715,
+     1739,
+     1763,
+     1787,
+     1811,
+     1835,
+     1859,
+     1883,
+     1907,
+     1931,
+     1955,
+     1980,
+     2004,
+     2028,
+     2052,
+     2076,
+     2100,
+     2124,
+     2148,
+     2172,
+     2196,
+     2220,
+     2244,
+     2268,
+     2292,
+     2316,
+     2340,
+     2364,
+     2388,
+     2412,
+     2436,
+     2460,
+     2484,
+     2508,
+     2532,
+     2556,
+     2580,
+     2604,
+     2628,
+     2652,
+     2676,
+     2700
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "2229",
+    "name": "超限强度固定加成",
+    "isRatio": false,
+    "values": [
+     31,
+     31,
+     31,
+     31,
+     39,
+     39,
+     39,
+     39,
+     39,
+     48,
+     48,
+     48,
+     48,
+     48,
+     57,
+     57,
+     57,
+     57,
+     57,
+     66,
+     66,
+     66,
+     66,
+     66,
+     74,
+     74,
+     74,
+     74,
+     74,
+     83,
+     83,
+     83,
+     83,
+     83,
+     92,
+     92,
+     92,
+     92,
+     92,
+     100,
+     100,
+     100,
+     100,
+     100,
+     109,
+     109,
+     109,
+     109,
+     109,
+     118,
+     118,
+     118,
+     118,
+     118,
+     127,
+     127,
+     127,
+     127,
+     127,
+     135,
+     135,
+     135,
+     135,
+     135,
+     144,
+     144,
+     144,
+     144,
+     144,
+     153,
+     153,
+     153,
+     153,
+     153,
+     161,
+     161,
+     161,
+     161,
+     161,
+     170,
+     170,
+     170,
+     170,
+     170,
+     179,
+     179,
+     179,
+     179,
+     179,
+     188,
+     188,
+     188,
+     188,
+     188,
+     196,
+     196,
+     196,
+     196,
+     196,
+     205
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900460",
+    "level": 1,
+    "name": "星晚的追忆",
+    "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高13.5%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+     },
+     {
+      "text": "13.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900460",
+    "level": 2,
+    "name": "星晚的追忆",
+    "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高16.88%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+     },
+     {
+      "text": "16.88%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900460",
+    "level": 3,
+    "name": "星晚的追忆",
+    "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高20.25%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+     },
+     {
+      "text": "20.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900460",
+    "level": 4,
+    "name": "星晚的追忆",
+    "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高23.63%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+     },
+     {
+      "text": "23.63%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900460",
+    "level": 5,
+    "name": "星晚的追忆",
+    "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高27%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+     },
+     {
+      "text": "27%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "猛攻"
+ },
+ "skills": [
+  {
+   "id": "1900460",
+   "title": "星晚的追忆",
+   "body": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高13.5%。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "星晚的追忆",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高13.5%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+      },
+      {
+       "text": "13.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高16.88%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+      },
+      {
+       "text": "16.88%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高20.25%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+      },
+      {
+       "text": "20.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高23.63%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+      },
+      {
+       "text": "23.63%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高27%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上雷印记时，携带者星鸣技与星决技伤害提高"
+      },
+      {
+       "text": "27%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "707800",
+  "title": "星晚的追忆",
+  "sourceRowCount": 20,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "70780001",
+       "speaker": "末音",
+       "text": "怎么样，是不是看呆了？",
+       "audio": [
+        {
+         "url": "/api/media/v1/6b8ecb00dedd8449d0209bfee1606af7453a4ffe2ab00c134099b096f8633332?offset=118886&length=7346",
+         "label": "中文语音",
+         "duration": 1.815521,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "choices": [
+      {
+       "text": "还真是不客气…",
+       "next": "2:0"
+      },
+      {
+       "text": "你很自信嘛。",
+       "next": "2:0"
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70780002",
+       "speaker": "末音",
+       "text": "哼哼，对自己的剑法，我向来充满信心。",
+       "audio": [
+        {
+         "url": "/api/media/v1/25610b8e1ba198feef69dfad406de505fbf083a77d7650fee49230af50dabd14?offset=889471&length=16510",
+         "label": "中文语音",
+         "duration": 4.542813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "visuals": [
+      {
+       "id": "c337dc8420e02b490ad35c87",
+       "kind": "spine",
+       "url": "/api/media/v1/7829843bdeb7671a37e7d2751c192b64405d33db7d7edd23ba4d1eb9160b5534",
+       "posterUrl": "/api/media/v1/9dc0a3406c61b56ee926a95882ccc753ca4790b906f6d03af3440235d3099ffc",
+       "duration": 6.000000476837158,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_pride"
+       ],
+       "storyId": "707800",
+       "fragmentId": "2",
+       "visualKey": "spine:spi_109001_078_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70780003",
+       "speaker": "末音",
+       "text": "这一招唤作「引雷之刻」，在空中回旋之时，剑刃上会附着散逸的雷元素。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1467d2ee76eeea40efa35d994b0528144fa9df170dcf522d3f4a80cacfa3ea60?offset=11079&length=28935",
+         "label": "中文语音",
+         "duration": 7.468688,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "原来有实际的效果啊…",
+       "next": "4:0"
+      },
+      {
+       "text": "我还以为就是为了好看呢…",
+       "next": "4:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "96f193292ed5af63ffd578bd",
+       "kind": "spine",
+       "url": "/api/media/v1/6825714f548093670dbf8564da7927eeca256146d36ee9f55c9728dd22273fcf",
+       "posterUrl": "/api/media/v1/5ef2d624a7d322c00284a797c213925e74cfa54a9b4d4de828ebfb33979c51a1",
+       "duration": 9.000000715255737,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action1_action",
+        "action1_loop"
+       ],
+       "storyId": "707800",
+       "fragmentId": "3",
+       "visualKey": "spine:spi_109001_078_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70780004",
+       "speaker": "末音",
+       "text": "咳…当然，我也考虑了美观因素。",
+       "audio": [
+        {
+         "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=729957&length=14933",
+         "label": "中文语音",
+         "duration": 3.886479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "visuals": [
+      {
+       "id": "6bf130cf11ff33d92deabad0",
+       "kind": "spine",
+       "url": "/api/media/v1/4b9931708cc6e5e7ef8b249f9bb9aefe1fe86b73abba42edb13438ca5c2ff52d",
+       "posterUrl": "/api/media/v1/d77d7dd20535c9b2275e04bed9f7ff0cbb8e1e75609ee1ed605d01d6b289950d",
+       "duration": 9.000000715255737,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action1_end",
+        "idle_guilty"
+       ],
+       "storyId": "707800",
+       "fragmentId": "4",
+       "visualKey": "spine:spi_109001_078_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70780005",
+       "speaker": "末音",
+       "text": "为了让剑身在空中划出饱满的弧度，剑脱手时必须由手腕发力。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6a2727798ee8eff6977b132bef36d628a968da4c400e1d3d4991ef9e42e08504?offset=606726&length=21804",
+         "label": "中文语音",
+         "duration": 5.559375,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70780006",
+       "speaker": "末音",
+       "text": "我小时候就是没搞懂发力点，才总是弄得那么狼狈…",
+       "audio": [
+        {
+         "url": "/api/media/v1/e35ebe7158d250ab179dd73162083c9c611d30a08ad11465fa14e4e09eaaf7f3?offset=1012306&length=16670",
+         "label": "中文语音",
+         "duration": 4.216646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "choices": [
+      {
+       "text": "真难想象末音狼狈的样子。",
+       "next": "7:0"
+      },
+      {
+       "text": "真想看看末音狼狈的样子。",
+       "next": "7:0"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70780007",
+       "speaker": "末音",
+       "text": "喂！你这家伙，真是的…我又不是生来就会用剑，练习的时候自然会有些狼狈…",
+       "audio": [
+        {
+         "url": "/api/media/v1/b6c2cf535c4cde80313be3ca1e3df3588977595bb0ec5ccd4afa7f290133e9ed?offset=667884&length=28926",
+         "label": "中文语音",
+         "duration": 7.584771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "visuals": [
+      {
+       "id": "788a6549c1b4c899e6bc6c8b",
+       "kind": "spine",
+       "url": "/api/media/v1/db60aaf0566765fb99c73fdd5df45a8d8b5c171aaeea2397dc0e351e3368a1ea",
+       "posterUrl": "/api/media/v1/6a7f3e7e6f04f4939ad6c58291fc1de770dfc4bdb4fa0e0afb18dce250a167f4",
+       "duration": 12.000000953674316,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_angry"
+       ],
+       "storyId": "707800",
+       "fragmentId": "7",
+       "visualKey": "spine:spi_109001_078_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70780008",
+       "speaker": "末音",
+       "text": "那时候，就连手中的佩剑都拿不稳。什么步伐啊、招式啊、呼吸啊，全都一团糟…",
+       "audio": [
+        {
+         "url": "/api/media/v1/672a44a5a48e242e9414abf3356d7dcf6debe97c27644ea00f2831c21922e274?offset=1180711&length=35088",
+         "label": "中文语音",
+         "duration": 9.230458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70780009",
+       "speaker": "末音",
+       "text": "就算受伤了，也不会停下休息。必须不断思考和练习，才能不断进步。",
+       "audio": [
+        {
+         "url": "/api/media/v1/1ebfd98b2877185a5e0e7781c7b855f15140706264dcb565802706c01d0d79c6?offset=106331&length=28319",
+         "label": "中文语音",
+         "duration": 7.645813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70780010",
+       "speaker": "末音",
+       "text": "身为哈库茵家族的继承人，这是我的责任。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4777050c3b2edba3bff1f5b073ffba86155b1d7d5653270de5553fa602da68d0?offset=215948&length=13192",
+         "label": "中文语音",
+         "duration": 3.390729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70780011",
+       "speaker": "末音",
+       "text": "不过呢，有时也会觉得有点郁闷…",
+       "audio": [
+        {
+         "url": "/api/media/v1/498d005527fac9dc969e0f1e0c1015494096a2882bcd7d0ead4451517a5d3ff5?offset=319286&length=12335",
+         "label": "中文语音",
+         "duration": 3.206271,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70780012",
+       "speaker": "末音",
+       "text": "旁人看我时，往往只看得到「哈库茵家族的传承」，看不到「末音的努力」。",
+       "audio": [
+        {
+         "url": "/api/media/v1/593efdc92595cb09232595b300ea1afdffa8f5e17feeddfb74e37be27f20cc0e?offset=36355&length=22526",
+         "label": "中文语音",
+         "duration": 5.837438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70780013",
+       "speaker": "末音",
+       "text": "虽然现在的我并不需要他人的认可，但也着实为此烦恼过，过了许久才释怀。",
+       "audio": [
+        {
+         "url": "/api/media/v1/b61e27bc7f37843d977694e9f8858f8061b0ab155dab5397c5d7c4462e280c0f?offset=638925&length=27457",
+         "label": "中文语音",
+         "duration": 7.158021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70780014",
+       "speaker": "末音",
+       "text": "他人于我身上见到哈库茵的荣光，证明我已担得起哈库茵继承人的名号。",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=583782&length=23923",
+         "label": "中文语音",
+         "duration": 6.246854,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70780015",
+       "speaker": "末音",
+       "text": "接下来我要做的，便是带领哈库茵家族超越已有的荣耀，抵达更高处。",
+       "audio": [
+        {
+         "url": "/api/media/v1/bb34028f8b5fb4d2f95ebc1d12ad2cbb21cdf330328ff00abc992deb556134c9?offset=616937&length=22755",
+         "label": "中文语音",
+         "duration": 5.8865,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70780016",
+       "speaker": "末音",
+       "text": "那时，「末音」的名号，会与「哈库茵家族」同样闪亮。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=0&length=18285",
+         "label": "中文语音",
+         "duration": 4.805938,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70780017",
+       "speaker": "末音",
+       "text": "喂…明明是这么帅气的发言，你那是什么表情。",
+       "audio": [
+        {
+         "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=964579&length=16332",
+         "label": "中文语音",
+         "duration": 4.2545,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0",
+     "choices": [
+      {
+       "text": "我看到的不是「哈库茵的传承」。",
+       "next": "18:0"
+      },
+      {
+       "text": "我看到的是「末音的努力」。",
+       "next": "18:0"
+      }
+     ]
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70780018",
+       "speaker": "末音",
+       "text": "怎、怎么突然…真是的…可恶…说这种话…",
+       "audio": [
+        {
+         "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=190877&length=27405",
+         "label": "中文语音",
+         "duration": 7.750729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70780019",
+       "speaker": "末音",
+       "text": "既然都这样说了，那就留下来，见证我的努力吧！",
+       "audio": [
+        {
+         "url": "/api/media/v1/89008d2f341e4fc1fd068616b4b5878ee1ab76c9d4691e87a006e0650a02ce81?offset=508923&length=15866",
+         "label": "中文语音",
+         "duration": 4.198813,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "70780020",
+       "speaker": "旁白",
+       "text": "她的练习还在继续。\n按照她的要求，留下来继续「见证」她的努力。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "ba4e783da960433abb3a2971b3029fd21126733857c2029d343962761675ff34"
+  },
+  "optionCount": 8,
+  "lines": [
+   {
+    "id": "70780001",
+    "speaker": "末音",
+    "text": "怎么样，是不是看呆了？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "还真是不客气…"
+     },
+     {
+      "slot": 1,
+      "text": "你很自信嘛。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_078_01_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/6b8ecb00dedd8449d0209bfee1606af7453a4ffe2ab00c134099b096f8633332?offset=118886&length=7346",
+      "label": "中文语音",
+      "duration": 1.815521,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780002",
+    "speaker": "末音",
+    "text": "哼哼，对自己的剑法，我向来充满信心。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_02_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/25610b8e1ba198feef69dfad406de505fbf083a77d7650fee49230af50dabd14?offset=889471&length=16510",
+      "label": "中文语音",
+      "duration": 4.542813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780003",
+    "speaker": "末音",
+    "text": "这一招唤作「引雷之刻」，在空中回旋之时，剑刃上会附着散逸的雷元素。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "原来有实际的效果啊…"
+     },
+     {
+      "slot": 1,
+      "text": "我还以为就是为了好看呢…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_078_03_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/1467d2ee76eeea40efa35d994b0528144fa9df170dcf522d3f4a80cacfa3ea60?offset=11079&length=28935",
+      "label": "中文语音",
+      "duration": 7.468688,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780004",
+    "speaker": "末音",
+    "text": "咳…当然，我也考虑了美观因素。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_04_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=729957&length=14933",
+      "label": "中文语音",
+      "duration": 3.886479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780005",
+    "speaker": "末音",
+    "text": "为了让剑身在空中划出饱满的弧度，剑脱手时必须由手腕发力。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_05_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/6a2727798ee8eff6977b132bef36d628a968da4c400e1d3d4991ef9e42e08504?offset=606726&length=21804",
+      "label": "中文语音",
+      "duration": 5.559375,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780006",
+    "speaker": "末音",
+    "text": "我小时候就是没搞懂发力点，才总是弄得那么狼狈…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "真难想象末音狼狈的样子。"
+     },
+     {
+      "slot": 1,
+      "text": "真想看看末音狼狈的样子。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_078_06_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/e35ebe7158d250ab179dd73162083c9c611d30a08ad11465fa14e4e09eaaf7f3?offset=1012306&length=16670",
+      "label": "中文语音",
+      "duration": 4.216646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780007",
+    "speaker": "末音",
+    "text": "喂！你这家伙，真是的…我又不是生来就会用剑，练习的时候自然会有些狼狈…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_07_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/b6c2cf535c4cde80313be3ca1e3df3588977595bb0ec5ccd4afa7f290133e9ed?offset=667884&length=28926",
+      "label": "中文语音",
+      "duration": 7.584771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780008",
+    "speaker": "末音",
+    "text": "那时候，就连手中的佩剑都拿不稳。什么步伐啊、招式啊、呼吸啊，全都一团糟…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_08_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/672a44a5a48e242e9414abf3356d7dcf6debe97c27644ea00f2831c21922e274?offset=1180711&length=35088",
+      "label": "中文语音",
+      "duration": 9.230458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780009",
+    "speaker": "末音",
+    "text": "就算受伤了，也不会停下休息。必须不断思考和练习，才能不断进步。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_09_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/1ebfd98b2877185a5e0e7781c7b855f15140706264dcb565802706c01d0d79c6?offset=106331&length=28319",
+      "label": "中文语音",
+      "duration": 7.645813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780010",
+    "speaker": "末音",
+    "text": "身为哈库茵家族的继承人，这是我的责任。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_10_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/4777050c3b2edba3bff1f5b073ffba86155b1d7d5653270de5553fa602da68d0?offset=215948&length=13192",
+      "label": "中文语音",
+      "duration": 3.390729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780011",
+    "speaker": "末音",
+    "text": "不过呢，有时也会觉得有点郁闷…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_11_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/498d005527fac9dc969e0f1e0c1015494096a2882bcd7d0ead4451517a5d3ff5?offset=319286&length=12335",
+      "label": "中文语音",
+      "duration": 3.206271,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780012",
+    "speaker": "末音",
+    "text": "旁人看我时，往往只看得到「哈库茵家族的传承」，看不到「末音的努力」。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_12_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/593efdc92595cb09232595b300ea1afdffa8f5e17feeddfb74e37be27f20cc0e?offset=36355&length=22526",
+      "label": "中文语音",
+      "duration": 5.837438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780013",
+    "speaker": "末音",
+    "text": "虽然现在的我并不需要他人的认可，但也着实为此烦恼过，过了许久才释怀。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_13_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/b61e27bc7f37843d977694e9f8858f8061b0ab155dab5397c5d7c4462e280c0f?offset=638925&length=27457",
+      "label": "中文语音",
+      "duration": 7.158021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780014",
+    "speaker": "末音",
+    "text": "他人于我身上见到哈库茵的荣光，证明我已担得起哈库茵继承人的名号。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_14_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=583782&length=23923",
+      "label": "中文语音",
+      "duration": 6.246854,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780015",
+    "speaker": "末音",
+    "text": "接下来我要做的，便是带领哈库茵家族超越已有的荣耀，抵达更高处。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_15_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/bb34028f8b5fb4d2f95ebc1d12ad2cbb21cdf330328ff00abc992deb556134c9?offset=616937&length=22755",
+      "label": "中文语音",
+      "duration": 5.8865,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780016",
+    "speaker": "末音",
+    "text": "那时，「末音」的名号，会与「哈库茵家族」同样闪亮。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_16_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=0&length=18285",
+      "label": "中文语音",
+      "duration": 4.805938,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780017",
+    "speaker": "末音",
+    "text": "喂…明明是这么帅气的发言，你那是什么表情。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我看到的不是「哈库茵的传承」。"
+     },
+     {
+      "slot": 1,
+      "text": "我看到的是「末音的努力」。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_078_17_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=964579&length=16332",
+      "label": "中文语音",
+      "duration": 4.2545,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780018",
+    "speaker": "末音",
+    "text": "怎、怎么突然…真是的…可恶…说这种话…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_18_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=190877&length=27405",
+      "label": "中文语音",
+      "duration": 7.750729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780019",
+    "speaker": "末音",
+    "text": "既然都这样说了，那就留下来，见证我的努力吧！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_078_19_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/89008d2f341e4fc1fd068616b4b5878ee1ab76c9d4691e87a006e0650a02ce81?offset=508923&length=15866",
+      "label": "中文语音",
+      "duration": 4.198813,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70780020",
+    "speaker": "旁白",
+    "text": "她的练习还在继续。\n按照她的要求，留下来继续「见证」她的努力。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10078",
+   "storyId": "707800",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "末音-星晚的追忆",
+   "href": "/reading/9000014"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "猛攻"
+  ],
+  "属性": [
+   "超限强度固定加成"
+  ]
+ }
+}

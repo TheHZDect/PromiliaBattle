@@ -1,0 +1,2227 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10155",
+ "uid": "soulessence:10155",
+ "title": "恶作剧前奏",
+ "subtitle": "猛攻 · 4星",
+ "summary": "只是一个简单的恶作剧。 像这个的恶作剧，少女尝试过许多次。 这一次，她却感到心跳不已。",
+ "body": "只是一个简单的恶作剧。\n像这个的恶作剧，少女尝试过许多次。\n这一次，她却感到心跳不已。",
+ "category": "猛攻",
+ "tags": [
+  "4星",
+  "猛攻"
+ ],
+ "image": {
+  "url": "/api/media/v1/5c163b0640ff25a64064d43c66f8872444258cf1dc5fd9616022dbe509f6b133",
+  "alt": "恶作剧前奏 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "猛攻"
+  },
+  {
+   "label": "属性",
+   "value": "暴击伤害"
+  },
+  {
+   "label": "基础生命",
+   "value": "322"
+  },
+  {
+   "label": "基础攻击",
+   "value": "57"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "14"
+  },
+  {
+   "label": "暴击伤害",
+   "value": "5.63%"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2220"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "392"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "99"
+  },
+  {
+   "label": "80暴击伤害",
+   "value": "31.13%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10155",
+  "primaryId": "10155"
+ },
+ "soulCover": {
+  "sha256": "5c163b0640ff25a64064d43c66f8872444258cf1dc5fd9616022dbe509f6b133",
+  "sourceHandle": "native:2302423:soulessence:10155:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "d56de3da1533c72e3c02ca3bad632594e726969358522d23c8e7e2dca57da3b0",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10155",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     57,
+     61,
+     65,
+     70,
+     74,
+     78,
+     82,
+     87,
+     91,
+     95,
+     99,
+     104,
+     108,
+     112,
+     116,
+     121,
+     125,
+     129,
+     133,
+     138,
+     142,
+     146,
+     150,
+     155,
+     159,
+     163,
+     167,
+     172,
+     176,
+     180,
+     184,
+     188,
+     193,
+     197,
+     201,
+     205,
+     210,
+     214,
+     218,
+     222,
+     227,
+     231,
+     235,
+     239,
+     244,
+     248,
+     252,
+     256,
+     261,
+     265,
+     269,
+     273,
+     278,
+     282,
+     286,
+     290,
+     295,
+     299,
+     303,
+     307,
+     312,
+     316,
+     320,
+     324,
+     328,
+     333,
+     337,
+     341,
+     345,
+     350,
+     354,
+     358,
+     362,
+     367,
+     371,
+     375,
+     379,
+     384,
+     388,
+     392,
+     396,
+     401,
+     405,
+     409,
+     413,
+     418,
+     422,
+     426,
+     430,
+     435,
+     439,
+     443,
+     447,
+     452,
+     456,
+     460,
+     464,
+     469,
+     473,
+     477
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     322,
+     346,
+     370,
+     394,
+     418,
+     442,
+     466,
+     491,
+     515,
+     539,
+     563,
+     587,
+     611,
+     635,
+     659,
+     683,
+     707,
+     731,
+     755,
+     779,
+     803,
+     827,
+     851,
+     875,
+     899,
+     923,
+     947,
+     971,
+     995,
+     1019,
+     1043,
+     1067,
+     1091,
+     1115,
+     1139,
+     1163,
+     1187,
+     1211,
+     1235,
+     1259,
+     1283,
+     1307,
+     1331,
+     1355,
+     1379,
+     1403,
+     1427,
+     1451,
+     1475,
+     1499,
+     1523,
+     1547,
+     1571,
+     1595,
+     1619,
+     1643,
+     1667,
+     1691,
+     1715,
+     1739,
+     1763,
+     1787,
+     1811,
+     1835,
+     1859,
+     1883,
+     1907,
+     1931,
+     1955,
+     1980,
+     2004,
+     2028,
+     2052,
+     2076,
+     2100,
+     2124,
+     2148,
+     2172,
+     2196,
+     2220,
+     2244,
+     2268,
+     2292,
+     2316,
+     2340,
+     2364,
+     2388,
+     2412,
+     2436,
+     2460,
+     2484,
+     2508,
+     2532,
+     2556,
+     2580,
+     2604,
+     2628,
+     2652,
+     2676,
+     2700
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "8",
+    "name": "暴击伤害",
+    "isRatio": true,
+    "values": [
+     563,
+     563,
+     563,
+     563,
+     722,
+     722,
+     722,
+     722,
+     722,
+     881,
+     881,
+     881,
+     881,
+     881,
+     1041,
+     1041,
+     1041,
+     1041,
+     1041,
+     1200,
+     1200,
+     1200,
+     1200,
+     1200,
+     1359,
+     1359,
+     1359,
+     1359,
+     1359,
+     1519,
+     1519,
+     1519,
+     1519,
+     1519,
+     1678,
+     1678,
+     1678,
+     1678,
+     1678,
+     1838,
+     1838,
+     1838,
+     1838,
+     1838,
+     1997,
+     1997,
+     1997,
+     1997,
+     1997,
+     2156,
+     2156,
+     2156,
+     2156,
+     2156,
+     2316,
+     2316,
+     2316,
+     2316,
+     2316,
+     2475,
+     2475,
+     2475,
+     2475,
+     2475,
+     2634,
+     2634,
+     2634,
+     2634,
+     2634,
+     2794,
+     2794,
+     2794,
+     2794,
+     2794,
+     2953,
+     2953,
+     2953,
+     2953,
+     2953,
+     3113,
+     3113,
+     3113,
+     3113,
+     3113,
+     3272,
+     3272,
+     3272,
+     3272,
+     3272,
+     3431,
+     3431,
+     3431,
+     3431,
+     3431,
+     3591,
+     3591,
+     3591,
+     3591,
+     3591,
+     3750
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900250",
+    "level": 1,
+    "name": "恶作剧前奏",
+    "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高3.2%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+     },
+     {
+      "text": "3.2%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900250",
+    "level": 2,
+    "name": "恶作剧前奏",
+    "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高4%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+     },
+     {
+      "text": "4%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900250",
+    "level": 3,
+    "name": "恶作剧前奏",
+    "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高4.8%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+     },
+     {
+      "text": "4.8%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900250",
+    "level": 4,
+    "name": "恶作剧前奏",
+    "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高5.6%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+     },
+     {
+      "text": "5.6%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900250",
+    "level": 5,
+    "name": "恶作剧前奏",
+    "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高6.4%，持续5秒，可叠加5层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+     },
+     {
+      "text": "6.4%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒，可叠加5层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "猛攻"
+ },
+ "skills": [
+  {
+   "id": "1900250",
+   "title": "恶作剧前奏",
+   "body": "携带者每次施放普攻命中敌方时，自身火属性伤害提高3.2%，持续5秒，可叠加5层。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "恶作剧前奏",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高3.2%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+      },
+      {
+       "text": "3.2%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高4%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+      },
+      {
+       "text": "4%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高4.8%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+      },
+      {
+       "text": "4.8%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高5.6%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+      },
+      {
+       "text": "5.6%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者每次施放普攻命中敌方时，自身火属性伤害提高6.4%，持续5秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻命中敌方时，自身火属性伤害提高"
+      },
+      {
+       "text": "6.4%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒，可叠加5层。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "715500",
+  "title": "恶作剧前奏",
+  "sourceRowCount": 20,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "71550001",
+       "speaker": "红宝石",
+       "text": "嘿嘿…\n吾之恶作剧便是天降的试炼！",
+       "audio": [
+        {
+         "url": "/api/media/v1/429b286f1927ce68ff0e03afc7084be410049c60cc029448f6830af5ac833533?offset=703223&length=17352",
+         "label": "中文语音",
+         "duration": 4.465854,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71550002",
+       "speaker": "红宝石",
+       "text": "等星临者路过，我就「哗」地跳出去，吓星临者一大跳！",
+       "audio": [
+        {
+         "url": "/api/media/v1/bbf8cf449b088b8918d82c7af3d436988dea03b638928a5aada95f08f6800180?offset=929440&length=17886",
+         "label": "中文语音",
+         "duration": 4.502188,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71550003",
+       "speaker": "红宝石",
+       "text": "快点过来吧，新天地在等着你~",
+       "audio": [
+        {
+         "url": "/api/media/v1/691f28f5e9ff08a659b2af3fc5174776d8ad8645e4b24e59eb5becade8b677b5?offset=655177&length=20987",
+         "label": "中文语音",
+         "duration": 5.156521,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "在找我吗？",
+       "next": "4:0"
+      },
+      {
+       "text": "我在这里哟。",
+       "next": "4:0"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71550004",
+       "speaker": "红宝石",
+       "text": "啊啊？！\n你怎么从这边绕过来了？",
+       "audio": [
+        {
+         "url": "/api/media/v1/a8356febd09fd84324f93ae22df511fa89c3d386115fa3ceae57951f5004174e?offset=261975&length=13125",
+         "label": "中文语音",
+         "duration": 3.057125,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71550005",
+       "speaker": "红宝石",
+       "text": "难道你用了探知魔法…",
+       "audio": [
+        {
+         "url": "/api/media/v1/e35ebe7158d250ab179dd73162083c9c611d30a08ad11465fa14e4e09eaaf7f3?offset=464931&length=9218",
+         "label": "中文语音",
+         "duration": 2.105854,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0",
+     "choices": [
+      {
+       "text": "听到你的计划了…",
+       "next": "6:0"
+      },
+      {
+       "text": "看到你的影子了…",
+       "next": "6:0"
+      }
+     ]
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71550006",
+       "speaker": "红宝石",
+       "text": "唉…是受到了因果律干涉吗…",
+       "audio": [
+        {
+         "url": "/api/media/v1/593efdc92595cb09232595b300ea1afdffa8f5e17feeddfb74e37be27f20cc0e?offset=433269&length=14950",
+         "label": "中文语音",
+         "duration": 3.873167,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71550007",
+       "speaker": "红宝石",
+       "text": "星临者总是能识破我的计划…",
+       "audio": [
+        {
+         "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=788834&length=10443",
+         "label": "中文语音",
+         "duration": 2.537021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "visuals": [
+      {
+       "id": "53778308b38ac0e2fedccca3",
+       "kind": "spine",
+       "url": "/api/media/v1/b24a17494041556c274eb34763662825f7a384bb4b8cc9b2124f23d311beb579",
+       "posterUrl": "/api/media/v1/cb570c10e10d778b496ffd27598cd7b7953c185291ec58b924af40560943bb38",
+       "duration": 3.8333333333333335,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action4_loop"
+       ],
+       "storyId": "715500",
+       "fragmentId": "7",
+       "visualKey": "spine:spi_103002_155_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71550008",
+       "speaker": "红宝石",
+       "text": "明明之前都没用过这一招！",
+       "audio": [
+        {
+         "url": "/api/media/v1/aed99a0589a362fd578d7ecd4d6a1308d799711dc4d24be95b53876f8101708c?offset=148530&length=9701",
+         "label": "中文语音",
+         "duration": 2.052583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "choices": [
+      {
+       "text": "上次是，从后面悄悄走过来拍肩…",
+       "next": "9:0"
+      },
+      {
+       "text": "上上一次是，突然伸手蒙住眼睛…",
+       "next": "9:0"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71550009",
+       "speaker": "红宝石",
+       "text": "你、你居然都记得啊！",
+       "audio": [
+        {
+         "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=932831&length=9795",
+         "label": "中文语音",
+         "duration": 2.684771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71550010",
+       "speaker": "红宝石",
+       "text": "看来那些恶作剧给你刻下灵魂印记了吧！",
+       "audio": [
+        {
+         "url": "/api/media/v1/f5f4b3a05510252f16fa7bd1f7012d7fc10b456a760b9cee6306528bc1c69003?offset=466373&length=12986",
+         "label": "中文语音",
+         "duration": 3.308521,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71550011",
+       "speaker": "红宝石",
+       "text": "但仔细想想，你其实一次招都没中过…",
+       "audio": [
+        {
+         "url": "/api/media/v1/f0ce57511ae81f93c41f7d0c06d74b05d4bbb0b84539ecc7e4b01edb54e16cdd?offset=693098&length=16543",
+         "label": "中文语音",
+         "duration": 4.378833,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0",
+     "choices": [
+      {
+       "text": "下次提前说。",
+       "next": "12:0"
+      },
+      {
+       "text": "我会配合你。",
+       "next": "12:0"
+      }
+     ]
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71550012",
+       "speaker": "红宝石",
+       "text": "不行不行，恶作剧也要遵循基本美学才可以。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f063a8698cf8949af810ab1bed283b74ec2580ade0ad9c4a290d5d7cb8c141cc?offset=298327&length=17190",
+         "label": "中文语音",
+         "duration": 4.332521,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71550013",
+       "speaker": "红宝石",
+       "text": "听好了！恶作剧就是要有出其不意、心跳不已的感觉才对~",
+       "audio": [
+        {
+         "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=938577&length=21376",
+         "label": "中文语音",
+         "duration": 5.40675,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "71550014",
+       "speaker": "红宝石",
+       "text": "而且结束了还会想下一次恶作剧该做些什么，该怎么实施…",
+       "audio": [
+        {
+         "url": "/api/media/v1/c7d29cca1d79f0b98e05c93d1d138d995b2f1a400dec6575174f9523c7498ab1?offset=295742&length=19209",
+         "label": "中文语音",
+         "duration": 4.711021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "71550015",
+       "speaker": "红宝石",
+       "text": "这正是完美的理论！但在你面前却总是失败呢。",
+       "audio": [
+        {
+         "url": "/api/media/v1/81c7e4303165ef6c511e3099dcdb1af5249dd4622bfa8727c59d8ce3ede42f6c?offset=959865&length=25842",
+         "label": "中文语音",
+         "duration": 7.264,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0",
+     "choices": [
+      {
+       "text": "我感到「心跳不已」。",
+       "next": "16:0"
+      },
+      {
+       "text": "我非常「期待下一次」。",
+       "next": "16:0"
+      }
+     ]
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "71550016",
+       "speaker": "红宝石",
+       "text": "欸——你、你的意思是…\n我的恶作剧，其实成功了吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/1ebfd98b2877185a5e0e7781c7b855f15140706264dcb565802706c01d0d79c6?offset=468161&length=23880",
+         "label": "中文语音",
+         "duration": 6.319708,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0",
+     "choices": [
+      {
+       "text": "你的「恶作剧」。",
+       "next": "17:0"
+      },
+      {
+       "text": "每次都很成功哦。",
+       "next": "17:0"
+      }
+     ]
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "71550017",
+       "speaker": "红宝石",
+       "text": "奇怪，我、我的心跳得很快…完全没料到你会这样说…",
+       "audio": [
+        {
+         "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=391940&length=22992",
+         "label": "中文语音",
+         "duration": 6.085438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0",
+     "visuals": [
+      {
+       "id": "9064dfc6ae4c8ab649afce98",
+       "kind": "spine",
+       "url": "/api/media/v1/1c0491d0bb46d2e335b2fb2dec45d9b483d64eea4bb62d7955eb463f517ef2e9",
+       "posterUrl": "/api/media/v1/21edb94b9e2faba6d5ac242e456d8f76166898d353cff397aa0cc1bfba33cee0",
+       "duration": 12.238646127283573,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action6_action",
+        "action6_loop"
+       ],
+       "storyId": "715500",
+       "fragmentId": "17",
+       "visualKey": "spine:spi_103002_155_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "71550018",
+       "speaker": "红宝石",
+       "text": "…我明白了，这也是恶作剧对不对！",
+       "audio": [
+        {
+         "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=680264&length=15938",
+         "label": "中文语音",
+         "duration": 4.126417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "71550019",
+       "speaker": "红宝石",
+       "text": "没想到你才是隐藏的恶作剧高手！\n吾之灵魂开始燃烧了，决一胜负吧！",
+       "audio": [
+        {
+         "url": "/api/media/v1/ed42e1c0937d138526ecdd1b180c53d964e03a9d813c546b31eceddf50683ac6?offset=978376&length=28275",
+         "label": "中文语音",
+         "duration": 7.110604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "71550020",
+       "speaker": "旁白",
+       "text": "被面红耳赤的红宝石留住。\n一遍又一遍地尝试着各种各样的「恶作剧」…"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "8c80533dcf02af8a0d4c839907a7b8ed30eadc701c8ec551ce17d362f81c5b2d"
+  },
+  "optionCount": 12,
+  "lines": [
+   {
+    "id": "71550001",
+    "speaker": "红宝石",
+    "text": "嘿嘿…\n吾之恶作剧便是天降的试炼！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_01_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/429b286f1927ce68ff0e03afc7084be410049c60cc029448f6830af5ac833533?offset=703223&length=17352",
+      "label": "中文语音",
+      "duration": 4.465854,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550002",
+    "speaker": "红宝石",
+    "text": "等星临者路过，我就「哗」地跳出去，吓星临者一大跳！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_02_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/bbf8cf449b088b8918d82c7af3d436988dea03b638928a5aada95f08f6800180?offset=929440&length=17886",
+      "label": "中文语音",
+      "duration": 4.502188,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550003",
+    "speaker": "红宝石",
+    "text": "快点过来吧，新天地在等着你~",
+    "options": [
+     {
+      "slot": 0,
+      "text": "在找我吗？"
+     },
+     {
+      "slot": 1,
+      "text": "我在这里哟。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_155_03_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/691f28f5e9ff08a659b2af3fc5174776d8ad8645e4b24e59eb5becade8b677b5?offset=655177&length=20987",
+      "label": "中文语音",
+      "duration": 5.156521,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550004",
+    "speaker": "红宝石",
+    "text": "啊啊？！\n你怎么从这边绕过来了？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_04_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/a8356febd09fd84324f93ae22df511fa89c3d386115fa3ceae57951f5004174e?offset=261975&length=13125",
+      "label": "中文语音",
+      "duration": 3.057125,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550005",
+    "speaker": "红宝石",
+    "text": "难道你用了探知魔法…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "听到你的计划了…"
+     },
+     {
+      "slot": 1,
+      "text": "看到你的影子了…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_155_05_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/e35ebe7158d250ab179dd73162083c9c611d30a08ad11465fa14e4e09eaaf7f3?offset=464931&length=9218",
+      "label": "中文语音",
+      "duration": 2.105854,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550006",
+    "speaker": "红宝石",
+    "text": "唉…是受到了因果律干涉吗…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_06_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/593efdc92595cb09232595b300ea1afdffa8f5e17feeddfb74e37be27f20cc0e?offset=433269&length=14950",
+      "label": "中文语音",
+      "duration": 3.873167,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550007",
+    "speaker": "红宝石",
+    "text": "星临者总是能识破我的计划…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_07_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=788834&length=10443",
+      "label": "中文语音",
+      "duration": 2.537021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550008",
+    "speaker": "红宝石",
+    "text": "明明之前都没用过这一招！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "上次是，从后面悄悄走过来拍肩…"
+     },
+     {
+      "slot": 1,
+      "text": "上上一次是，突然伸手蒙住眼睛…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_155_08_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/aed99a0589a362fd578d7ecd4d6a1308d799711dc4d24be95b53876f8101708c?offset=148530&length=9701",
+      "label": "中文语音",
+      "duration": 2.052583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550009",
+    "speaker": "红宝石",
+    "text": "你、你居然都记得啊！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_09_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=932831&length=9795",
+      "label": "中文语音",
+      "duration": 2.684771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550010",
+    "speaker": "红宝石",
+    "text": "看来那些恶作剧给你刻下灵魂印记了吧！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_10_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/f5f4b3a05510252f16fa7bd1f7012d7fc10b456a760b9cee6306528bc1c69003?offset=466373&length=12986",
+      "label": "中文语音",
+      "duration": 3.308521,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550011",
+    "speaker": "红宝石",
+    "text": "但仔细想想，你其实一次招都没中过…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "下次提前说。"
+     },
+     {
+      "slot": 1,
+      "text": "我会配合你。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_155_11_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/f0ce57511ae81f93c41f7d0c06d74b05d4bbb0b84539ecc7e4b01edb54e16cdd?offset=693098&length=16543",
+      "label": "中文语音",
+      "duration": 4.378833,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550012",
+    "speaker": "红宝石",
+    "text": "不行不行，恶作剧也要遵循基本美学才可以。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_12_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/f063a8698cf8949af810ab1bed283b74ec2580ade0ad9c4a290d5d7cb8c141cc?offset=298327&length=17190",
+      "label": "中文语音",
+      "duration": 4.332521,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550013",
+    "speaker": "红宝石",
+    "text": "听好了！恶作剧就是要有出其不意、心跳不已的感觉才对~",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_13_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=938577&length=21376",
+      "label": "中文语音",
+      "duration": 5.40675,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550014",
+    "speaker": "红宝石",
+    "text": "而且结束了还会想下一次恶作剧该做些什么，该怎么实施…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_14_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/c7d29cca1d79f0b98e05c93d1d138d995b2f1a400dec6575174f9523c7498ab1?offset=295742&length=19209",
+      "label": "中文语音",
+      "duration": 4.711021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550015",
+    "speaker": "红宝石",
+    "text": "这正是完美的理论！但在你面前却总是失败呢。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我感到「心跳不已」。"
+     },
+     {
+      "slot": 1,
+      "text": "我非常「期待下一次」。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_155_15_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/81c7e4303165ef6c511e3099dcdb1af5249dd4622bfa8727c59d8ce3ede42f6c?offset=959865&length=25842",
+      "label": "中文语音",
+      "duration": 7.264,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550016",
+    "speaker": "红宝石",
+    "text": "欸——你、你的意思是…\n我的恶作剧，其实成功了吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你的「恶作剧」。"
+     },
+     {
+      "slot": 1,
+      "text": "每次都很成功哦。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_155_16_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/1ebfd98b2877185a5e0e7781c7b855f15140706264dcb565802706c01d0d79c6?offset=468161&length=23880",
+      "label": "中文语音",
+      "duration": 6.319708,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550017",
+    "speaker": "红宝石",
+    "text": "奇怪，我、我的心跳得很快…完全没料到你会这样说…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_17_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=391940&length=22992",
+      "label": "中文语音",
+      "duration": 6.085438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550018",
+    "speaker": "红宝石",
+    "text": "…我明白了，这也是恶作剧对不对！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_18_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=680264&length=15938",
+      "label": "中文语音",
+      "duration": 4.126417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550019",
+    "speaker": "红宝石",
+    "text": "没想到你才是隐藏的恶作剧高手！\n吾之灵魂开始燃烧了，决一胜负吧！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_155_19_103002",
+    "audio": [
+     {
+      "url": "/api/media/v1/ed42e1c0937d138526ecdd1b180c53d964e03a9d813c546b31eceddf50683ac6?offset=978376&length=28275",
+      "label": "中文语音",
+      "duration": 7.110604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71550020",
+    "speaker": "旁白",
+    "text": "被面红耳赤的红宝石留住。\n一遍又一遍地尝试着各种各样的「恶作剧」…",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10155",
+   "storyId": "715500",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "红宝石-恶作剧前奏",
+   "href": "/reading/9000027"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "猛攻"
+  ],
+  "属性": [
+   "暴击伤害"
+  ]
+ }
+}

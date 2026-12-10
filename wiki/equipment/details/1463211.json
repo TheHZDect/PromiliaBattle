@@ -1,0 +1,1820 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "equipment",
+ "id": "1463211",
+ "uid": "accessory:1463211",
+ "title": "震霆击日",
+ "subtitle": "戒指 · 5星",
+ "summary": "一枚轮廓刚硬的戒指，戒面嵌有一枚晶核，晶核内含放射状纹痕。工匠将核中的纹痕精巧延展至戒指外圈，使此戒呈现出如震霆乍裂、锋芒外迸的凌厉之姿。",
+ "body": "一枚轮廓刚硬的戒指，戒面嵌有一枚晶核，晶核内含放射状纹痕。工匠将核中的纹痕精巧延展至戒指外圈，使此戒呈现出如震霆乍裂、锋芒外迸的凌厉之姿。",
+ "category": "戒指",
+ "tags": [
+  "戒指",
+  "5星",
+  "昂扬巡礼"
+ ],
+ "image": {
+  "url": "/media/cbt3/Tex_icon_equipment_item_angyangxunli_ring_4_3.png",
+  "alt": "tex_icon_equipment_item_angyangxunli_ring_4_3.png",
+  "contentType": "image/png",
+  "source": "CN_PC_3217420"
+ },
+ "attributes": [
+  {
+   "label": "类型",
+   "value": "戒指"
+  },
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "套装",
+   "value": "昂扬巡礼"
+  },
+  {
+   "label": "主属性1",
+   "value": "能量回复增幅%"
+  },
+  {
+   "label": "主属性1值",
+   "value": "3.75%,15%"
+  },
+  {
+   "label": "适用职业",
+   "value": "全职业通用"
+  }
+ ],
+ "relations": [
+  {
+   "relation": "获取方式",
+   "target": "家园-锻造铺",
+   "to": "/home/facility-20241",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "60050"
+  },
+  {
+   "relation": "获取方式",
+   "target": "委托-长风之护Ⅴ",
+   "to": "/dungeon/material-30304",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "6128"
+  },
+  {
+   "relation": "获取方式",
+   "target": "委托-长风之护Ⅳ",
+   "to": "/dungeon/material-30303",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "6127"
+  }
+ ],
+ "source": {
+  "entityUid": "accessory:1463211",
+  "primaryId": "1463211"
+ },
+ "numeric": {
+  "id": "1463211",
+  "rarity": 4,
+  "maxLevel": 15,
+  "levels": [
+   {
+    "level": 0,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 2,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 8,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 500,
+      "href": "/items/2-2"
+     }
+    ],
+    "smeltPoint": 10
+   },
+   {
+    "level": 1,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 4,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 12,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#2|3#302026#8|10#705#100|10#2#500",
+    "smeltPoint": 10
+   },
+   {
+    "level": 2,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 8,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 16,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1500,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#6|3#302026#20|10#705#200|10#2#1500",
+    "smeltPoint": 10
+   },
+   {
+    "level": 3,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 6,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 20,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 200,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 2000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#14|3#302026#36|10#705#300|10#2#3000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 4,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 8,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 24,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 200,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 3000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#6|3#1600031#14|3#302026#56|10#705#500|10#2#5000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 5,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 10,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 28,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 200,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 4000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#14|3#1600031#14|3#302026#80|10#705#700|10#2#8000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 6,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600033",
+      "name": "涌动的灵粹",
+      "quantity": 2,
+      "href": "/items/1600033"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 32,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 400,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 5000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#24|3#1600031#14|3#302026#108|10#705#900|10#2#12000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 7,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600033",
+      "name": "涌动的灵粹",
+      "quantity": 4,
+      "href": "/items/1600033"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 36,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 400,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 6000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600033#2|3#1600032#24|3#1600031#14|3#302026#140|10#705#1300|10#2#17000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 8,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600033",
+      "name": "涌动的灵粹",
+      "quantity": 8,
+      "href": "/items/1600033"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 40,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 400,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 7000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600033#6|3#1600032#24|3#1600031#14|3#302026#176|10#705#1700|10#2#23000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 9,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600034",
+      "name": "萦光的灵粹",
+      "quantity": 2,
+      "href": "/items/1600034"
+     },
+     {
+      "kind": "3",
+      "id": "302023",
+      "name": "本质之砂",
+      "quantity": 24,
+      "href": "/items/302023"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 600,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 8000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|10#705#2100|10#2#30000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 10,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600034",
+      "name": "萦光的灵粹",
+      "quantity": 4,
+      "href": "/items/1600034"
+     },
+     {
+      "kind": "3",
+      "id": "302023",
+      "name": "本质之砂",
+      "quantity": 24,
+      "href": "/items/302023"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 600,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 9000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600034#2|3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|3#302023#24|10#705#2700|10#2#38000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 11,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600034",
+      "name": "萦光的灵粹",
+      "quantity": 8,
+      "href": "/items/1600034"
+     },
+     {
+      "kind": "3",
+      "id": "302023",
+      "name": "本质之砂",
+      "quantity": 24,
+      "href": "/items/302023"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 600,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600034#6|3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|3#302023#48|10#705#3300|10#2#47000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 12,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600035",
+      "name": "幻彩的灵粹",
+      "quantity": 1,
+      "href": "/items/1600035"
+     },
+     {
+      "kind": "3",
+      "id": "302023",
+      "name": "本质之砂",
+      "quantity": 24,
+      "href": "/items/302023"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 800,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 11000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600034#14|3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|3#302023#72|10#705#3900|10#2#57000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 13,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600035",
+      "name": "幻彩的灵粹",
+      "quantity": 2,
+      "href": "/items/1600035"
+     },
+     {
+      "kind": "3",
+      "id": "302023",
+      "name": "本质之砂",
+      "quantity": 24,
+      "href": "/items/302023"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 1100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600035#1|3#1600034#14|3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|3#302023#96|10#705#4700|10#2#68000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 14,
+    "unlockedSubAttributes": 2,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600035",
+      "name": "幻彩的灵粹",
+      "quantity": 4,
+      "href": "/items/1600035"
+     },
+     {
+      "kind": "3",
+      "id": "302023",
+      "name": "本质之砂",
+      "quantity": 24,
+      "href": "/items/302023"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 1500,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 13000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600035#3|3#1600034#14|3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|3#302023#120|10#705#5800|10#2#80000",
+    "smeltPoint": 10
+   },
+   {
+    "level": 15,
+    "unlockedSubAttributes": 2,
+    "returnItems": "3#1600035#7|3#1600034#14|3#1600033#14|3#1600032#24|3#1600031#14|3#302026#216|3#302023#144|10#705#7300|10#2#93000",
+    "smeltPoint": 10
+   }
+  ],
+  "main": [
+   {
+    "id": "2",
+    "name": "能量回复增幅%",
+    "battleInfo": "105",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 0,
+      "value": 375
+     },
+     {
+      "level": 1,
+      "value": 450
+     },
+     {
+      "level": 2,
+      "value": 525
+     },
+     {
+      "level": 3,
+      "value": 600
+     },
+     {
+      "level": 4,
+      "value": 675
+     },
+     {
+      "level": 5,
+      "value": 750
+     },
+     {
+      "level": 6,
+      "value": 825
+     },
+     {
+      "level": 7,
+      "value": 900
+     },
+     {
+      "level": 8,
+      "value": 975
+     },
+     {
+      "level": 9,
+      "value": 1050
+     },
+     {
+      "level": 10,
+      "value": 1125
+     },
+     {
+      "level": 11,
+      "value": 1200
+     },
+     {
+      "level": 12,
+      "value": 1275
+     },
+     {
+      "level": 13,
+      "value": 1350
+     },
+     {
+      "level": 14,
+      "value": 1425
+     },
+     {
+      "level": 15,
+      "value": 1500
+     }
+    ]
+   },
+   {
+    "id": "element-1",
+    "battleInfo": "58",
+    "name": "雷属性伤害增幅",
+    "ratio": true,
+    "levels": [
+     {
+      "level": 0,
+      "value": 450
+     },
+     {
+      "level": 1,
+      "value": 540
+     },
+     {
+      "level": 2,
+      "value": 630
+     },
+     {
+      "level": 3,
+      "value": 720
+     },
+     {
+      "level": 4,
+      "value": 810
+     },
+     {
+      "level": 5,
+      "value": 900
+     },
+     {
+      "level": 6,
+      "value": 990
+     },
+     {
+      "level": 7,
+      "value": 1080
+     },
+     {
+      "level": 8,
+      "value": 1170
+     },
+     {
+      "level": 9,
+      "value": 1260
+     },
+     {
+      "level": 10,
+      "value": 1350
+     },
+     {
+      "level": 11,
+      "value": 1440
+     },
+     {
+      "level": 12,
+      "value": 1530
+     },
+     {
+      "level": 13,
+      "value": 1620
+     },
+     {
+      "level": 14,
+      "value": 1710
+     },
+     {
+      "level": 15,
+      "value": 1800
+     }
+    ]
+   }
+  ],
+  "entries": [
+   {
+    "star": 0,
+    "id": "1005",
+    "level": 2,
+    "name": "生息",
+    "summary": "增加生命值，血量较低时提供护盾",
+    "description": "生命值提高400点",
+    "icon": {
+     "sha256": "f020489c00ed739649c36e46b8de6002e895bd2c26f1a00fb57a50e7da7cf16e",
+     "url": "/api/media/v1/f020489c00ed739649c36e46b8de6002e895bd2c26f1a00fb57a50e7da7cf16e",
+     "alt": "tex_icon_status_skill_entry_5.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 570,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "生命值提高300点"
+     },
+     {
+      "level": 2,
+      "description": "生命值提高400点"
+     },
+     {
+      "level": 3,
+      "description": "生命值提高550点"
+     },
+     {
+      "level": 4,
+      "description": "生命值提高750点"
+     },
+     {
+      "level": 5,
+      "description": "生命值提高1050点"
+     },
+     {
+      "level": 6,
+      "description": "生命值提高1500点"
+     },
+     {
+      "level": 7,
+      "description": "生命值提高1950点"
+     },
+     {
+      "level": 8,
+      "description": "生命值提高2350点"
+     },
+     {
+      "level": 9,
+      "description": "生命值提高2750点"
+     },
+     {
+      "level": 10,
+      "description": "生命值提高3050点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 11,
+      "description": "生命值提高3300点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 12,
+      "description": "生命值提高3400点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 13,
+      "description": "生命值提高3500点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 14,
+      "description": "生命值提高3600点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     },
+     {
+      "level": 15,
+      "description": "生命值提高3700点。携带者生命值低于20%时，获得等同于自身生命值上限10%的护盾，冷却20秒。"
+     }
+    ]
+   },
+   {
+    "star": 1,
+    "id": "1010",
+    "level": 1,
+    "name": "劲贯伤害",
+    "summary": "增加暴击伤害",
+    "description": "暴击伤害提高4%",
+    "icon": {
+     "sha256": "514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "url": "/api/media/v1/514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "alt": "tex_icon_status_skill_entry_10.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 536,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "暴击伤害提高4%"
+     },
+     {
+      "level": 2,
+      "description": "暴击伤害提高5%"
+     },
+     {
+      "level": 3,
+      "description": "暴击伤害提高7%"
+     },
+     {
+      "level": 4,
+      "description": "暴击伤害提高10%"
+     },
+     {
+      "level": 5,
+      "description": "暴击伤害提高15%"
+     },
+     {
+      "level": 6,
+      "description": "暴击伤害提高20%"
+     },
+     {
+      "level": 7,
+      "description": "暴击伤害提高25%"
+     },
+     {
+      "level": 8,
+      "description": "暴击伤害提高32%"
+     },
+     {
+      "level": 9,
+      "description": "暴击伤害提高37%"
+     },
+     {
+      "level": 10,
+      "description": "暴击伤害提高41%"
+     },
+     {
+      "level": 11,
+      "description": "暴击伤害提高44%"
+     },
+     {
+      "level": 12,
+      "description": "暴击伤害提高46%"
+     },
+     {
+      "level": 13,
+      "description": "暴击伤害提高48%"
+     },
+     {
+      "level": 14,
+      "description": "暴击伤害提高50%"
+     },
+     {
+      "level": 15,
+      "description": "暴击伤害提高52%"
+     }
+    ]
+   },
+   {
+    "star": 2,
+    "id": "1020",
+    "level": 1,
+    "name": "绝地",
+    "summary": "释放极限闪避成功后增加攻击力",
+    "description": "携带者触发完美闪避时，自身攻击力提高2%，持续15秒，可叠加3层。",
+    "icon": {
+     "sha256": "4853f33f98202c1943380c920d85b52bf341cdfcd40161172f38843fd4fd3e35",
+     "url": "/api/media/v1/4853f33f98202c1943380c920d85b52bf341cdfcd40161172f38843fd4fd3e35",
+     "alt": "tex_icon_status_skill_entry_20.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 576,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "携带者触发完美闪避时，自身攻击力提高2%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 2,
+      "description": "携带者触发完美闪避时，自身攻击力提高3%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 3,
+      "description": "携带者触发完美闪避时，自身攻击力提高4%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 4,
+      "description": "携带者触发完美闪避时，自身攻击力提高5.5%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 5,
+      "description": "携带者触发完美闪避时，自身攻击力提高6.5%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 6,
+      "description": "携带者触发完美闪避时，自身攻击力提高7.5%，持续15秒，可叠加3层。"
+     }
+    ]
+   },
+   {
+    "star": 3,
+    "id": "1010",
+    "level": 2,
+    "name": "劲贯伤害",
+    "summary": "增加暴击伤害",
+    "description": "暴击伤害提高5%",
+    "icon": {
+     "sha256": "514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "url": "/api/media/v1/514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "alt": "tex_icon_status_skill_entry_10.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 536,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "暴击伤害提高4%"
+     },
+     {
+      "level": 2,
+      "description": "暴击伤害提高5%"
+     },
+     {
+      "level": 3,
+      "description": "暴击伤害提高7%"
+     },
+     {
+      "level": 4,
+      "description": "暴击伤害提高10%"
+     },
+     {
+      "level": 5,
+      "description": "暴击伤害提高15%"
+     },
+     {
+      "level": 6,
+      "description": "暴击伤害提高20%"
+     },
+     {
+      "level": 7,
+      "description": "暴击伤害提高25%"
+     },
+     {
+      "level": 8,
+      "description": "暴击伤害提高32%"
+     },
+     {
+      "level": 9,
+      "description": "暴击伤害提高37%"
+     },
+     {
+      "level": 10,
+      "description": "暴击伤害提高41%"
+     },
+     {
+      "level": 11,
+      "description": "暴击伤害提高44%"
+     },
+     {
+      "level": 12,
+      "description": "暴击伤害提高46%"
+     },
+     {
+      "level": 13,
+      "description": "暴击伤害提高48%"
+     },
+     {
+      "level": 14,
+      "description": "暴击伤害提高50%"
+     },
+     {
+      "level": 15,
+      "description": "暴击伤害提高52%"
+     }
+    ]
+   },
+   {
+    "star": 4,
+    "id": "1020",
+    "level": 3,
+    "name": "绝地",
+    "summary": "释放极限闪避成功后增加攻击力",
+    "description": "携带者触发完美闪避时，自身攻击力提高4%，持续15秒，可叠加3层。",
+    "icon": {
+     "sha256": "4853f33f98202c1943380c920d85b52bf341cdfcd40161172f38843fd4fd3e35",
+     "url": "/api/media/v1/4853f33f98202c1943380c920d85b52bf341cdfcd40161172f38843fd4fd3e35",
+     "alt": "tex_icon_status_skill_entry_20.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 576,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "携带者触发完美闪避时，自身攻击力提高2%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 2,
+      "description": "携带者触发完美闪避时，自身攻击力提高3%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 3,
+      "description": "携带者触发完美闪避时，自身攻击力提高4%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 4,
+      "description": "携带者触发完美闪避时，自身攻击力提高5.5%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 5,
+      "description": "携带者触发完美闪避时，自身攻击力提高6.5%，持续15秒，可叠加3层。"
+     },
+     {
+      "level": 6,
+      "description": "携带者触发完美闪避时，自身攻击力提高7.5%，持续15秒，可叠加3层。"
+     }
+    ]
+   },
+   {
+    "star": 5,
+    "id": "1010",
+    "level": 3,
+    "name": "劲贯伤害",
+    "summary": "增加暴击伤害",
+    "description": "暴击伤害提高7%",
+    "icon": {
+     "sha256": "514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "url": "/api/media/v1/514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "alt": "tex_icon_status_skill_entry_10.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 536,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "暴击伤害提高4%"
+     },
+     {
+      "level": 2,
+      "description": "暴击伤害提高5%"
+     },
+     {
+      "level": 3,
+      "description": "暴击伤害提高7%"
+     },
+     {
+      "level": 4,
+      "description": "暴击伤害提高10%"
+     },
+     {
+      "level": 5,
+      "description": "暴击伤害提高15%"
+     },
+     {
+      "level": 6,
+      "description": "暴击伤害提高20%"
+     },
+     {
+      "level": 7,
+      "description": "暴击伤害提高25%"
+     },
+     {
+      "level": 8,
+      "description": "暴击伤害提高32%"
+     },
+     {
+      "level": 9,
+      "description": "暴击伤害提高37%"
+     },
+     {
+      "level": 10,
+      "description": "暴击伤害提高41%"
+     },
+     {
+      "level": 11,
+      "description": "暴击伤害提高44%"
+     },
+     {
+      "level": 12,
+      "description": "暴击伤害提高46%"
+     },
+     {
+      "level": 13,
+      "description": "暴击伤害提高48%"
+     },
+     {
+      "level": 14,
+      "description": "暴击伤害提高50%"
+     },
+     {
+      "level": 15,
+      "description": "暴击伤害提高52%"
+     }
+    ]
+   },
+   {
+    "star": 6,
+    "id": "1010",
+    "level": 5,
+    "name": "劲贯伤害",
+    "summary": "增加暴击伤害",
+    "description": "暴击伤害提高15%",
+    "icon": {
+     "sha256": "514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "url": "/api/media/v1/514b7624a110f1a4871e118c85cce7706ad8ac28138435655e69f818bf62ed09",
+     "alt": "tex_icon_status_skill_entry_10.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 536,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "暴击伤害提高4%"
+     },
+     {
+      "level": 2,
+      "description": "暴击伤害提高5%"
+     },
+     {
+      "level": 3,
+      "description": "暴击伤害提高7%"
+     },
+     {
+      "level": 4,
+      "description": "暴击伤害提高10%"
+     },
+     {
+      "level": 5,
+      "description": "暴击伤害提高15%"
+     },
+     {
+      "level": 6,
+      "description": "暴击伤害提高20%"
+     },
+     {
+      "level": 7,
+      "description": "暴击伤害提高25%"
+     },
+     {
+      "level": 8,
+      "description": "暴击伤害提高32%"
+     },
+     {
+      "level": 9,
+      "description": "暴击伤害提高37%"
+     },
+     {
+      "level": 10,
+      "description": "暴击伤害提高41%"
+     },
+     {
+      "level": 11,
+      "description": "暴击伤害提高44%"
+     },
+     {
+      "level": 12,
+      "description": "暴击伤害提高46%"
+     },
+     {
+      "level": 13,
+      "description": "暴击伤害提高48%"
+     },
+     {
+      "level": 14,
+      "description": "暴击伤害提高50%"
+     },
+     {
+      "level": 15,
+      "description": "暴击伤害提高52%"
+     }
+    ]
+   }
+  ],
+  "quality": [
+   {
+    "grade": 1,
+    "name": "新手",
+    "multiplier": 1.6,
+    "increase": 0.6
+   },
+   {
+    "grade": 2,
+    "name": "进阶",
+    "multiplier": 1.7,
+    "increase": 0.7
+   },
+   {
+    "grade": 3,
+    "name": "精良",
+    "multiplier": 1.8,
+    "increase": 0.8
+   },
+   {
+    "grade": 4,
+    "name": "史诗",
+    "multiplier": 1.9,
+    "increase": 0.9
+   },
+   {
+    "grade": 5,
+    "name": "传奇",
+    "multiplier": 2,
+    "increase": 1
+   }
+  ],
+  "upgrades": [
+   {
+    "star": 1,
+    "copies": 1,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 14000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 2,
+    "copies": 1,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 3,
+    "copies": 2,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 16000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 4,
+    "copies": 2,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 17000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 5,
+    "copies": 4,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 18000,
+      "href": "/items/2-2"
+     }
+    ]
+   },
+   {
+    "star": 6,
+    "copies": 5,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 19000,
+      "href": "/items/2-2"
+     }
+    ]
+   }
+  ],
+  "fixedSubAttributes": [],
+  "refreshCosts": [
+   {
+    "option": 1,
+    "costs": []
+   },
+   {
+    "option": 2,
+    "costs": []
+   }
+  ],
+  "smeltReturns": [
+   {
+    "kind": "3",
+    "id": "353007",
+    "name": "黄玉",
+    "quantity": 5,
+    "href": "/items/353007"
+   }
+  ],
+  "scoreRange": {
+   "min": 20,
+   "max": 60
+  },
+  "maxStar": 6,
+  "set": {
+   "id": "10",
+   "name": "昂扬巡礼",
+   "skills": [
+    "2#19998206",
+    "4#19998207"
+   ],
+   "effects": [
+    {
+     "pieces": 2,
+     "skillId": "19998206",
+     "description": "攻击力提高10%"
+    },
+    {
+     "pieces": 4,
+     "skillId": "19998207",
+     "description": "携带者入场时，自身攻击力提高12%，持续30秒。携带者命中架势被破坏的敌方时，自身攻击力提高8%，持续15秒。"
+    }
+   ]
+  }
+ },
+ "growthSources": {
+  "sourceVersion": "CN_PC_1.0.0.30_3217420_NATIVE_CHS",
+  "key": "equipment:1463211",
+  "item": {
+   "farms": [
+    {
+     "id": "material-30303",
+     "quantity": 0.024,
+     "bounds": [
+      0.024,
+      0.024
+     ]
+    },
+    {
+     "id": "material-30304",
+     "quantity": 0.066,
+     "bounds": [
+      0.066,
+      0.066
+     ]
+    },
+    {
+     "id": "crisis-10503",
+     "quantity": 0.063984,
+     "bounds": [
+      0.063984,
+      0.063984
+     ]
+    },
+    {
+     "id": "crisis-10603",
+     "quantity": 0.175956,
+     "bounds": [
+      0.175956,
+      0.175956
+     ]
+    },
+    {
+     "id": "crisis-30501",
+     "quantity": 0.012816000000000001,
+     "bounds": [
+      0.012816000000000001,
+      0.012816000000000001
+     ]
+    },
+    {
+     "id": "crisis-30601",
+     "quantity": 0.035244000000000004,
+     "bounds": [
+      0.035244000000000004,
+      0.035244000000000004
+     ]
+    }
+   ],
+   "periodic": [],
+   "homeCrafts": [
+    {
+     "id": "accessory-product-9",
+     "name": "家园锻造 · 长风之护 · 难度4",
+     "difficulty": 4,
+     "costs": [
+      {
+       "kind": "3",
+       "id": "313011",
+       "name": "云棉布",
+       "quantity": 5
+      },
+      {
+       "kind": "10",
+       "id": "703",
+       "name": "风元素微粒",
+       "quantity": 400
+      }
+     ],
+     "optionalGroups": [
+      {
+       "id": "10113",
+       "options": [
+        {
+         "id": "101131",
+         "cost": {
+          "kind": "3",
+          "id": "353007",
+          "name": "黄玉",
+          "quantity": 24
+         }
+        },
+        {
+         "id": "101132",
+         "cost": {
+          "kind": "3",
+          "id": "353012",
+          "name": "蓝晶",
+          "quantity": 12
+         }
+        },
+        {
+         "id": "101133",
+         "cost": {
+          "kind": "3",
+          "id": "303018",
+          "name": "白银",
+          "quantity": 12
+         }
+        }
+       ]
+      },
+      {
+       "id": "10122",
+       "options": [
+        {
+         "id": "101221",
+         "cost": {
+          "kind": "3",
+          "id": "353002",
+          "name": "镜铁锭",
+          "quantity": 20
+         }
+        },
+        {
+         "id": "101222",
+         "cost": {
+          "kind": "3",
+          "id": "353005",
+          "name": "空铁锭",
+          "quantity": 10
+         }
+        }
+       ]
+      }
+     ],
+     "blueprintCosts": [
+      {
+       "kind": "3",
+       "id": "605111",
+       "name": "织造图谱",
+       "quantity": 1
+      }
+     ],
+     "quantity": 0.008,
+     "timeSeconds": 60,
+     "satiety": 20,
+     "condition": "13112#30303#1",
+     "href": "/home/facility-20241",
+     "yields": {
+      "equipment:1370511": 0.21,
+      "equipment:1371011": 0.21,
+      "equipment:1371111": 0.126,
+      "equipment:1370811": 0.126,
+      "equipment:1372511": 0.084,
+      "equipment:1372611": 0.084,
+      "equipment:1462511": 0.04,
+      "equipment:1464211": 0.04,
+      "equipment:1464311": 0.008,
+      "equipment:1464411": 0.008,
+      "equipment:1464511": 0.008,
+      "equipment:1463011": 0.008,
+      "equipment:1463111": 0.008,
+      "equipment:1463211": 0.008,
+      "equipment:1468611": 0.016,
+      "equipment:1469111": 0.016
+     },
+     "dropId": "660012",
+     "note": "不使用图谱按原生随机池的目标装备期望产量计算；使用图谱按客户端定向目标每次1件预算。含可选材料组的配方默认计入每组首项，可在合并清单切换。品阶、金边、奇波工种额外产出不纳入保证；未做服务端制作实测。"
+    }
+   ],
+   "ranchSources": [],
+   "collectionSources": [],
+   "acquisition": [
+    {
+     "relation": "获取方式",
+     "target": "家园-锻造铺",
+     "to": "/home/facility-20241",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "60050"
+    },
+    {
+     "relation": "获取方式",
+     "target": "委托-长风之护Ⅴ",
+     "to": "/dungeon/material-30304",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "6128"
+    },
+    {
+     "relation": "获取方式",
+     "target": "委托-长风之护Ⅳ",
+     "to": "/dungeon/material-30303",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "6127"
+    }
+   ]
+  },
+  "farms": {
+   "material-30303": {
+    "id": "material-30303",
+    "name": "长风之护 · 难度 4",
+    "href": "/dungeon/material-30303",
+    "category": "材料副本",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 4,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#40|12045#106015#24",
+    "assumptions": []
+   },
+   "material-30304": {
+    "id": "material-30304",
+    "name": "长风之护 · 难度 5",
+    "href": "/dungeon/material-30304",
+    "category": "材料副本",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 5,
+    "stamina": 40,
+    "entryCosts": [],
+    "unlock": "2004#50|13112#30303#1",
+    "assumptions": []
+   },
+   "crisis-10503": {
+    "id": "crisis-10503",
+    "name": "……能不能留几只",
+    "href": "/dungeon/crisis-10503",
+    "category": "危机战役",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 5,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#40",
+    "assumptions": []
+   },
+   "crisis-10603": {
+    "id": "crisis-10603",
+    "name": "拿蝶练手",
+    "href": "/dungeon/crisis-10603",
+    "category": "危机战役",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 6,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "411",
+      "name": "晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#50",
+    "assumptions": []
+   },
+   "crisis-30501": {
+    "id": "crisis-30501",
+    "name": "锤子啊！！！",
+    "href": "/dungeon/crisis-30501",
+    "category": "危机战役",
+    "level": 70,
+    "requiredPlayerLevel": 40,
+    "difficulty": 5,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "412",
+      "name": "异辉晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#40",
+    "assumptions": []
+   },
+   "crisis-30601": {
+    "id": "crisis-30601",
+    "name": "已确认目标",
+    "href": "/dungeon/crisis-30601",
+    "category": "危机战役",
+    "level": 80,
+    "requiredPlayerLevel": 50,
+    "difficulty": 6,
+    "stamina": 0,
+    "entryCosts": [
+     {
+      "kind": "10",
+      "id": "412",
+      "name": "异辉晶钥石",
+      "quantity": 1
+     }
+    ],
+    "unlock": "2004#50",
+    "assumptions": []
+   }
+  },
+  "resources": {
+   "3:313011": {
+    "kind": "3",
+    "id": "313011",
+    "name": "云棉布",
+    "href": "/items/313011",
+    "image": "/media/cbt3/Tex_icon_item_textile01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:703": {
+    "kind": "10",
+    "id": "703",
+    "name": "风元素微粒",
+    "href": "/items/703",
+    "image": "/media/cbt3/Tex_icon_currency_particle05.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353007": {
+    "kind": "3",
+    "id": "353007",
+    "name": "黄玉",
+    "href": "/items/353007",
+    "image": "/media/cbt3/Tex_icon_item_metal09.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353012": {
+    "kind": "3",
+    "id": "353012",
+    "name": "蓝晶",
+    "href": "/items/353012",
+    "image": "/media/cbt3/Tex_icon_item_metal16.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:303018": {
+    "kind": "3",
+    "id": "303018",
+    "name": "白银",
+    "href": "/items/303018",
+    "image": "/media/cbt3/Tex_icon_item_ore06.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353002": {
+    "kind": "3",
+    "id": "353002",
+    "name": "镜铁锭",
+    "href": "/items/353002",
+    "image": "/media/cbt3/Tex_icon_item_metal10.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353005": {
+    "kind": "3",
+    "id": "353005",
+    "name": "空铁锭",
+    "href": "/items/353005",
+    "image": "/media/cbt3/Tex_icon_item_metal01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:605111": {
+    "kind": "3",
+    "id": "605111",
+    "name": "织造图谱",
+    "href": "/items/605111",
+    "image": "/media/cbt3-items/tex_icon_item_accessory_material_01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:411": {
+    "kind": "10",
+    "id": "411",
+    "name": "晶钥石",
+    "href": "/items/411",
+    "image": "/media/cbt3/Tex_icon_currency_gongdou_ticket_type_01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "10:412": {
+    "kind": "10",
+    "id": "412",
+    "name": "异辉晶钥石",
+    "href": "/items/412",
+    "image": "/media/cbt3/Tex_icon_currency_gongdou_ticket_type_02.png",
+    "imageSource": "CN_PC_3217420"
+   }
+  }
+ },
+ "_catalogFacets": {
+  "元素": [
+   "雷"
+  ],
+  "稀有度": [
+   "5星"
+  ],
+  "部位": [
+   "戒指"
+  ],
+  "套装": [
+   "昂扬巡礼"
+  ],
+  "职业": [
+   "全职业通用"
+  ]
+ }
+}

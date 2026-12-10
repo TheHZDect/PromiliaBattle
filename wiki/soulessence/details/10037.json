@@ -1,0 +1,2011 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10037",
+ "uid": "soulessence:10037",
+ "title": "厨房的秘密",
+ "subtitle": "猛攻 · 5星",
+ "summary": "「这样就大功告成… 欸？！你你你…你是什么时候来的？」",
+ "body": "「这样就大功告成…\n欸？！你你你…你是什么时候来的？」",
+ "category": "猛攻",
+ "tags": [
+  "5星",
+  "猛攻"
+ ],
+ "image": {
+  "url": "/api/media/v1/c9487aa6d37b7b50b12f4f6483f0fe6e80ff88fa356ccc17c6c32e66636db110",
+  "alt": "厨房的秘密 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "猛攻"
+  },
+  {
+   "label": "属性",
+   "value": "超限强度固定加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "430"
+  },
+  {
+   "label": "基础攻击",
+   "value": "78"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2960"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "534"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "超限强度固定加成",
+   "value": "41"
+  },
+  {
+   "label": "80超限强度固定加成",
+   "value": "224"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10037",
+  "primaryId": "10037"
+ },
+ "soulCover": {
+  "sha256": "c9487aa6d37b7b50b12f4f6483f0fe6e80ff88fa356ccc17c6c32e66636db110",
+  "sourceHandle": "native:2302423:soulessence:10037:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "3271113",
+  "renderSourcePackageVersion": "2302423",
+  "renderSourceHandle": "native:2302423:soulessence:10037:cgPath",
+  "samePixelVerification": {
+   "method": "rgba-alpha0-exact",
+   "source": "CN_PC_3271113_soul-large",
+   "sourcePackageVersion": "3271113",
+   "exportClientVersion": "3271113",
+   "closureStatus": "unclosed-dynamic-render",
+   "vstringPath": "assets/resourcesassets/ui/soulessencel/soulessencelpre/pre_soulessencel_109001_037.prefab",
+   "outputEvidence": {
+    "savedInputImage": "C:\\PC2\\Codex\\AzPr\\work\\batch2-f0e3a73c-evidence\\reuse-samples\\soulessence-live2d-3271113-3271113-input.png",
+    "savedRepoImage": "C:\\PC2\\Codex\\AzPr\\work\\batch2-f0e3a73c-evidence\\reuse-samples\\soulessence-live2d-3271113-repo.png",
+    "inputSize": [
+     2400,
+     1350
+    ],
+    "repoSize": [
+     2400,
+     1350
+    ],
+    "alphaZeroRgbZeroShaMatch": true,
+    "diffPixelsAfterAlphaZero": 0
+   }
+  },
+  "bundleSha256": "bf34606bc0c11596f0d355c16f2bde804aae9f7b419b4ce6781d99842d39622f",
+  "viewportSource": "CubismModelAdaption:parent-height",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10037",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     78,
+     83,
+     89,
+     95,
+     101,
+     107,
+     112,
+     118,
+     124,
+     130,
+     135,
+     141,
+     147,
+     153,
+     159,
+     164,
+     170,
+     176,
+     182,
+     187,
+     193,
+     199,
+     205,
+     211,
+     216,
+     222,
+     228,
+     234,
+     239,
+     245,
+     251,
+     257,
+     263,
+     268,
+     274,
+     280,
+     286,
+     292,
+     297,
+     303,
+     309,
+     315,
+     320,
+     326,
+     332,
+     338,
+     344,
+     349,
+     355,
+     361,
+     367,
+     372,
+     378,
+     384,
+     390,
+     396,
+     401,
+     407,
+     413,
+     419,
+     425,
+     430,
+     436,
+     442,
+     448,
+     453,
+     459,
+     465,
+     471,
+     477,
+     482,
+     488,
+     494,
+     500,
+     505,
+     511,
+     517,
+     523,
+     529,
+     534,
+     540,
+     546,
+     552,
+     557,
+     563,
+     569,
+     575,
+     581,
+     586,
+     592,
+     598,
+     604,
+     610,
+     615,
+     621,
+     627,
+     633,
+     638,
+     644,
+     650
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     430,
+     462,
+     494,
+     526,
+     558,
+     590,
+     622,
+     654,
+     686,
+     718,
+     750,
+     782,
+     814,
+     846,
+     878,
+     910,
+     942,
+     974,
+     1006,
+     1038,
+     1070,
+     1102,
+     1134,
+     1166,
+     1198,
+     1230,
+     1262,
+     1294,
+     1326,
+     1358,
+     1391,
+     1423,
+     1455,
+     1487,
+     1519,
+     1551,
+     1583,
+     1615,
+     1647,
+     1679,
+     1711,
+     1743,
+     1775,
+     1807,
+     1839,
+     1871,
+     1903,
+     1935,
+     1967,
+     1999,
+     2031,
+     2063,
+     2095,
+     2127,
+     2159,
+     2191,
+     2223,
+     2255,
+     2287,
+     2319,
+     2351,
+     2383,
+     2415,
+     2447,
+     2479,
+     2511,
+     2543,
+     2575,
+     2607,
+     2639,
+     2671,
+     2703,
+     2735,
+     2767,
+     2799,
+     2831,
+     2864,
+     2896,
+     2928,
+     2960,
+     2992,
+     3024,
+     3056,
+     3088,
+     3120,
+     3152,
+     3184,
+     3216,
+     3248,
+     3280,
+     3312,
+     3344,
+     3376,
+     3408,
+     3440,
+     3472,
+     3504,
+     3536,
+     3568,
+     3600
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "2229",
+    "name": "超限强度固定加成",
+    "isRatio": false,
+    "values": [
+     41,
+     41,
+     41,
+     41,
+     52,
+     52,
+     52,
+     52,
+     52,
+     63,
+     63,
+     63,
+     63,
+     63,
+     75,
+     75,
+     75,
+     75,
+     75,
+     86,
+     86,
+     86,
+     86,
+     86,
+     98,
+     98,
+     98,
+     98,
+     98,
+     109,
+     109,
+     109,
+     109,
+     109,
+     121,
+     121,
+     121,
+     121,
+     121,
+     132,
+     132,
+     132,
+     132,
+     132,
+     144,
+     144,
+     144,
+     144,
+     144,
+     155,
+     155,
+     155,
+     155,
+     155,
+     167,
+     167,
+     167,
+     167,
+     167,
+     178,
+     178,
+     178,
+     178,
+     178,
+     190,
+     190,
+     190,
+     190,
+     190,
+     201,
+     201,
+     201,
+     201,
+     201,
+     213,
+     213,
+     213,
+     213,
+     213,
+     224,
+     224,
+     224,
+     224,
+     224,
+     236,
+     236,
+     236,
+     236,
+     236,
+     247,
+     247,
+     247,
+     247,
+     247,
+     259,
+     259,
+     259,
+     259,
+     259,
+     270
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900450",
+    "level": 1,
+    "name": "厨房的秘密",
+    "description": "携带者施放星鸣技时，自身超限强度提高7.5%，持续20秒，可叠加3层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星鸣技时，自身超限强度提高"
+     },
+     {
+      "text": "7.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，可叠加3层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900450",
+    "level": 2,
+    "name": "厨房的秘密",
+    "description": "携带者施放星鸣技时，自身超限强度提高9.38%，持续20秒，可叠加3层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星鸣技时，自身超限强度提高"
+     },
+     {
+      "text": "9.38%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，可叠加3层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900450",
+    "level": 3,
+    "name": "厨房的秘密",
+    "description": "携带者施放星鸣技时，自身超限强度提高11.25%，持续20秒，可叠加3层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星鸣技时，自身超限强度提高"
+     },
+     {
+      "text": "11.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，可叠加3层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900450",
+    "level": 4,
+    "name": "厨房的秘密",
+    "description": "携带者施放星鸣技时，自身超限强度提高13.13%，持续20秒，可叠加3层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星鸣技时，自身超限强度提高"
+     },
+     {
+      "text": "13.13%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，可叠加3层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900450",
+    "level": 5,
+    "name": "厨房的秘密",
+    "description": "携带者施放星鸣技时，自身超限强度提高15%，持续20秒，可叠加3层。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星鸣技时，自身超限强度提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续20秒，可叠加3层。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "猛攻"
+ },
+ "skills": [
+  {
+   "id": "1900450",
+   "title": "厨房的秘密",
+   "body": "携带者施放星鸣技时，自身超限强度提高7.5%，持续20秒，可叠加3层。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "厨房的秘密",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放星鸣技时，自身超限强度提高7.5%，持续20秒，可叠加3层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星鸣技时，自身超限强度提高"
+      },
+      {
+       "text": "7.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，可叠加3层。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放星鸣技时，自身超限强度提高9.38%，持续20秒，可叠加3层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星鸣技时，自身超限强度提高"
+      },
+      {
+       "text": "9.38%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，可叠加3层。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放星鸣技时，自身超限强度提高11.25%，持续20秒，可叠加3层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星鸣技时，自身超限强度提高"
+      },
+      {
+       "text": "11.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，可叠加3层。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放星鸣技时，自身超限强度提高13.13%，持续20秒，可叠加3层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星鸣技时，自身超限强度提高"
+      },
+      {
+       "text": "13.13%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，可叠加3层。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放星鸣技时，自身超限强度提高15%，持续20秒，可叠加3层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星鸣技时，自身超限强度提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续20秒，可叠加3层。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "703700",
+  "title": "厨房的秘密",
+  "sourceRowCount": 12,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "70370001",
+       "speaker": "末音",
+       "text": "唔…别乱动，快做好了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=778353&length=14682",
+         "label": "中文语音",
+         "duration": 3.710542,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_109001_037_usm:703700:1",
+       "kind": "video",
+       "url": "/api/video/v1/adfc029f66de47fbc96e8c350a60373fae19d8f1168a5c8b1ad12ee0b6f12d0a",
+       "posterUrl": "/api/media/v1/e5ad5042af9f3b9740c8e6cf47d68e191266c0ad3ebf754bfbd8c363e25a60c1",
+       "duration": 28.533,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "703700",
+       "fragmentId": "1",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:adfc029f66de47fbc96e8c350a60373fae19d8f1168a5c8b1ad12ee0b6f12d0a",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "566da2fcf692758300a78f247351a83577b9d51e09264f9c2d0e4a760b7ca094",
+         "ivfSha256": "dfe5d5a27269a6267b0e2f543e21f40f0ac11a56a0a74ddd25b3d7ed62e974c6",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70370002",
+       "speaker": "末音",
+       "text": "造型没问题，水果也是最新鲜的，嗯！这样就大功告成——",
+       "audio": [
+        {
+         "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=1090376&length=24202",
+         "label": "中文语音",
+         "duration": 6.838417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70370003",
+       "speaker": "末音",
+       "text": "欸？！你你你…你是什么时候来的？！",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=958149&length=13441",
+         "label": "中文语音",
+         "duration": 3.807438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "你买的葡萄汁落在食品摊了。",
+       "next": "4:0"
+      },
+      {
+       "text": "我帮忙给你送来而已。",
+       "next": "4:0"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70370004",
+       "speaker": "末音",
+       "text": "什、什么嘛！我明明说过等我通知你再来的…",
+       "audio": [
+        {
+         "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=843585&length=19674",
+         "label": "中文语音",
+         "duration": 5.281063,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70370005",
+       "speaker": "末音",
+       "text": "咳咳！事先说明绝对不是你想象的那样！我只是自己想吃才来做蛋糕的——",
+       "audio": [
+        {
+         "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=878988&length=28670",
+         "label": "中文语音",
+         "duration": 7.478042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0",
+     "choices": [
+      {
+       "text": "原来是末音大小姐亲自做的！",
+       "next": "6:0"
+      },
+      {
+       "text": "这么精致，肯定是大人物做的！",
+       "next": "6:0"
+      }
+     ]
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70370006",
+       "speaker": "末音",
+       "text": "呃…我…我…好吧！也没那么夸张啦！",
+       "audio": [
+        {
+         "url": "/api/media/v1/f51b395245951ed8c831fab85d1a7b3df8cb56ad6da560af3ba2e756894b035b?offset=271576&length=23426",
+         "label": "中文语音",
+         "duration": 7.010333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70370007",
+       "speaker": "末音",
+       "text": "身为哈库茵家族继承人，掌握制作蛋糕的手艺也不奇怪吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=664518&length=21785",
+         "label": "中文语音",
+         "duration": 5.517979,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "choices": [
+      {
+       "text": "那么，这就是我们的「下午茶」？",
+       "next": "8:0"
+      },
+      {
+       "text": "你要把它和我一起分享吗？",
+       "next": "8:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "1adc3f79923a1e1b1662e32f",
+       "kind": "live2d",
+       "url": "/api/media/v1/cbcd82c2f4582c30e1eeee59c98848f7df6a9a776926220e5a3c16aade16076f",
+       "posterUrl": "/api/media/v1/aa4dbaaa60eb25f6fd0f7502e5b606b273a3953e679a70540226fc0192edc3b9",
+       "duration": 9,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action4_end",
+        "idle_pride"
+       ],
+       "storyId": "703700",
+       "fragmentId": "7",
+       "visualKey": "live2d:l2d_109001_037",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70370008",
+       "speaker": "末音",
+       "text": "蛋糕的要义…当然是分享…正如同利益的分割，必须各方都有所得，才能够持久…",
+       "audio": [
+        {
+         "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=547398&length=28648",
+         "label": "中文语音",
+         "duration": 7.365938,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "choices": [
+      {
+       "text": "哦~原来如此、原来如此。",
+       "next": "9:0"
+      },
+      {
+       "text": "大小姐的话，让我受益良多。",
+       "next": "9:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "5a16c36d55094e3457d93680",
+       "kind": "live2d",
+       "url": "/api/media/v1/79e62dfc00117c57d2a8357429e4e492caa5fed80656d0ca7dd75c4385ff433a",
+       "posterUrl": "/api/media/v1/37c491411241d1ccd2703bf47000829a5b2a5c78d153e97e9ef1930adfc16538",
+       "duration": 12,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action5_action",
+        "action5_end"
+       ],
+       "storyId": "703700",
+       "fragmentId": "8",
+       "visualKey": "live2d:l2d_109001_037",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70370009",
+       "speaker": "末音",
+       "text": "…你在那边笑什么？",
+       "audio": [
+        {
+         "url": "/api/media/v1/82660b5ec6e679c15a877e54781798c4854ec94a105348e7665ab7a3a772b355?offset=826193&length=7343",
+         "label": "中文语音",
+         "duration": 1.963333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0",
+     "choices": [
+      {
+       "text": "一想到能品尝美味的蛋糕…",
+       "next": "10:0"
+      },
+      {
+       "text": "就忍不住开始期待了。",
+       "next": "10:0"
+      }
+     ]
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70370010",
+       "speaker": "末音",
+       "text": "别用那种眼神看我…你先出去啦！",
+       "audio": [
+        {
+         "url": "/api/media/v1/0179479daa76012fe914a0e6e4efa571accfc4bab25c773b719d33936604452e?offset=989963&length=13464",
+         "label": "中文语音",
+         "duration": 3.582458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70370011",
+       "speaker": "旁白",
+       "text": "被恼羞成怒的末音赶出了厨房。不过——"
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70370012",
+       "speaker": "旁白",
+       "text": "接下来的下午茶会上，尽情享受了末音亲手制作的草莓蛋糕。\n在末音的「强制分享」下，全都吃完了。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "cc7c0f957261565414de37475fe1206bdc417b2702df27fbf5cb69baf1a0189b"
+  },
+  "optionCount": 10,
+  "lines": [
+   {
+    "id": "70370001",
+    "speaker": "末音",
+    "text": "唔…别乱动，快做好了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_037_01_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=778353&length=14682",
+      "label": "中文语音",
+      "duration": 3.710542,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370002",
+    "speaker": "末音",
+    "text": "造型没问题，水果也是最新鲜的，嗯！这样就大功告成——",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_037_02_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/906500856a763c4d26513f1f3aee479c12a2614f59c256fa9735552483f7d23a?offset=1090376&length=24202",
+      "label": "中文语音",
+      "duration": 6.838417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370003",
+    "speaker": "末音",
+    "text": "欸？！你你你…你是什么时候来的？！",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你买的葡萄汁落在食品摊了。"
+     },
+     {
+      "slot": 1,
+      "text": "我帮忙给你送来而已。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_037_03_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=958149&length=13441",
+      "label": "中文语音",
+      "duration": 3.807438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370004",
+    "speaker": "末音",
+    "text": "什、什么嘛！我明明说过等我通知你再来的…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_037_04_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=843585&length=19674",
+      "label": "中文语音",
+      "duration": 5.281063,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370005",
+    "speaker": "末音",
+    "text": "咳咳！事先说明绝对不是你想象的那样！我只是自己想吃才来做蛋糕的——",
+    "options": [
+     {
+      "slot": 0,
+      "text": "原来是末音大小姐亲自做的！"
+     },
+     {
+      "slot": 1,
+      "text": "这么精致，肯定是大人物做的！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_037_05_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/40dad7538498cda71e5499a6bb03fecd77f512c820a82554a2d40d646a853f3d?offset=878988&length=28670",
+      "label": "中文语音",
+      "duration": 7.478042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370006",
+    "speaker": "末音",
+    "text": "呃…我…我…好吧！也没那么夸张啦！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_037_06_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/f51b395245951ed8c831fab85d1a7b3df8cb56ad6da560af3ba2e756894b035b?offset=271576&length=23426",
+      "label": "中文语音",
+      "duration": 7.010333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370007",
+    "speaker": "末音",
+    "text": "身为哈库茵家族继承人，掌握制作蛋糕的手艺也不奇怪吧。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "那么，这就是我们的「下午茶」？"
+     },
+     {
+      "slot": 1,
+      "text": "你要把它和我一起分享吗？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_037_07_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/e8ebe74f8097ea46b29f9811ecb5956b9e38dc5ed9a6dffd03883a8b3c25b4f8?offset=664518&length=21785",
+      "label": "中文语音",
+      "duration": 5.517979,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370008",
+    "speaker": "末音",
+    "text": "蛋糕的要义…当然是分享…正如同利益的分割，必须各方都有所得，才能够持久…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "哦~原来如此、原来如此。"
+     },
+     {
+      "slot": 1,
+      "text": "大小姐的话，让我受益良多。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_037_08_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=547398&length=28648",
+      "label": "中文语音",
+      "duration": 7.365938,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370009",
+    "speaker": "末音",
+    "text": "…你在那边笑什么？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "一想到能品尝美味的蛋糕…"
+     },
+     {
+      "slot": 1,
+      "text": "就忍不住开始期待了。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_037_09_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/82660b5ec6e679c15a877e54781798c4854ec94a105348e7665ab7a3a772b355?offset=826193&length=7343",
+      "label": "中文语音",
+      "duration": 1.963333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370010",
+    "speaker": "末音",
+    "text": "别用那种眼神看我…你先出去啦！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_037_10_109001",
+    "audio": [
+     {
+      "url": "/api/media/v1/0179479daa76012fe914a0e6e4efa571accfc4bab25c773b719d33936604452e?offset=989963&length=13464",
+      "label": "中文语音",
+      "duration": 3.582458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70370011",
+    "speaker": "旁白",
+    "text": "被恼羞成怒的末音赶出了厨房。不过——",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70370012",
+    "speaker": "旁白",
+    "text": "接下来的下午茶会上，尽情享受了末音亲手制作的草莓蛋糕。\n在末音的「强制分享」下，全都吃完了。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10037",
+   "storyId": "703700",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "末音-厨房的秘密",
+   "href": "/reading/9000012"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "猛攻"
+  ],
+  "属性": [
+   "超限强度固定加成"
+  ]
+ }
+}

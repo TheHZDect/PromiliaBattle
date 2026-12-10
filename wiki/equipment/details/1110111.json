@@ -1,0 +1,509 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "equipment",
+ "id": "1110111",
+ "uid": "accessory:1110111",
+ "title": "游历者之剑",
+ "subtitle": "武器 · 2星",
+ "summary": "一把长剑，除了防身，在旅途中也能派上其他用场。",
+ "body": "一把长剑，除了防身，在旅途中也能派上其他用场。",
+ "category": "武器",
+ "tags": [
+  "武器",
+  "2星"
+ ],
+ "image": {
+  "url": "/media/cbt3/Tex_icon_equipment_item_suit3_1.png",
+  "alt": "tex_icon_equipment_item_suit3_1.png",
+  "contentType": "image/png",
+  "source": "CN_PC_3217420"
+ },
+ "attributes": [
+  {
+   "label": "类型",
+   "value": "武器"
+  },
+  {
+   "label": "稀有度",
+   "value": "2星"
+  },
+  {
+   "label": "主属性1",
+   "value": "攻击"
+  },
+  {
+   "label": "主属性1值",
+   "value": "15,45"
+  },
+  {
+   "label": "适用职业",
+   "value": "全职业通用"
+  }
+ ],
+ "relations": [
+  {
+   "relation": "获取方式",
+   "target": "便携手工",
+   "to": "/home/product-200006",
+   "sourcePackageVersion": "3217420",
+   "sourceJumpId": "10054"
+  }
+ ],
+ "source": {
+  "entityUid": "accessory:1110111",
+  "primaryId": "1110111"
+ },
+ "numeric": {
+  "id": "1110111",
+  "rarity": 1,
+  "maxLevel": 5,
+  "levels": [
+   {
+    "level": 0,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 2,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 8,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 500,
+      "href": "/items/2-2"
+     }
+    ],
+    "smeltPoint": 2
+   },
+   {
+    "level": 1,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 4,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 12,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#2|3#302026#8|10#705#100|10#2#500",
+    "smeltPoint": 3
+   },
+   {
+    "level": 2,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600031",
+      "name": "普通的灵粹",
+      "quantity": 8,
+      "href": "/items/1600031"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 16,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 100,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 1500,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#6|3#302026#20|10#705#200|10#2#1500",
+    "smeltPoint": 4
+   },
+   {
+    "level": 3,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 2,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 20,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 200,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 2000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600031#14|3#302026#36|10#705#300|10#2#3000",
+    "smeltPoint": 5
+   },
+   {
+    "level": 4,
+    "unlockedSubAttributes": 0,
+    "upgradeCost": [
+     {
+      "kind": "3",
+      "id": "1600032",
+      "name": "凝聚的灵粹",
+      "quantity": 4,
+      "href": "/items/1600032"
+     },
+     {
+      "kind": "3",
+      "id": "302026",
+      "name": "元素凝质",
+      "quantity": 24,
+      "href": "/items/302026"
+     },
+     {
+      "kind": "10",
+      "id": "705",
+      "name": "雷元素微粒",
+      "quantity": 200,
+      "href": "/items/705"
+     },
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 3000,
+      "href": "/items/2-2"
+     }
+    ],
+    "returnItems": "3#1600032#2|3#1600031#14|3#302026#56|10#705#500|10#2#5000",
+    "smeltPoint": 6
+   },
+   {
+    "level": 5,
+    "unlockedSubAttributes": 0,
+    "returnItems": "3#1600032#6|3#1600031#14|3#302026#80|10#705#700|10#2#8000",
+    "smeltPoint": 7
+   }
+  ],
+  "main": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "battleInfo": "2001",
+    "ratio": false,
+    "levels": [
+     {
+      "level": 0,
+      "value": 15
+     },
+     {
+      "level": 1,
+      "value": 21
+     },
+     {
+      "level": 2,
+      "value": 27
+     },
+     {
+      "level": 3,
+      "value": 33
+     },
+     {
+      "level": 4,
+      "value": 39
+     },
+     {
+      "level": 5,
+      "value": 45
+     }
+    ]
+   }
+  ],
+  "entries": [
+   {
+    "star": 1,
+    "id": "1003",
+    "level": 1,
+    "name": "壁立",
+    "summary": "增加防御力，受到伤害时提高攻击力",
+    "description": "防御力提高30点",
+    "icon": {
+     "sha256": "46945cac9f0b218eefdc65bac7f562359771cfb32202f34de521c4176252bd6d",
+     "url": "/api/media/v1/46945cac9f0b218eefdc65bac7f562359771cfb32202f34de521c4176252bd6d",
+     "alt": "tex_icon_status_skill_entry_3.png",
+     "width": 36,
+     "height": 36,
+     "bytes": 622,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    },
+    "progression": [
+     {
+      "level": 1,
+      "description": "防御力提高30点"
+     },
+     {
+      "level": 2,
+      "description": "防御力提高40点"
+     },
+     {
+      "level": 3,
+      "description": "防御力提高55点"
+     },
+     {
+      "level": 4,
+      "description": "防御力提高75点"
+     },
+     {
+      "level": 5,
+      "description": "防御力提高105点"
+     },
+     {
+      "level": 6,
+      "description": "防御力提高150点"
+     },
+     {
+      "level": 7,
+      "description": "防御力提高195点"
+     },
+     {
+      "level": 8,
+      "description": "防御力提高235点"
+     },
+     {
+      "level": 9,
+      "description": "防御力提高275点"
+     },
+     {
+      "level": 10,
+      "description": "防御力提高305点。携带者受到伤害时，自身攻击力提高2.5%，持续15秒，可叠加4层。"
+     },
+     {
+      "level": 11,
+      "description": "防御力提高330点。携带者受到伤害时，自身攻击力提高2.5%，持续15秒，可叠加4层。"
+     },
+     {
+      "level": 12,
+      "description": "防御力提高340点。携带者受到伤害时，自身攻击力提高2.5%，持续15秒，可叠加4层。"
+     },
+     {
+      "level": 13,
+      "description": "防御力提高350点。携带者受到伤害时，自身攻击力提高2.5%，持续15秒，可叠加4层。"
+     },
+     {
+      "level": 14,
+      "description": "防御力提高360点。携带者受到伤害时，自身攻击力提高2.5%，持续15秒，可叠加4层。"
+     },
+     {
+      "level": 15,
+      "description": "防御力提高370点。携带者受到伤害时，自身攻击力提高2.5%，持续15秒，可叠加4层。"
+     }
+    ]
+   }
+  ],
+  "quality": [
+   {
+    "grade": 1,
+    "name": "新手",
+    "multiplier": 1.6,
+    "increase": 0.6
+   },
+   {
+    "grade": 2,
+    "name": "进阶",
+    "multiplier": 1.7,
+    "increase": 0.7
+   },
+   {
+    "grade": 3,
+    "name": "精良",
+    "multiplier": 1.8,
+    "increase": 0.8
+   },
+   {
+    "grade": 4,
+    "name": "史诗",
+    "multiplier": 1.9,
+    "increase": 0.9
+   },
+   {
+    "grade": 5,
+    "name": "传奇",
+    "multiplier": 2,
+    "increase": 1
+   }
+  ],
+  "upgrades": [
+   {
+    "star": 1,
+    "copies": 1,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 3000,
+      "href": "/items/2-2"
+     }
+    ]
+   }
+  ],
+  "fixedSubAttributes": [],
+  "refreshCosts": [
+   {
+    "option": 1,
+    "costs": []
+   },
+   {
+    "option": 2,
+    "costs": []
+   }
+  ],
+  "smeltReturns": [
+   {
+    "kind": "3",
+    "id": "302001",
+    "name": "破损的兽皮",
+    "quantity": 15,
+    "href": "/items/302001"
+   }
+  ],
+  "scoreRange": {
+   "min": 35,
+   "max": 75
+  },
+  "maxStar": 1
+ },
+ "growthSources": {
+  "sourceVersion": "CN_PC_1.0.0.30_3217420_NATIVE_CHS",
+  "key": "equipment:1110111",
+  "item": {
+   "farms": [],
+   "periodic": [],
+   "recipe": {
+    "costs": [
+     {
+      "kind": "3",
+      "id": "313001",
+      "name": "粗糙皮革",
+      "quantity": 5
+     },
+     {
+      "kind": "3",
+      "id": "353000",
+      "name": "风铜锭",
+      "quantity": 10
+     }
+    ],
+    "quantity": 1,
+    "timeSeconds": 10,
+    "condition": "2004#15",
+    "href": "/home/product-200006"
+   },
+   "homeCrafts": [],
+   "ranchSources": [],
+   "collectionSources": [],
+   "acquisition": [
+    {
+     "relation": "获取方式",
+     "target": "便携手工",
+     "to": "/home/product-200006",
+     "sourcePackageVersion": "3217420",
+     "sourceJumpId": "10054"
+    }
+   ]
+  },
+  "farms": {},
+  "resources": {
+   "3:313001": {
+    "kind": "3",
+    "id": "313001",
+    "name": "粗糙皮革",
+    "href": "/items/313001",
+    "image": "/media/cbt3/Tex_icon_item_leather01.png",
+    "imageSource": "CN_PC_3217420"
+   },
+   "3:353000": {
+    "kind": "3",
+    "id": "353000",
+    "name": "风铜锭",
+    "href": "/items/353000",
+    "image": "/media/cbt3/Tex_icon_item_metal03.png",
+    "imageSource": "CN_PC_3217420"
+   }
+  }
+ },
+ "_catalogFacets": {
+  "元素": [
+   "无元素加成"
+  ],
+  "稀有度": [
+   "2星"
+  ],
+  "部位": [
+   "武器"
+  ],
+  "职业": [
+   "全职业通用"
+  ]
+ }
+}

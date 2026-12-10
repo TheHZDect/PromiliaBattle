@@ -1,0 +1,1399 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10216",
+ "uid": "soulessence:10216",
+ "title": "耕种之时",
+ "subtitle": "全职业通用 · 4星",
+ "summary": "悉心灌溉种满植株的沃土，期待未来的丰收。 等等…喷洒的水流是不是太激烈了些—— 不要浇到同伴的身上啊！",
+ "body": "悉心灌溉种满植株的沃土，期待未来的丰收。\n等等…喷洒的水流是不是太激烈了些——\n不要浇到同伴的身上啊！",
+ "category": "全职业通用",
+ "tags": [
+  "4星",
+  "全职业通用"
+ ],
+ "image": {
+  "url": "/api/media/v1/aed24be538375fc028bee854c6b6c415c84ae9bb733d5b738a53a28bba32ce78",
+  "alt": "耕种之时 · 灵子原生大图",
+  "width": 2560,
+  "height": 1440,
+  "contentType": "image/png",
+  "source": "CN_PC_3217420_soul-large",
+  "sourcePackageVersion": "3217420"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "属性",
+   "value": "生命加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "314"
+  },
+  {
+   "label": "基础攻击",
+   "value": "53"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "12"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2160"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "366"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "82"
+  },
+  {
+   "label": "职业",
+   "value": "全职业通用"
+  },
+  {
+   "label": "生命加成",
+   "value": "3.15%"
+  },
+  {
+   "label": "80生命加成",
+   "value": "17.43%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10216",
+  "primaryId": "10216"
+ },
+ "soulCover": {
+  "sha256": "aed24be538375fc028bee854c6b6c415c84ae9bb733d5b738a53a28bba32ce78",
+  "sourceHandle": "native:2302423:soulessence:10216:cgPath",
+  "sourceType": "soulessence-native-static",
+  "sourcePackageVersion": "3217420",
+  "renderSourcePackageVersion": "2302423",
+  "renderSourceHandle": "native:2302423:soulessence:10216:cgPath",
+  "samePixelVerification": {
+   "method": "rgba-alpha0-exact",
+   "source": "CN_PC_3217420_soul-large",
+   "sourcePackageVersion": "3217420",
+   "exportClientVersion": "3271113",
+   "closureStatus": "closed-static-texture-witness",
+   "vstringPath": "assets/resourcesassets/ui/texture/soulessencel/tex_icon_soulessencel_1_216.png"
+  },
+  "bundleSha256": "14211e541d6054ba30072e0bf9fffa0baaf4d8e57d25edb4a31a9bed90c390c6",
+  "viewportSource": "cgPath:native-Sprite-rect",
+  "uncertaintyFlags": []
+ },
+ "numeric": {
+  "id": "10216",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     53,
+     57,
+     61,
+     65,
+     69,
+     73,
+     77,
+     81,
+     85,
+     89,
+     93,
+     97,
+     101,
+     105,
+     109,
+     113,
+     116,
+     120,
+     124,
+     128,
+     132,
+     136,
+     140,
+     144,
+     148,
+     152,
+     156,
+     160,
+     164,
+     168,
+     172,
+     176,
+     180,
+     184,
+     188,
+     192,
+     196,
+     200,
+     204,
+     208,
+     211,
+     215,
+     219,
+     223,
+     227,
+     231,
+     235,
+     239,
+     243,
+     247,
+     251,
+     255,
+     259,
+     263,
+     267,
+     271,
+     275,
+     279,
+     283,
+     287,
+     291,
+     295,
+     299,
+     303,
+     306,
+     310,
+     314,
+     318,
+     322,
+     326,
+     330,
+     334,
+     338,
+     342,
+     346,
+     350,
+     354,
+     358,
+     362,
+     366,
+     370,
+     374,
+     378,
+     382,
+     386,
+     390,
+     394,
+     398,
+     401,
+     405,
+     409,
+     413,
+     417,
+     421,
+     425,
+     429,
+     433,
+     437,
+     441,
+     445
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     12,
+     13,
+     14,
+     15,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     96,
+     97,
+     98,
+     99,
+     100
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     314,
+     337,
+     361,
+     384,
+     407,
+     431,
+     454,
+     477,
+     501,
+     524,
+     548,
+     571,
+     594,
+     618,
+     641,
+     664,
+     688,
+     711,
+     735,
+     758,
+     781,
+     805,
+     828,
+     851,
+     875,
+     898,
+     922,
+     945,
+     968,
+     992,
+     1015,
+     1038,
+     1062,
+     1085,
+     1109,
+     1132,
+     1155,
+     1179,
+     1202,
+     1225,
+     1249,
+     1272,
+     1296,
+     1319,
+     1342,
+     1366,
+     1389,
+     1412,
+     1436,
+     1459,
+     1483,
+     1506,
+     1529,
+     1553,
+     1576,
+     1599,
+     1623,
+     1646,
+     1670,
+     1693,
+     1716,
+     1740,
+     1763,
+     1786,
+     1810,
+     1833,
+     1857,
+     1880,
+     1903,
+     1927,
+     1950,
+     1973,
+     1997,
+     2020,
+     2044,
+     2067,
+     2090,
+     2114,
+     2137,
+     2160,
+     2184,
+     2207,
+     2231,
+     2254,
+     2277,
+     2301,
+     2324,
+     2347,
+     2371,
+     2394,
+     2418,
+     2441,
+     2464,
+     2488,
+     2511,
+     2534,
+     2558,
+     2581,
+     2605,
+     2628
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "1005",
+    "name": "生命加成",
+    "isRatio": true,
+    "values": [
+     315,
+     315,
+     315,
+     315,
+     404,
+     404,
+     404,
+     404,
+     404,
+     494,
+     494,
+     494,
+     494,
+     494,
+     583,
+     583,
+     583,
+     583,
+     583,
+     672,
+     672,
+     672,
+     672,
+     672,
+     761,
+     761,
+     761,
+     761,
+     761,
+     851,
+     851,
+     851,
+     851,
+     851,
+     940,
+     940,
+     940,
+     940,
+     940,
+     1029,
+     1029,
+     1029,
+     1029,
+     1029,
+     1118,
+     1118,
+     1118,
+     1118,
+     1118,
+     1208,
+     1208,
+     1208,
+     1208,
+     1208,
+     1297,
+     1297,
+     1297,
+     1297,
+     1297,
+     1386,
+     1386,
+     1386,
+     1386,
+     1386,
+     1475,
+     1475,
+     1475,
+     1475,
+     1475,
+     1565,
+     1565,
+     1565,
+     1565,
+     1565,
+     1654,
+     1654,
+     1654,
+     1654,
+     1654,
+     1743,
+     1743,
+     1743,
+     1743,
+     1743,
+     1832,
+     1832,
+     1832,
+     1832,
+     1832,
+     1922,
+     1922,
+     1922,
+     1922,
+     1922,
+     2011,
+     2011,
+     2011,
+     2011,
+     2011,
+     2100
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900780",
+    "level": 1,
+    "name": "耕种之时",
+    "description": "携带者施放星携技后，全队获得等同于携带者生命值上限6.5%的护盾。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+     },
+     {
+      "text": "6.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的护盾。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900780",
+    "level": 2,
+    "name": "耕种之时",
+    "description": "携带者施放星携技后，全队获得等同于携带者生命值上限8.1%的护盾。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+     },
+     {
+      "text": "8.1%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的护盾。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900780",
+    "level": 3,
+    "name": "耕种之时",
+    "description": "携带者施放星携技后，全队获得等同于携带者生命值上限9.8%的护盾。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+     },
+     {
+      "text": "9.8%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的护盾。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900780",
+    "level": 4,
+    "name": "耕种之时",
+    "description": "携带者施放星携技后，全队获得等同于携带者生命值上限11.4%的护盾。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+     },
+     {
+      "text": "11.4%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的护盾。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900780",
+    "level": 5,
+    "name": "耕种之时",
+    "description": "携带者施放星携技后，全队获得等同于携带者生命值上限13%的护盾。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+     },
+     {
+      "text": "13%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的护盾。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "全职业通用"
+ },
+ "skills": [
+  {
+   "id": "1900780",
+   "title": "耕种之时",
+   "body": "携带者施放星携技后，全队获得等同于携带者生命值上限6.5%的护盾。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "耕种之时",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放星携技后，全队获得等同于携带者生命值上限6.5%的护盾。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+      },
+      {
+       "text": "6.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的护盾。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放星携技后，全队获得等同于携带者生命值上限8.1%的护盾。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+      },
+      {
+       "text": "8.1%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的护盾。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放星携技后，全队获得等同于携带者生命值上限9.8%的护盾。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+      },
+      {
+       "text": "9.8%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的护盾。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放星携技后，全队获得等同于携带者生命值上限11.4%的护盾。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+      },
+      {
+       "text": "11.4%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的护盾。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放星携技后，全队获得等同于携带者生命值上限13%的护盾。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放星携技后，全队获得等同于携带者生命值上限"
+      },
+      {
+       "text": "13%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的护盾。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "全职业通用"
+  ],
+  "属性": [
+   "生命加成"
+  ]
+ }
+}

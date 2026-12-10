@@ -1,0 +1,1935 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10130",
+ "uid": "soulessence:10130",
+ "title": "女仆的疗养日",
+ "subtitle": "破坏 · 4星",
+ "summary": "难得的疗养日，女仆比平日里少了几分锐利，多了几分柔软。 「这次还承蒙您照顾了——」",
+ "body": "难得的疗养日，女仆比平日里少了几分锐利，多了几分柔软。\n「这次还承蒙您照顾了——」",
+ "category": "破坏",
+ "tags": [
+  "4星",
+  "破坏"
+ ],
+ "image": {
+  "url": "/api/media/v1/86a657e60b18fb0f85fffc7eb8f4c8727f85af77c8d45b8fd6214859fd000f19",
+  "alt": "女仆的疗养日 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/png",
+  "source": "CN_PC_2302423_soul-large"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "破坏"
+  },
+  {
+   "label": "属性",
+   "value": "破韧值"
+  },
+  {
+   "label": "基础生命",
+   "value": "322"
+  },
+  {
+   "label": "基础攻击",
+   "value": "57"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "14"
+  },
+  {
+   "label": "破韧值",
+   "value": "20"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2220"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "392"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "99"
+  },
+  {
+   "label": "80破韧值",
+   "value": "112"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10130",
+  "primaryId": "10130"
+ },
+ "soulCover": {
+  "sha256": "86a657e60b18fb0f85fffc7eb8f4c8727f85af77c8d45b8fd6214859fd000f19",
+  "sourceHandle": "native:2302423:soulessence:10130:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "2302423",
+  "bundleSha256": "9c27ea291dedd75e7f6d0c40dd98cbcee9db3095716ead52649aa891e71b1d16",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10130",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     57,
+     61,
+     65,
+     70,
+     74,
+     78,
+     82,
+     87,
+     91,
+     95,
+     99,
+     104,
+     108,
+     112,
+     116,
+     121,
+     125,
+     129,
+     133,
+     138,
+     142,
+     146,
+     150,
+     155,
+     159,
+     163,
+     167,
+     172,
+     176,
+     180,
+     184,
+     188,
+     193,
+     197,
+     201,
+     205,
+     210,
+     214,
+     218,
+     222,
+     227,
+     231,
+     235,
+     239,
+     244,
+     248,
+     252,
+     256,
+     261,
+     265,
+     269,
+     273,
+     278,
+     282,
+     286,
+     290,
+     295,
+     299,
+     303,
+     307,
+     312,
+     316,
+     320,
+     324,
+     328,
+     333,
+     337,
+     341,
+     345,
+     350,
+     354,
+     358,
+     362,
+     367,
+     371,
+     375,
+     379,
+     384,
+     388,
+     392,
+     396,
+     401,
+     405,
+     409,
+     413,
+     418,
+     422,
+     426,
+     430,
+     435,
+     439,
+     443,
+     447,
+     452,
+     456,
+     460,
+     464,
+     469,
+     473,
+     477
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     14,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     113,
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     322,
+     346,
+     370,
+     394,
+     418,
+     442,
+     466,
+     491,
+     515,
+     539,
+     563,
+     587,
+     611,
+     635,
+     659,
+     683,
+     707,
+     731,
+     755,
+     779,
+     803,
+     827,
+     851,
+     875,
+     899,
+     923,
+     947,
+     971,
+     995,
+     1019,
+     1043,
+     1067,
+     1091,
+     1115,
+     1139,
+     1163,
+     1187,
+     1211,
+     1235,
+     1259,
+     1283,
+     1307,
+     1331,
+     1355,
+     1379,
+     1403,
+     1427,
+     1451,
+     1475,
+     1499,
+     1523,
+     1547,
+     1571,
+     1595,
+     1619,
+     1643,
+     1667,
+     1691,
+     1715,
+     1739,
+     1763,
+     1787,
+     1811,
+     1835,
+     1859,
+     1883,
+     1907,
+     1931,
+     1955,
+     1980,
+     2004,
+     2028,
+     2052,
+     2076,
+     2100,
+     2124,
+     2148,
+     2172,
+     2196,
+     2220,
+     2244,
+     2268,
+     2292,
+     2316,
+     2340,
+     2364,
+     2388,
+     2412,
+     2436,
+     2460,
+     2484,
+     2508,
+     2532,
+     2556,
+     2580,
+     2604,
+     2628,
+     2652,
+     2676,
+     2700
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "values": [
+     20,
+     20,
+     20,
+     20,
+     26,
+     26,
+     26,
+     26,
+     26,
+     32,
+     32,
+     32,
+     32,
+     32,
+     37,
+     37,
+     37,
+     37,
+     37,
+     43,
+     43,
+     43,
+     43,
+     43,
+     49,
+     49,
+     49,
+     49,
+     49,
+     55,
+     55,
+     55,
+     55,
+     55,
+     60,
+     60,
+     60,
+     60,
+     60,
+     66,
+     66,
+     66,
+     66,
+     66,
+     72,
+     72,
+     72,
+     72,
+     72,
+     78,
+     78,
+     78,
+     78,
+     78,
+     83,
+     83,
+     83,
+     83,
+     83,
+     89,
+     89,
+     89,
+     89,
+     89,
+     95,
+     95,
+     95,
+     95,
+     95,
+     101,
+     101,
+     101,
+     101,
+     101,
+     106,
+     106,
+     106,
+     106,
+     106,
+     112,
+     112,
+     112,
+     112,
+     112,
+     118,
+     118,
+     118,
+     118,
+     118,
+     124,
+     124,
+     124,
+     124,
+     124,
+     129,
+     129,
+     129,
+     129,
+     129,
+     135
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900280",
+    "level": 1,
+    "name": "女仆的疗养日",
+    "description": "携带者造成雷属性伤害时，自身重击伤害提高12%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+     },
+     {
+      "text": "12%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900280",
+    "level": 2,
+    "name": "女仆的疗养日",
+    "description": "携带者造成雷属性伤害时，自身重击伤害提高15%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900280",
+    "level": 3,
+    "name": "女仆的疗养日",
+    "description": "携带者造成雷属性伤害时，自身重击伤害提高18%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+     },
+     {
+      "text": "18%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900280",
+    "level": 4,
+    "name": "女仆的疗养日",
+    "description": "携带者造成雷属性伤害时，自身重击伤害提高21%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+     },
+     {
+      "text": "21%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900280",
+    "level": 5,
+    "name": "女仆的疗养日",
+    "description": "携带者造成雷属性伤害时，自身重击伤害提高24%，持续5秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+     },
+     {
+      "text": "24%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续5秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "破坏"
+ },
+ "skills": [
+  {
+   "id": "1900280",
+   "title": "女仆的疗养日",
+   "body": "携带者造成雷属性伤害时，自身重击伤害提高12%，持续5秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "女仆的疗养日",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者造成雷属性伤害时，自身重击伤害提高12%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+      },
+      {
+       "text": "12%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者造成雷属性伤害时，自身重击伤害提高15%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者造成雷属性伤害时，自身重击伤害提高18%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+      },
+      {
+       "text": "18%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者造成雷属性伤害时，自身重击伤害提高21%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+      },
+      {
+       "text": "21%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者造成雷属性伤害时，自身重击伤害提高24%，持续5秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者造成雷属性伤害时，自身重击伤害提高"
+      },
+      {
+       "text": "24%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续5秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "713000",
+  "title": "女仆的疗养日",
+  "sourceRowCount": 13,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "71300001",
+       "speaker": "姬瑟贝露",
+       "text": "唔？",
+       "audio": [
+        {
+         "url": "/api/media/v1/a9387de7b91bb43329dc1efef58dfddb6af51659e840538fea9fe2abe8bc6290?offset=481782&length=2167",
+         "label": "中文语音",
+         "duration": 0.567646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71300002",
+       "speaker": "姬瑟贝露",
+       "text": "…我以为您已经过了随便闯入别人房间的年纪。",
+       "audio": [
+        {
+         "url": "/api/media/v1/33f28fb57459016f43f9fc643fd793e94b15cd4274d6c9e0d12f71a1662ff87e?offset=929349&length=12290",
+         "label": "中文语音",
+         "duration": 3.012896,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "抱歉，我急着把药剂送来…",
+       "next": "3:0"
+      },
+      {
+       "text": "你、你换衣服吧，我去外面等。",
+       "next": "3:0"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71300003",
+       "speaker": "姬瑟贝露",
+       "text": "不用了，您就在房间里吧。既然已经看到了，也没有什么必要遮遮掩掩的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=357517&length=26387",
+         "label": "中文语音",
+         "duration": 7.334833,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71300004",
+       "speaker": "姬瑟贝露",
+       "text": "而且我只是稍微有些疲惫，还不至于需要您如此大惊小怪…唔。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f0ce57511ae81f93c41f7d0c06d74b05d4bbb0b84539ecc7e4b01edb54e16cdd?offset=125442&length=25403",
+         "label": "中文语音",
+         "duration": 7.134771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0",
+     "choices": [
+      {
+       "text": "可不是「稍微有些疲惫」的程度。",
+       "next": "5:0"
+      }
+     ]
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71300005",
+       "speaker": "姬瑟贝露",
+       "text": "还请您放心，这样的状态属于正常范围。",
+       "audio": [
+        {
+         "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=820259&length=14816",
+         "label": "中文语音",
+         "duration": 3.982958,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71300006",
+       "speaker": "姬瑟贝露",
+       "text": "不过，既然您已经把药剂送来了，那就放在桌上吧。我会酌情考虑是否使用。",
+       "audio": [
+        {
+         "url": "/api/media/v1/0179479daa76012fe914a0e6e4efa571accfc4bab25c773b719d33936604452e?offset=613688&length=25954",
+         "label": "中文语音",
+         "duration": 6.926417,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71300007",
+       "speaker": "姬瑟贝露",
+       "text": "另外，我是女仆，您才是我服侍的对象，不需要过度关心我。",
+       "audio": [
+        {
+         "url": "/api/media/v1/429b286f1927ce68ff0e03afc7084be410049c60cc029448f6830af5ac833533?offset=631925&length=25394",
+         "label": "中文语音",
+         "duration": 7.002708,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "choices": [
+      {
+       "text": "跟身份没有关系吧。",
+       "next": "8:0"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71300008",
+       "speaker": "姬瑟贝露",
+       "text": "…谢谢。",
+       "audio": [
+        {
+         "url": "/api/media/v1/a695958058490c283a964f2aba35be3fb21d5328018f5e7dfab9d7a15b28e78b?offset=468021&length=2968",
+         "label": "中文语音",
+         "duration": 0.743604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "choices": [
+      {
+       "text": "你刚才…说了「谢谢」？",
+       "next": "9:0"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71300009",
+       "speaker": "姬瑟贝露",
+       "text": "毕竟您特意跑了一趟，我总该表示一下感谢…虽然您的冒失行为依然令人头疼。",
+       "audio": [
+        {
+         "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1172823&length=29102",
+         "label": "中文语音",
+         "duration": 7.734313,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71300010",
+       "speaker": "姬瑟贝露",
+       "text": "…不过，我并不讨厌这样的感觉。",
+       "audio": [
+        {
+         "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=58129&length=11740",
+         "label": "中文语音",
+         "duration": 3.332792,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0",
+     "visuals": [
+      {
+       "id": "42b4044a187943c1b17384a6",
+       "kind": "spine",
+       "url": "/api/media/v1/80925b8af6c79e091e3db97a8e2241f72bf83c80c8dd36648586a0b539005dd8",
+       "posterUrl": "/api/media/v1/bac3104263203bc3f1952859f5edc650d6010763871432b6585b14b7d061e4ed",
+       "duration": 6.000000238418579,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action4_to_action3",
+        "action3_loop"
+       ],
+       "storyId": "713000",
+       "fragmentId": "10",
+       "visualKey": "spine:spi_112001_130_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71300011",
+       "speaker": "姬瑟贝露",
+       "text": "这次还承蒙您照顾了——",
+       "audio": [
+        {
+         "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=339503&length=9400",
+         "label": "中文语音",
+         "duration": 2.443646,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0",
+     "visuals": [
+      {
+       "id": "4f4caf5be9e8b87c13dc6c71",
+       "kind": "spine",
+       "url": "/api/media/v1/3639ad430d83cb2b5b0abe32e95146cb84d61da68aa502ffdd6d574edfefb8cd",
+       "posterUrl": "/api/media/v1/1cd7f90585091b3350505583dd5512d9d26bd487bcb9ef66212c030d72995f30",
+       "duration": 6.000000238418579,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action3_end",
+        "idle_normal"
+       ],
+       "storyId": "713000",
+       "fragmentId": "11",
+       "visualKey": "spine:spi_112001_130_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71300012",
+       "speaker": "姬瑟贝露",
+       "text": "谢谢，星临者。",
+       "audio": [
+        {
+         "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=504638&length=8248",
+         "label": "中文语音",
+         "duration": 2.415292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71300013",
+       "speaker": "旁白",
+       "text": "窗外的风轻轻拂过，姬瑟贝露端起药剂，慢慢喝下。\n你知道药剂并不好闻，但此时，姬瑟贝露却露出了——\n罕见的柔和微笑。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "edb6ddc7003425add001fa1aebde8a48a8a71fdbf2ded474aa3ba3c2ece45743"
+  },
+  "optionCount": 5,
+  "lines": [
+   {
+    "id": "71300001",
+    "speaker": "姬瑟贝露",
+    "text": "唔？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_01_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/a9387de7b91bb43329dc1efef58dfddb6af51659e840538fea9fe2abe8bc6290?offset=481782&length=2167",
+      "label": "中文语音",
+      "duration": 0.567646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300002",
+    "speaker": "姬瑟贝露",
+    "text": "…我以为您已经过了随便闯入别人房间的年纪。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "抱歉，我急着把药剂送来…"
+     },
+     {
+      "slot": 1,
+      "text": "你、你换衣服吧，我去外面等。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_130_02_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/33f28fb57459016f43f9fc643fd793e94b15cd4274d6c9e0d12f71a1662ff87e?offset=929349&length=12290",
+      "label": "中文语音",
+      "duration": 3.012896,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300003",
+    "speaker": "姬瑟贝露",
+    "text": "不用了，您就在房间里吧。既然已经看到了，也没有什么必要遮遮掩掩的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_03_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=357517&length=26387",
+      "label": "中文语音",
+      "duration": 7.334833,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300004",
+    "speaker": "姬瑟贝露",
+    "text": "而且我只是稍微有些疲惫，还不至于需要您如此大惊小怪…唔。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "可不是「稍微有些疲惫」的程度。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_130_04_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/f0ce57511ae81f93c41f7d0c06d74b05d4bbb0b84539ecc7e4b01edb54e16cdd?offset=125442&length=25403",
+      "label": "中文语音",
+      "duration": 7.134771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300005",
+    "speaker": "姬瑟贝露",
+    "text": "还请您放心，这样的状态属于正常范围。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_05_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=820259&length=14816",
+      "label": "中文语音",
+      "duration": 3.982958,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300006",
+    "speaker": "姬瑟贝露",
+    "text": "不过，既然您已经把药剂送来了，那就放在桌上吧。我会酌情考虑是否使用。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_06_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/0179479daa76012fe914a0e6e4efa571accfc4bab25c773b719d33936604452e?offset=613688&length=25954",
+      "label": "中文语音",
+      "duration": 6.926417,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300007",
+    "speaker": "姬瑟贝露",
+    "text": "另外，我是女仆，您才是我服侍的对象，不需要过度关心我。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "跟身份没有关系吧。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_130_07_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/429b286f1927ce68ff0e03afc7084be410049c60cc029448f6830af5ac833533?offset=631925&length=25394",
+      "label": "中文语音",
+      "duration": 7.002708,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300008",
+    "speaker": "姬瑟贝露",
+    "text": "…谢谢。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "你刚才…说了「谢谢」？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_130_08_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/a695958058490c283a964f2aba35be3fb21d5328018f5e7dfab9d7a15b28e78b?offset=468021&length=2968",
+      "label": "中文语音",
+      "duration": 0.743604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300009",
+    "speaker": "姬瑟贝露",
+    "text": "毕竟您特意跑了一趟，我总该表示一下感谢…虽然您的冒失行为依然令人头疼。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_09_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1172823&length=29102",
+      "label": "中文语音",
+      "duration": 7.734313,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300010",
+    "speaker": "姬瑟贝露",
+    "text": "…不过，我并不讨厌这样的感觉。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_10_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=58129&length=11740",
+      "label": "中文语音",
+      "duration": 3.332792,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300011",
+    "speaker": "姬瑟贝露",
+    "text": "这次还承蒙您照顾了——",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_11_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=339503&length=9400",
+      "label": "中文语音",
+      "duration": 2.443646,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300012",
+    "speaker": "姬瑟贝露",
+    "text": "谢谢，星临者。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_130_12_112001",
+    "audio": [
+     {
+      "url": "/api/media/v1/6220128ce41c9899c02349317bd705852bc0ee2d5b807c6136da16bdd988fd22?offset=504638&length=8248",
+      "label": "中文语音",
+      "duration": 2.415292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "71300013",
+    "speaker": "旁白",
+    "text": "窗外的风轻轻拂过，姬瑟贝露端起药剂，慢慢喝下。\n你知道药剂并不好闻，但此时，姬瑟贝露却露出了——\n罕见的柔和微笑。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10130",
+   "storyId": "713000",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "姬瑟贝露-女仆的疗养日",
+   "href": "/reading/9000023"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "破坏"
+  ],
+  "属性": [
+   "破韧值"
+  ]
+ }
+}

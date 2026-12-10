@@ -1,0 +1,1399 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10220",
+ "uid": "soulessence:10220",
+ "title": "捕捉「闪亮」",
+ "subtitle": "全职业通用 · 5星",
+ "summary": "寻宝探险队队员的眼中，处处都是闪亮的宝藏。 寻宝…出发！",
+ "body": "寻宝探险队队员的眼中，处处都是闪亮的宝藏。\n寻宝…出发！",
+ "category": "全职业通用",
+ "tags": [
+  "5星",
+  "全职业通用"
+ ],
+ "image": {
+  "url": "/api/media/v1/c15f869e0d5a62b289e53c5d6d21484f02d935d0a1ea1ec157c79cf048613976",
+  "alt": "捕捉「闪亮」 · 灵子原生大图",
+  "width": 2560,
+  "height": 1440,
+  "contentType": "image/png",
+  "source": "CN_PC_3217420_soul-large",
+  "sourcePackageVersion": "3217420"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "属性",
+   "value": "攻击加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "352"
+  },
+  {
+   "label": "基础攻击",
+   "value": "66"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "16"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2427"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "456"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "112"
+  },
+  {
+   "label": "职业",
+   "value": "全职业通用"
+  },
+  {
+   "label": "攻击加成",
+   "value": "3.08%"
+  },
+  {
+   "label": "80攻击加成",
+   "value": "17.02%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10220",
+  "primaryId": "10220"
+ },
+ "soulCover": {
+  "sha256": "c15f869e0d5a62b289e53c5d6d21484f02d935d0a1ea1ec157c79cf048613976",
+  "sourceHandle": "native:2302423:soulessence:10220:cgPath",
+  "sourceType": "soulessence-native-static",
+  "sourcePackageVersion": "3217420",
+  "renderSourcePackageVersion": "2302423",
+  "renderSourceHandle": "native:2302423:soulessence:10220:cgPath",
+  "samePixelVerification": {
+   "method": "rgba-alpha0-exact",
+   "source": "CN_PC_3217420_soul-large",
+   "sourcePackageVersion": "3217420",
+   "exportClientVersion": "3271113",
+   "closureStatus": "closed-static-texture-witness",
+   "vstringPath": "assets/resourcesassets/ui/texture/soulessencel/tex_icon_soulessencel_1_220.png"
+  },
+  "bundleSha256": "ed3e3127b2faa7440b621e5af2bee61fa1890611784cf456740bad40b9a10eab",
+  "viewportSource": "cgPath:native-Sprite-rect",
+  "uncertaintyFlags": []
+ },
+ "numeric": {
+  "id": "10220",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     66,
+     71,
+     76,
+     81,
+     86,
+     91,
+     96,
+     101,
+     106,
+     111,
+     116,
+     121,
+     126,
+     130,
+     135,
+     140,
+     145,
+     150,
+     155,
+     160,
+     165,
+     170,
+     175,
+     180,
+     185,
+     190,
+     195,
+     200,
+     204,
+     209,
+     214,
+     219,
+     224,
+     229,
+     234,
+     239,
+     244,
+     249,
+     254,
+     259,
+     264,
+     269,
+     274,
+     279,
+     283,
+     288,
+     293,
+     298,
+     303,
+     308,
+     313,
+     318,
+     323,
+     328,
+     333,
+     338,
+     343,
+     348,
+     353,
+     358,
+     362,
+     367,
+     372,
+     377,
+     382,
+     387,
+     392,
+     397,
+     402,
+     407,
+     412,
+     417,
+     422,
+     427,
+     432,
+     437,
+     441,
+     446,
+     451,
+     456,
+     461,
+     466,
+     471,
+     476,
+     481,
+     486,
+     491,
+     496,
+     501,
+     506,
+     511,
+     516,
+     520,
+     525,
+     530,
+     535,
+     540,
+     545,
+     550,
+     555
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     16,
+     17,
+     19,
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     34,
+     36,
+     37,
+     38,
+     39,
+     40,
+     42,
+     43,
+     44,
+     45,
+     46,
+     48,
+     49,
+     50,
+     51,
+     53,
+     54,
+     55,
+     56,
+     57,
+     59,
+     60,
+     61,
+     62,
+     63,
+     65,
+     66,
+     67,
+     68,
+     69,
+     71,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     79,
+     80,
+     82,
+     83,
+     84,
+     85,
+     86,
+     88,
+     89,
+     90,
+     91,
+     92,
+     94,
+     95,
+     96,
+     97,
+     98,
+     100,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     108,
+     109,
+     111,
+     112,
+     113,
+     114,
+     115,
+     117,
+     118,
+     119,
+     120,
+     121,
+     123,
+     124,
+     125,
+     126,
+     128,
+     129,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     352,
+     379,
+     405,
+     431,
+     458,
+     484,
+     510,
+     536,
+     563,
+     589,
+     615,
+     641,
+     668,
+     694,
+     720,
+     746,
+     773,
+     799,
+     825,
+     851,
+     878,
+     904,
+     930,
+     956,
+     983,
+     1009,
+     1035,
+     1061,
+     1088,
+     1114,
+     1140,
+     1166,
+     1193,
+     1219,
+     1245,
+     1272,
+     1298,
+     1324,
+     1350,
+     1377,
+     1403,
+     1429,
+     1455,
+     1482,
+     1508,
+     1534,
+     1560,
+     1587,
+     1613,
+     1639,
+     1665,
+     1692,
+     1718,
+     1744,
+     1770,
+     1797,
+     1823,
+     1849,
+     1875,
+     1902,
+     1928,
+     1954,
+     1980,
+     2007,
+     2033,
+     2059,
+     2085,
+     2112,
+     2138,
+     2164,
+     2191,
+     2217,
+     2243,
+     2269,
+     2296,
+     2322,
+     2348,
+     2374,
+     2401,
+     2427,
+     2453,
+     2479,
+     2506,
+     2532,
+     2558,
+     2584,
+     2611,
+     2637,
+     2663,
+     2689,
+     2716,
+     2742,
+     2768,
+     2794,
+     2821,
+     2847,
+     2873,
+     2899,
+     2926,
+     2952
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "1001",
+    "name": "攻击加成",
+    "isRatio": true,
+    "values": [
+     308,
+     308,
+     308,
+     308,
+     395,
+     395,
+     395,
+     395,
+     395,
+     482,
+     482,
+     482,
+     482,
+     482,
+     569,
+     569,
+     569,
+     569,
+     569,
+     656,
+     656,
+     656,
+     656,
+     656,
+     743,
+     743,
+     743,
+     743,
+     743,
+     830,
+     830,
+     830,
+     830,
+     830,
+     917,
+     917,
+     917,
+     917,
+     917,
+     1005,
+     1005,
+     1005,
+     1005,
+     1005,
+     1092,
+     1092,
+     1092,
+     1092,
+     1092,
+     1179,
+     1179,
+     1179,
+     1179,
+     1179,
+     1266,
+     1266,
+     1266,
+     1266,
+     1266,
+     1353,
+     1353,
+     1353,
+     1353,
+     1353,
+     1440,
+     1440,
+     1440,
+     1440,
+     1440,
+     1527,
+     1527,
+     1527,
+     1527,
+     1527,
+     1614,
+     1614,
+     1614,
+     1614,
+     1614,
+     1702,
+     1702,
+     1702,
+     1702,
+     1702,
+     1789,
+     1789,
+     1789,
+     1789,
+     1789,
+     1876,
+     1876,
+     1876,
+     1876,
+     1876,
+     1963,
+     1963,
+     1963,
+     1963,
+     1963,
+     2050
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1901120",
+    "level": 1,
+    "name": "捕捉「闪亮」",
+    "description": "携带者进入战斗后，自身攻击力提高16%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者进入战斗后，自身攻击力提高"
+     },
+     {
+      "text": "16%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1901120",
+    "level": 2,
+    "name": "捕捉「闪亮」",
+    "description": "携带者进入战斗后，自身攻击力提高20%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者进入战斗后，自身攻击力提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1901120",
+    "level": 3,
+    "name": "捕捉「闪亮」",
+    "description": "携带者进入战斗后，自身攻击力提高24%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者进入战斗后，自身攻击力提高"
+     },
+     {
+      "text": "24%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1901120",
+    "level": 4,
+    "name": "捕捉「闪亮」",
+    "description": "携带者进入战斗后，自身攻击力提高28%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者进入战斗后，自身攻击力提高"
+     },
+     {
+      "text": "28%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1901120",
+    "level": 5,
+    "name": "捕捉「闪亮」",
+    "description": "携带者进入战斗后，自身攻击力提高32%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+    "descriptionRuns": [
+     {
+      "text": "携带者进入战斗后，自身攻击力提高"
+     },
+     {
+      "text": "32%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "全职业通用"
+ },
+ "skills": [
+  {
+   "id": "1901120",
+   "title": "捕捉「闪亮」",
+   "body": "携带者进入战斗后，自身攻击力提高16%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "捕捉「闪亮」",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者进入战斗后，自身攻击力提高16%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者进入战斗后，自身攻击力提高"
+      },
+      {
+       "text": "16%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者进入战斗后，自身攻击力提高20%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者进入战斗后，自身攻击力提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者进入战斗后，自身攻击力提高24%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者进入战斗后，自身攻击力提高"
+      },
+      {
+       "text": "24%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者进入战斗后，自身攻击力提高28%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者进入战斗后，自身攻击力提高"
+      },
+      {
+       "text": "28%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者进入战斗后，自身攻击力提高32%；受到伤害时，失去此效果；2秒后再次获得此效果。",
+     "descriptionRuns": [
+      {
+       "text": "携带者进入战斗后，自身攻击力提高"
+      },
+      {
+       "text": "32%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "；受到伤害时，失去此效果；2秒后再次获得此效果。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "全职业通用"
+  ],
+  "属性": [
+   "攻击加成"
+  ]
+ }
+}

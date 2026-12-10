@@ -1,0 +1,2426 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10032",
+ "uid": "soulessence:10032",
+ "title": "唤灵",
+ "subtitle": "赋予 · 5星",
+ "summary": "过去与现在交织，心灵与心灵触碰， 少女的祈愿得到回应。 这份回应，也将化作她的勇气，陪伴她不断前行——",
+ "body": "过去与现在交织，心灵与心灵触碰，\n少女的祈愿得到回应。\n这份回应，也将化作她的勇气，陪伴她不断前行——",
+ "category": "赋予",
+ "tags": [
+  "5星",
+  "赋予"
+ ],
+ "image": {
+  "url": "/api/media/v1/ad4e54e5878e220307670486eea506e9d7deb7a54a0a6caeb34ab524a59262d2",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 1793928,
+  "sha256": "ad4e54e5878e220307670486eea506e9d7deb7a54a0a6caeb34ab524a59262d2",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "唤灵 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "赋予"
+  },
+  {
+   "label": "属性",
+   "value": "生命加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "443"
+  },
+  {
+   "label": "基础攻击",
+   "value": "76"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "80基础生命",
+   "value": "3048"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "522"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "生命加成",
+   "value": "4.5%"
+  },
+  {
+   "label": "80生命加成",
+   "value": "24.9%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10032",
+  "primaryId": "10032"
+ },
+ "soulCover": {
+  "sha256": "ad4e54e5878e220307670486eea506e9d7deb7a54a0a6caeb34ab524a59262d2",
+  "sourceHandle": "native:3271113:soulessence:10032:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:CubismModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10032",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     76,
+     81,
+     87,
+     93,
+     98,
+     104,
+     110,
+     115,
+     121,
+     127,
+     132,
+     138,
+     144,
+     149,
+     155,
+     161,
+     166,
+     172,
+     177,
+     183,
+     189,
+     194,
+     200,
+     206,
+     211,
+     217,
+     223,
+     228,
+     234,
+     240,
+     245,
+     251,
+     257,
+     262,
+     268,
+     274,
+     279,
+     285,
+     290,
+     296,
+     302,
+     307,
+     313,
+     319,
+     324,
+     330,
+     336,
+     341,
+     347,
+     353,
+     358,
+     364,
+     370,
+     375,
+     381,
+     386,
+     392,
+     398,
+     403,
+     409,
+     415,
+     420,
+     426,
+     432,
+     437,
+     443,
+     449,
+     454,
+     460,
+     466,
+     471,
+     477,
+     482,
+     488,
+     494,
+     499,
+     505,
+     511,
+     516,
+     522,
+     528,
+     533,
+     539,
+     545,
+     550,
+     556,
+     562,
+     567,
+     573,
+     579,
+     584,
+     590,
+     595,
+     601,
+     607,
+     612,
+     618,
+     624,
+     629,
+     635
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     443,
+     476,
+     509,
+     542,
+     575,
+     608,
+     641,
+     674,
+     707,
+     740,
+     773,
+     806,
+     839,
+     872,
+     904,
+     937,
+     970,
+     1003,
+     1036,
+     1069,
+     1102,
+     1135,
+     1168,
+     1201,
+     1234,
+     1267,
+     1300,
+     1333,
+     1366,
+     1399,
+     1432,
+     1465,
+     1498,
+     1531,
+     1564,
+     1597,
+     1630,
+     1663,
+     1696,
+     1729,
+     1762,
+     1795,
+     1828,
+     1861,
+     1894,
+     1927,
+     1960,
+     1993,
+     2026,
+     2059,
+     2092,
+     2125,
+     2158,
+     2191,
+     2224,
+     2257,
+     2290,
+     2323,
+     2356,
+     2389,
+     2422,
+     2455,
+     2488,
+     2521,
+     2554,
+     2587,
+     2620,
+     2653,
+     2686,
+     2719,
+     2752,
+     2784,
+     2817,
+     2850,
+     2883,
+     2916,
+     2949,
+     2982,
+     3015,
+     3048,
+     3081,
+     3114,
+     3147,
+     3180,
+     3213,
+     3246,
+     3279,
+     3312,
+     3345,
+     3378,
+     3411,
+     3444,
+     3477,
+     3510,
+     3543,
+     3576,
+     3609,
+     3642,
+     3675,
+     3708
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "1005",
+    "name": "生命加成",
+    "isRatio": true,
+    "values": [
+     450,
+     450,
+     450,
+     450,
+     578,
+     578,
+     578,
+     578,
+     578,
+     705,
+     705,
+     705,
+     705,
+     705,
+     833,
+     833,
+     833,
+     833,
+     833,
+     960,
+     960,
+     960,
+     960,
+     960,
+     1088,
+     1088,
+     1088,
+     1088,
+     1088,
+     1215,
+     1215,
+     1215,
+     1215,
+     1215,
+     1343,
+     1343,
+     1343,
+     1343,
+     1343,
+     1470,
+     1470,
+     1470,
+     1470,
+     1470,
+     1598,
+     1598,
+     1598,
+     1598,
+     1598,
+     1725,
+     1725,
+     1725,
+     1725,
+     1725,
+     1853,
+     1853,
+     1853,
+     1853,
+     1853,
+     1980,
+     1980,
+     1980,
+     1980,
+     1980,
+     2108,
+     2108,
+     2108,
+     2108,
+     2108,
+     2235,
+     2235,
+     2235,
+     2235,
+     2235,
+     2363,
+     2363,
+     2363,
+     2363,
+     2363,
+     2490,
+     2490,
+     2490,
+     2490,
+     2490,
+     2618,
+     2618,
+     2618,
+     2618,
+     2618,
+     2745,
+     2745,
+     2745,
+     2745,
+     2745,
+     2873,
+     2873,
+     2873,
+     2873,
+     2873,
+     3000
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900340",
+    "level": 1,
+    "name": "唤灵",
+    "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限13%的生命值，攻击力提高13%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+     },
+     {
+      "text": "13%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的生命值，攻击力提高"
+     },
+     {
+      "text": "13%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900340",
+    "level": 2,
+    "name": "唤灵",
+    "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限16.25%的生命值，攻击力提高16.25%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+     },
+     {
+      "text": "16.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的生命值，攻击力提高"
+     },
+     {
+      "text": "16.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900340",
+    "level": 3,
+    "name": "唤灵",
+    "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限19.5%的生命值，攻击力提高19.5%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+     },
+     {
+      "text": "19.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的生命值，攻击力提高"
+     },
+     {
+      "text": "19.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900340",
+    "level": 4,
+    "name": "唤灵",
+    "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限22.75%的生命值，攻击力提高22.75%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+     },
+     {
+      "text": "22.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的生命值，攻击力提高"
+     },
+     {
+      "text": "22.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900340",
+    "level": 5,
+    "name": "唤灵",
+    "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限26%的生命值，攻击力提高26%，持续24秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+     },
+     {
+      "text": "26%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "的生命值，攻击力提高"
+     },
+     {
+      "text": "26%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续24秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "赋予"
+ },
+ "skills": [
+  {
+   "id": "1900340",
+   "title": "唤灵",
+   "body": "携带者施放留场型星携技后，全队恢复携带者生命值上限13%的生命值，攻击力提高13%，持续24秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "唤灵",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限13%的生命值，攻击力提高13%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+      },
+      {
+       "text": "13%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的生命值，攻击力提高"
+      },
+      {
+       "text": "13%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限16.25%的生命值，攻击力提高16.25%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+      },
+      {
+       "text": "16.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的生命值，攻击力提高"
+      },
+      {
+       "text": "16.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限19.5%的生命值，攻击力提高19.5%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+      },
+      {
+       "text": "19.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的生命值，攻击力提高"
+      },
+      {
+       "text": "19.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限22.75%的生命值，攻击力提高22.75%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+      },
+      {
+       "text": "22.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的生命值，攻击力提高"
+      },
+      {
+       "text": "22.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者施放留场型星携技后，全队恢复携带者生命值上限26%的生命值，攻击力提高26%，持续24秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者施放留场型星携技后，全队恢复携带者生命值上限"
+      },
+      {
+       "text": "26%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "的生命值，攻击力提高"
+      },
+      {
+       "text": "26%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续24秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "703200",
+  "title": "唤灵",
+  "sourceRowCount": 24,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "34:0",
+   "nodes": {
+    "34:0": {
+     "lines": [
+      {
+       "id": "70320001",
+       "speaker": "璐璐卡",
+       "text": "我能感受到，先祖之灵正在聚集…",
+       "audio": [
+        {
+         "url": "/api/media/v1/36afbc171f3bab815fc00b354876284b7fcfc4a0ba03377e93d7a3c09878a732?offset=688075&length=15889",
+         "label": "中文语音",
+         "duration": 4.411458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "1:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_108002_032_usm:703200:34",
+       "kind": "video",
+       "url": "/api/video/v1/fda9fd8d1a5b99b91e50ddfff64006ebb9f6cac551a335d8ef625e869b3cedf8",
+       "posterUrl": "/api/media/v1/40b1651b978b3d9552be146272e1f9c4483ed79eb7072cb5924139b9f39454cf",
+       "duration": 25.733,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "703200",
+       "fragmentId": "34",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:fda9fd8d1a5b99b91e50ddfff64006ebb9f6cac551a335d8ef625e869b3cedf8",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "2f1267d8a2b6a8c6d434bad0f9f6340697da5d7db47e044f56fcf1fe9a2d2b3e",
+         "ivfSha256": "6ead08f991f1bb57c4723d48ec54f3f7fabea3611cb6ff3f890a7854b67b35ff",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "1:0": {
+     "lines": [
+      {
+       "id": "70320002",
+       "speaker": "璐璐卡",
+       "text": "栖息于山谷之中的灵啊…请把你想传达的话说给我听吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/b61e27bc7f37843d977694e9f8858f8061b0ab155dab5397c5d7c4462e280c0f?offset=757698&length=25790",
+         "label": "中文语音",
+         "duration": 6.910333,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70320003",
+       "speaker": "璐璐卡",
+       "text": "虽然我还是个不够成熟的萨满…但我会尽我所能，去守护这片土地。",
+       "audio": [
+        {
+         "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=766777&length=27291",
+         "label": "中文语音",
+         "duration": 7.534229,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70320004",
+       "speaker": "璐璐卡",
+       "text": "欸…是这样吗…？",
+       "audio": [
+        {
+         "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=103702&length=10517",
+         "label": "中文语音",
+         "duration": 2.718708,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70320005",
+       "speaker": "璐璐卡",
+       "text": "好…我明白了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=449846&length=9304",
+         "label": "中文语音",
+         "duration": 2.774938,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "choices": [
+      {
+       "text": "（狼…在和璐璐卡说什么呢？）",
+       "next": "7:0"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70320006",
+       "speaker": "璐璐卡",
+       "text": "你说「大家都很健康、平安…」？",
+       "audio": [
+        {
+         "url": "/api/media/v1/a695958058490c283a964f2aba35be3fb21d5328018f5e7dfab9d7a15b28e78b?offset=562518&length=13770",
+         "label": "中文语音",
+         "duration": 3.855104,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70320007",
+       "speaker": "璐璐卡",
+       "text": "太好了。只要大家无事，我就很开心了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=144672&length=18334",
+         "label": "中文语音",
+         "duration": 5.143771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70320008",
+       "speaker": "璐璐卡",
+       "text": "把我叫来是为了「说别的事…」？",
+       "audio": [
+        {
+         "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=967109&length=13511",
+         "label": "中文语音",
+         "duration": 3.646792,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70320009",
+       "speaker": "璐璐卡",
+       "text": "嗯…嗯…咦？不，我并没有…请讲吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/8cac06bc7a86642c649bd94b0f6a6a43ab06231344af164fa3ab2c231cc32bc9?offset=663020&length=21397",
+         "label": "中文语音",
+         "duration": 6.890979,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "27:0"
+    },
+    "27:0": {
+     "lines": [
+      {
+       "id": "70320010",
+       "speaker": "璐璐卡",
+       "text": "「你已经…做得足够好了…」",
+       "audio": [
+        {
+         "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=397017&length=11380",
+         "label": "中文语音",
+         "duration": 2.766479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70320011",
+       "speaker": "璐璐卡",
+       "text": "呜…",
+       "audio": [
+        {
+         "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1051883&length=4383",
+         "label": "中文语音",
+         "duration": 1.266042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0",
+     "choices": [
+      {
+       "text": "感觉璐璐卡能和它一直聊下去呢。",
+       "next": "14:0"
+      }
+     ]
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70320012",
+       "speaker": "璐璐卡",
+       "text": "是啊…我也好希望这样的时间能够再久一点。",
+       "audio": [
+        {
+         "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=434135&length=23216",
+         "label": "中文语音",
+         "duration": 6.614833,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70320013",
+       "speaker": "璐璐卡",
+       "text": "「不止是我，村子的大家也是璐璐卡永远的同伴…还有，现在站在你身旁的星临者…」",
+       "audio": [
+        {
+         "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=479204&length=36108",
+         "label": "中文语音",
+         "duration": 9.430229,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70320014",
+       "speaker": "璐璐卡",
+       "text": "嗯，我清楚的，我也要回去了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/25610b8e1ba198feef69dfad406de505fbf083a77d7650fee49230af50dabd14?offset=667916&length=14765",
+         "label": "中文语音",
+         "duration": 4.4845,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70320015",
+       "speaker": "璐璐卡",
+       "text": "谢谢你，能和我说这些。我似乎…更加明确自己今后要做什么了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=327036&length=27149",
+         "label": "中文语音",
+         "duration": 7.51025,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0",
+     "visuals": [
+      {
+       "id": "92a13ed87a620e42e662316e",
+       "kind": "live2d",
+       "url": "/api/media/v1/d0aaf1f5f268f427bbf5cb94dc48f73710749e6bc615e43e1e4801d0cc5da43d",
+       "posterUrl": "/api/media/v1/0950f41b31ea70169fc1187f2a99b9ea7c9577d3397e64a9462b66c0a853a26f",
+       "duration": 12.052499930063885,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action10_end",
+        "idle_normal"
+       ],
+       "storyId": "703200",
+       "fragmentId": "17",
+       "visualKey": "live2d:l2d_108002_032",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70320016",
+       "speaker": "璐璐卡",
+       "text": "星临者，我有一个请求…",
+       "audio": [
+        {
+         "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=354185&length=10466",
+         "label": "中文语音",
+         "duration": 3.012083,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0",
+     "choices": [
+      {
+       "text": "尽管说来听听吧。",
+       "next": "20:0"
+      }
+     ]
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "70320017",
+       "speaker": "璐璐卡",
+       "text": "我知道自己还不成熟，每当我想保护大家的时候，却在不知不觉间被大家保护了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=334868&length=32848",
+         "label": "中文语音",
+         "duration": 8.441479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "22:0",
+     "visuals": [
+      {
+       "id": "7101f3fa93e28273d72c8f66",
+       "kind": "live2d",
+       "url": "/api/media/v1/f87e3257cfde58eae3c2f06bc7495dc49b54b0b0ee7fc85f7e48cac98d052686",
+       "posterUrl": "/api/media/v1/7341c27bdcc1a0c06f2f8176e0157ab6826f27989c863d804a6144252f8d379d",
+       "duration": 8.883333333333333,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action11_end",
+        "idle_normal"
+       ],
+       "storyId": "703200",
+       "fragmentId": "20",
+       "visualKey": "live2d:l2d_108002_032",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "70320018",
+       "speaker": "璐璐卡",
+       "text": "大家会跟我说，不能独当一面也没关系，只要齐心协力度过难关就足够了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=307062&length=29183",
+         "label": "中文语音",
+         "duration": 7.510729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "33:0"
+    },
+    "33:0": {
+     "lines": [
+      {
+       "id": "70320019",
+       "speaker": "璐璐卡",
+       "text": "可我还想再贪心一点…我想成为大家的支撑，想更加配得上今天得到的鼓励。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ac6f6bf34a25cd9f7b6c41d8f145ccd4c105ffefbe3a9143928a478af3e73240?offset=328354&length=30037",
+         "label": "中文语音",
+         "duration": 7.681042,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "28:0"
+    },
+    "28:0": {
+     "lines": [
+      {
+       "id": "70320020",
+       "speaker": "璐璐卡",
+       "text": "所以，在我成为一个更成熟的萨满之前…",
+       "audio": [
+        {
+         "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=720854&length=15874",
+         "label": "中文语音",
+         "duration": 4.421438,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "29:0",
+     "visuals": [
+      {
+       "id": "e926181047356f83e86d69fc",
+       "kind": "live2d",
+       "url": "/api/media/v1/958331f8bc7100802d723a2efc71fe0ecd4e57b3677099bd40a339297a8eecc4",
+       "posterUrl": "/api/media/v1/fddac92826852afd49232d5a21b20fe47d8c95f8e5d2f3eedd874b1a1a9175f4",
+       "duration": 5.321999867757161,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "idle_normal"
+       ],
+       "storyId": "703200",
+       "fragmentId": "28",
+       "visualKey": "live2d:l2d_108002_032",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "29:0": {
+     "lines": [
+      {
+       "id": "70320021",
+       "speaker": "璐璐卡",
+       "text": "能请你陪着我…我是说——指导我吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/98d8122a71817778cc7ff9d50f475687a9e4ba29d87a29df6270f303fde31958?offset=735339&length=19052",
+         "label": "中文语音",
+         "duration": 5.187292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "30:0",
+     "choices": [
+      {
+       "text": "我会一直注视璐璐卡的。",
+       "next": "30:0"
+      }
+     ]
+    },
+    "30:0": {
+     "lines": [
+      {
+       "id": "70320022",
+       "speaker": "璐璐卡",
+       "text": "我不会辜负这份注视的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=861777&length=8947",
+         "label": "中文语音",
+         "duration": 2.205729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "31:0"
+    },
+    "31:0": {
+     "lines": [
+      {
+       "id": "70320023",
+       "speaker": "璐璐卡",
+       "text": "端坐着的少女无言地献上祈祷，触碰着那因澄澈的心念凝聚的幻影。几乎未曾回首审视过自身努力的她，在此刻，却于无声处收获了迟来的赞赏。"
+      }
+     ],
+     "next": "32:0"
+    },
+    "32:0": {
+     "lines": [
+      {
+       "id": "70320024",
+       "speaker": "璐璐卡",
+       "text": "而这份赞赏也将化作她的勇气，陪伴她不断前行。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "38498431ab6e3e34eb68bb1f7636607c67b2f0f40a25433733db402bab3e3de0"
+  },
+  "optionCount": 4,
+  "lines": [
+   {
+    "id": "70320001",
+    "speaker": "璐璐卡",
+    "text": "我能感受到，先祖之灵正在聚集…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_01_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/36afbc171f3bab815fc00b354876284b7fcfc4a0ba03377e93d7a3c09878a732?offset=688075&length=15889",
+      "label": "中文语音",
+      "duration": 4.411458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320002",
+    "speaker": "璐璐卡",
+    "text": "栖息于山谷之中的灵啊…请把你想传达的话说给我听吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_02_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/b61e27bc7f37843d977694e9f8858f8061b0ab155dab5397c5d7c4462e280c0f?offset=757698&length=25790",
+      "label": "中文语音",
+      "duration": 6.910333,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320003",
+    "speaker": "璐璐卡",
+    "text": "虽然我还是个不够成熟的萨满…但我会尽我所能，去守护这片土地。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_03_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=766777&length=27291",
+      "label": "中文语音",
+      "duration": 7.534229,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320004",
+    "speaker": "璐璐卡",
+    "text": "欸…是这样吗…？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_05_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=103702&length=10517",
+      "label": "中文语音",
+      "duration": 2.718708,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320005",
+    "speaker": "璐璐卡",
+    "text": "好…我明白了。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "（狼…在和璐璐卡说什么呢？）"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_032_06_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/f7f25eec91359b1ff9d7cee81f762be6f9add1f1493a89959db01b7c31f2b33c?offset=449846&length=9304",
+      "label": "中文语音",
+      "duration": 2.774938,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320006",
+    "speaker": "璐璐卡",
+    "text": "你说「大家都很健康、平安…」？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_07_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/a695958058490c283a964f2aba35be3fb21d5328018f5e7dfab9d7a15b28e78b?offset=562518&length=13770",
+      "label": "中文语音",
+      "duration": 3.855104,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320007",
+    "speaker": "璐璐卡",
+    "text": "太好了。只要大家无事，我就很开心了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_08_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=144672&length=18334",
+      "label": "中文语音",
+      "duration": 5.143771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320008",
+    "speaker": "璐璐卡",
+    "text": "把我叫来是为了「说别的事…」？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_09_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/fe8a7accaca5bb758f5623903ba03ed58743380e281d89e57b601dfc97839107?offset=967109&length=13511",
+      "label": "中文语音",
+      "duration": 3.646792,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320009",
+    "speaker": "璐璐卡",
+    "text": "嗯…嗯…咦？不，我并没有…请讲吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_10_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/8cac06bc7a86642c649bd94b0f6a6a43ab06231344af164fa3ab2c231cc32bc9?offset=663020&length=21397",
+      "label": "中文语音",
+      "duration": 6.890979,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320010",
+    "speaker": "璐璐卡",
+    "text": "「你已经…做得足够好了…」",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_11_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/65ed0e4c10fd77f7bf996d636ec3434312cf03cd1880888fee170f884b2d780b?offset=397017&length=11380",
+      "label": "中文语音",
+      "duration": 2.766479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320011",
+    "speaker": "璐璐卡",
+    "text": "呜…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "感觉璐璐卡能和它一直聊下去呢。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_032_12_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=1051883&length=4383",
+      "label": "中文语音",
+      "duration": 1.266042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320012",
+    "speaker": "璐璐卡",
+    "text": "是啊…我也好希望这样的时间能够再久一点。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_13_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/64f191f87b92cdb3069d979e1d4046ff4ede4d3252a4a96c1c20fac63f1f7fb4?offset=434135&length=23216",
+      "label": "中文语音",
+      "duration": 6.614833,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320013",
+    "speaker": "璐璐卡",
+    "text": "「不止是我，村子的大家也是璐璐卡永远的同伴…还有，现在站在你身旁的星临者…」",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_14_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/c70164f3a85009bae246de2b41953a660ac384d166873cf19267daec437bb6dc?offset=479204&length=36108",
+      "label": "中文语音",
+      "duration": 9.430229,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320014",
+    "speaker": "璐璐卡",
+    "text": "嗯，我清楚的，我也要回去了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_15_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/25610b8e1ba198feef69dfad406de505fbf083a77d7650fee49230af50dabd14?offset=667916&length=14765",
+      "label": "中文语音",
+      "duration": 4.4845,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320015",
+    "speaker": "璐璐卡",
+    "text": "谢谢你，能和我说这些。我似乎…更加明确自己今后要做什么了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_16_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=327036&length=27149",
+      "label": "中文语音",
+      "duration": 7.51025,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320016",
+    "speaker": "璐璐卡",
+    "text": "星临者，我有一个请求…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "尽管说来听听吧。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_032_17_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/75b58d89ea88b904583b29686a1a8e1fecf400f2e1daaf2add45ea5bc5651d55?offset=354185&length=10466",
+      "label": "中文语音",
+      "duration": 3.012083,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320017",
+    "speaker": "璐璐卡",
+    "text": "我知道自己还不成熟，每当我想保护大家的时候，却在不知不觉间被大家保护了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_19_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/d200d75b827dc2419b7f6705ec7d50dc0269712b7d5db50fd1807bb14e722c19?offset=334868&length=32848",
+      "label": "中文语音",
+      "duration": 8.441479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320018",
+    "speaker": "璐璐卡",
+    "text": "大家会跟我说，不能独当一面也没关系，只要齐心协力度过难关就足够了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_20_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=307062&length=29183",
+      "label": "中文语音",
+      "duration": 7.510729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320019",
+    "speaker": "璐璐卡",
+    "text": "可我还想再贪心一点…我想成为大家的支撑，想更加配得上今天得到的鼓励。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_21_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/ac6f6bf34a25cd9f7b6c41d8f145ccd4c105ffefbe3a9143928a478af3e73240?offset=328354&length=30037",
+      "label": "中文语音",
+      "duration": 7.681042,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320020",
+    "speaker": "璐璐卡",
+    "text": "所以，在我成为一个更成熟的萨满之前…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_22_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/37c1a30f82e082aca2d8207d467dd58edb6e8dd11eedd8b0f9155dae96e5f9b4?offset=720854&length=15874",
+      "label": "中文语音",
+      "duration": 4.421438,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320021",
+    "speaker": "璐璐卡",
+    "text": "能请你陪着我…我是说——指导我吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我会一直注视璐璐卡的。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_032_23_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/98d8122a71817778cc7ff9d50f475687a9e4ba29d87a29df6270f303fde31958?offset=735339&length=19052",
+      "label": "中文语音",
+      "duration": 5.187292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320022",
+    "speaker": "璐璐卡",
+    "text": "我不会辜负这份注视的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_032_24_108002",
+    "audio": [
+     {
+      "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=861777&length=8947",
+      "label": "中文语音",
+      "duration": 2.205729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70320023",
+    "speaker": "璐璐卡",
+    "text": "端坐着的少女无言地献上祈祷，触碰着那因澄澈的心念凝聚的幻影。几乎未曾回首审视过自身努力的她，在此刻，却于无声处收获了迟来的赞赏。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70320024",
+    "speaker": "璐璐卡",
+    "text": "而这份赞赏也将化作她的勇气，陪伴她不断前行。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10032",
+   "storyId": "703200",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "璐璐卡-唤灵",
+   "href": "/reading/9000011"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "赋予"
+  ],
+  "属性": [
+   "生命加成"
+  ]
+ }
+}

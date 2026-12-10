@@ -1,0 +1,2174 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10001",
+ "uid": "soulessence:10001",
+ "title": "汁石就是力量",
+ "subtitle": "破坏 · 4星",
+ "summary": "臣服于大探险家之锤的力量吧！ 毕竟，就连坚硬的汁石也会为之而颤抖…",
+ "body": "臣服于大探险家之锤的力量吧！\n毕竟，就连坚硬的汁石也会为之而颤抖…",
+ "category": "破坏",
+ "tags": [
+  "4星",
+  "破坏"
+ ],
+ "image": {
+  "url": "/api/media/v1/57ed2f01f3e45d2f780d1d8e44ae2ef6c291068dfc4ac002542a64798076fdf8",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 1906722,
+  "sha256": "57ed2f01f3e45d2f780d1d8e44ae2ef6c291068dfc4ac002542a64798076fdf8",
+  "contentType": "image/webp",
+  "source": "CN_PC_3271113_soul-large",
+  "sourcePackageVersion": "3271113",
+  "alt": "汁石就是力量 · 灵子原生大图"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "破坏"
+  },
+  {
+   "label": "属性",
+   "value": "破韧值"
+  },
+  {
+   "label": "基础生命",
+   "value": "309"
+  },
+  {
+   "label": "基础攻击",
+   "value": "57"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "16"
+  },
+  {
+   "label": "破韧值",
+   "value": "20"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2131"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "392"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "109"
+  },
+  {
+   "label": "80破韧值",
+   "value": "112"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10001",
+  "primaryId": "10001"
+ },
+ "soulCover": {
+  "sha256": "57ed2f01f3e45d2f780d1d8e44ae2ef6c291068dfc4ac002542a64798076fdf8",
+  "sourceHandle": "native:3271113:soulessence:10001:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "3271113",
+  "exportClientVersion": "3271113",
+  "viewportSource": "cgPath:SpineGraphic+SpineModelAdaption",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "numeric": {
+  "id": "10001",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     57,
+     61,
+     65,
+     70,
+     74,
+     78,
+     82,
+     87,
+     91,
+     95,
+     99,
+     104,
+     108,
+     112,
+     116,
+     121,
+     125,
+     129,
+     133,
+     138,
+     142,
+     146,
+     150,
+     155,
+     159,
+     163,
+     167,
+     172,
+     176,
+     180,
+     184,
+     188,
+     193,
+     197,
+     201,
+     205,
+     210,
+     214,
+     218,
+     222,
+     227,
+     231,
+     235,
+     239,
+     244,
+     248,
+     252,
+     256,
+     261,
+     265,
+     269,
+     273,
+     278,
+     282,
+     286,
+     290,
+     295,
+     299,
+     303,
+     307,
+     312,
+     316,
+     320,
+     324,
+     328,
+     333,
+     337,
+     341,
+     345,
+     350,
+     354,
+     358,
+     362,
+     367,
+     371,
+     375,
+     379,
+     384,
+     388,
+     392,
+     396,
+     401,
+     405,
+     409,
+     413,
+     418,
+     422,
+     426,
+     430,
+     435,
+     439,
+     443,
+     447,
+     452,
+     456,
+     460,
+     464,
+     469,
+     473,
+     477
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     63,
+     64,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     73,
+     74,
+     75,
+     76,
+     77,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     86,
+     87,
+     88,
+     89,
+     90,
+     92,
+     93,
+     94,
+     95,
+     96,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     108,
+     109,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     121,
+     122,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     131,
+     132,
+     133
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     309,
+     333,
+     356,
+     379,
+     402,
+     425,
+     448,
+     471,
+     494,
+     517,
+     540,
+     563,
+     586,
+     609,
+     632,
+     655,
+     678,
+     701,
+     724,
+     748,
+     771,
+     794,
+     817,
+     840,
+     863,
+     886,
+     909,
+     932,
+     955,
+     978,
+     1001,
+     1024,
+     1047,
+     1070,
+     1093,
+     1116,
+     1139,
+     1163,
+     1186,
+     1209,
+     1232,
+     1255,
+     1278,
+     1301,
+     1324,
+     1347,
+     1370,
+     1393,
+     1416,
+     1439,
+     1462,
+     1485,
+     1508,
+     1531,
+     1554,
+     1578,
+     1601,
+     1624,
+     1647,
+     1670,
+     1693,
+     1716,
+     1739,
+     1762,
+     1785,
+     1808,
+     1831,
+     1854,
+     1877,
+     1900,
+     1923,
+     1946,
+     1969,
+     1993,
+     2016,
+     2039,
+     2062,
+     2085,
+     2108,
+     2131,
+     2154,
+     2177,
+     2200,
+     2223,
+     2246,
+     2269,
+     2292,
+     2315,
+     2338,
+     2361,
+     2384,
+     2408,
+     2431,
+     2454,
+     2477,
+     2500,
+     2523,
+     2546,
+     2569,
+     2592
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "values": [
+     20,
+     20,
+     20,
+     20,
+     26,
+     26,
+     26,
+     26,
+     26,
+     32,
+     32,
+     32,
+     32,
+     32,
+     37,
+     37,
+     37,
+     37,
+     37,
+     43,
+     43,
+     43,
+     43,
+     43,
+     49,
+     49,
+     49,
+     49,
+     49,
+     55,
+     55,
+     55,
+     55,
+     55,
+     60,
+     60,
+     60,
+     60,
+     60,
+     66,
+     66,
+     66,
+     66,
+     66,
+     72,
+     72,
+     72,
+     72,
+     72,
+     78,
+     78,
+     78,
+     78,
+     78,
+     83,
+     83,
+     83,
+     83,
+     83,
+     89,
+     89,
+     89,
+     89,
+     89,
+     95,
+     95,
+     95,
+     95,
+     95,
+     101,
+     101,
+     101,
+     101,
+     101,
+     106,
+     106,
+     106,
+     106,
+     106,
+     112,
+     112,
+     112,
+     112,
+     112,
+     118,
+     118,
+     118,
+     118,
+     118,
+     124,
+     124,
+     124,
+     124,
+     124,
+     129,
+     129,
+     129,
+     129,
+     129,
+     135
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900480",
+    "level": 1,
+    "name": "汁石就是力量",
+    "description": "携带者每次施放重击后，自身架势破坏效率提高12%，持续10秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放重击后，自身架势破坏效率提高"
+     },
+     {
+      "text": "12%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续10秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900480",
+    "level": 2,
+    "name": "汁石就是力量",
+    "description": "携带者每次施放重击后，自身架势破坏效率提高15%，持续10秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放重击后，自身架势破坏效率提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续10秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900480",
+    "level": 3,
+    "name": "汁石就是力量",
+    "description": "携带者每次施放重击后，自身架势破坏效率提高18%，持续10秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放重击后，自身架势破坏效率提高"
+     },
+     {
+      "text": "18%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续10秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900480",
+    "level": 4,
+    "name": "汁石就是力量",
+    "description": "携带者每次施放重击后，自身架势破坏效率提高21%，持续10秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放重击后，自身架势破坏效率提高"
+     },
+     {
+      "text": "21%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续10秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900480",
+    "level": 5,
+    "name": "汁石就是力量",
+    "description": "携带者每次施放重击后，自身架势破坏效率提高24%，持续10秒。",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放重击后，自身架势破坏效率提高"
+     },
+     {
+      "text": "24%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续10秒。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "破坏"
+ },
+ "skills": [
+  {
+   "id": "1900480",
+   "title": "汁石就是力量",
+   "body": "携带者每次施放重击后，自身架势破坏效率提高12%，持续10秒。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_27.webp",
+    "alt": "汁石就是力量",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "携带者每次施放重击后，自身架势破坏效率提高12%，持续10秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放重击后，自身架势破坏效率提高"
+      },
+      {
+       "text": "12%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续10秒。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "携带者每次施放重击后，自身架势破坏效率提高15%，持续10秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放重击后，自身架势破坏效率提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续10秒。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "携带者每次施放重击后，自身架势破坏效率提高18%，持续10秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放重击后，自身架势破坏效率提高"
+      },
+      {
+       "text": "18%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续10秒。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "携带者每次施放重击后，自身架势破坏效率提高21%，持续10秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放重击后，自身架势破坏效率提高"
+      },
+      {
+       "text": "21%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续10秒。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "携带者每次施放重击后，自身架势破坏效率提高24%，持续10秒。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放重击后，自身架势破坏效率提高"
+      },
+      {
+       "text": "24%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续10秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "700100",
+  "title": "汁石就是力量",
+  "sourceRowCount": 24,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "70010001",
+       "speaker": "旁白",
+       "text": "一次深呼吸之后，诺诺毫不犹豫地举起了大锤。\n因为速度过快，甚至带起了一阵强劲的上旋气流…"
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70010002",
+       "speaker": "诺诺",
+       "text": "锤子的状态，很好。\n距离和高度，也没问题。\n接下来只要这样——",
+       "audio": [
+        {
+         "url": "/api/media/v1/bbf8cf449b088b8918d82c7af3d436988dea03b638928a5aada95f08f6800180?offset=947326&length=29063",
+         "label": "中文语音",
+         "duration": 7.776271,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "等一下——！",
+       "next": "3:0"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70010003",
+       "speaker": "诺诺",
+       "text": "嗯…为什么要等？",
+       "audio": [
+        {
+         "url": "/api/media/v1/6210e148a8771a96ab0cdf843e5f443a5575628c8157c65e6c10bd11b852f8f2?offset=917760&length=9719",
+         "label": "中文语音",
+         "duration": 2.638396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70010004",
+       "speaker": "诺诺",
+       "text": "诺诺很快就能解决的。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=133805&length=9201",
+         "label": "中文语音",
+         "duration": 2.254021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70010005",
+       "speaker": "诺诺",
+       "text": "虽然，还是第一次见这种果子…",
+       "audio": [
+        {
+         "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=843157&length=16147",
+         "label": "中文语音",
+         "duration": 4.078875,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70010006",
+       "speaker": "诺诺",
+       "text": "掉在地上，也不会坏；\n用手掰，也掰不动；\n拱拱的牙，也刺不穿。",
+       "audio": [
+        {
+         "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=154654&length=35108",
+         "label": "中文语音",
+         "duration": 9.192563,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "visuals": [
+      {
+       "id": "708f1bffe8b7d1dba4944dc7",
+       "kind": "spine",
+       "url": "/api/media/v1/e66db3023aa17d043161dadef717ce01e272e838343115cde3d2520ac8efb61e",
+       "posterUrl": "/api/media/v1/1a523294c1c7fcb01083f52ea9f9b3ca1cf27c0f989598c1823df5d231439158",
+       "duration": 12.000000953674316,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_waitou"
+       ],
+       "storyId": "700100",
+       "fragmentId": "6",
+       "visualKey": "spine:spi_199003_001_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70010007",
+       "speaker": "诺诺",
+       "text": "但没关系，想打开它，还可以用那一招。",
+       "audio": [
+        {
+         "url": "/api/media/v1/593efdc92595cb09232595b300ea1afdffa8f5e17feeddfb74e37be27f20cc0e?offset=265300&length=16364",
+         "label": "中文语音",
+         "duration": 4.167146,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70010008",
+       "speaker": "诺诺",
+       "text": "不如说，早就该这么干了。",
+       "audio": [
+        {
+         "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=351807&length=12151",
+         "label": "中文语音",
+         "duration": 3.053271,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70010009",
+       "speaker": "诺诺",
+       "text": "诺诺对自己的力气很有信心。",
+       "audio": [
+        {
+         "url": "/api/media/v1/81c7e4303165ef6c511e3099dcdb1af5249dd4622bfa8727c59d8ce3ede42f6c?offset=944448&length=12715",
+         "label": "中文语音",
+         "duration": 2.89325,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70010010",
+       "speaker": "诺诺",
+       "text": "要是一下不够的话，可以再来一次。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=343210&length=14307",
+         "label": "中文语音",
+         "duration": 3.611563,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70010011",
+       "speaker": "诺诺",
+       "text": "然后，发现的宝物，诺诺会和星临者分享。",
+       "audio": [
+        {
+         "url": "/api/media/v1/113d72e6c98162917de5accc07fb256bdcceb99722a3d8226ddfe5f48079963a?offset=51347&length=18444",
+         "label": "中文语音",
+         "duration": 4.654563,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0",
+     "visuals": [
+      {
+       "id": "1f46b05afba06885ebd094fb",
+       "kind": "spine",
+       "url": "/api/media/v1/21eec61821c86db124af541c8c2d1ad9e134effee2c19fb3a731532b7876aa2a",
+       "posterUrl": "/api/media/v1/c7e6a2b4ee92918be8706aeb49d3de5b8c42b8fbd338779a9e3fe45b0679d033",
+       "duration": 5,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_smile"
+       ],
+       "storyId": "700100",
+       "fragmentId": "11",
+       "visualKey": "spine:spi_199003_001_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70010012",
+       "speaker": "诺诺",
+       "text": "因为我们，是一起探险的伙伴。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f5f4b3a05510252f16fa7bd1f7012d7fc10b456a760b9cee6306528bc1c69003?offset=981767&length=14309",
+         "label": "中文语音",
+         "duration": 3.382771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70010013",
+       "speaker": "旁白",
+       "text": "诺诺的脸上依然没有什么表情。\n但眼神中透出的压迫感，让汁石都为之颤抖。"
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70010014",
+       "speaker": "旁白",
+       "text": "…欸？等等，是锤子反射的光线晃到了眼睛吗？\n还是眼前的画面太过有冲击性，以至于自己看错了？"
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70010015",
+       "speaker": "旁白",
+       "text": "被诺诺盯上的那颗汁石…竟然真的在颤抖？！"
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70010016",
+       "speaker": "诺诺",
+       "text": "嗯，是打算退缩吗？",
+       "audio": [
+        {
+         "url": "/api/media/v1/d7a70e7d3037b6f7ff44bb4150a93422432671d8a9fea659112dd8a32ca59a97?offset=225660&length=11234",
+         "label": "中文语音",
+         "duration": 2.775938,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70010017",
+       "speaker": "诺诺",
+       "text": "诺诺绝不会让你逃掉的——",
+       "audio": [
+        {
+         "url": "/api/media/v1/cdae03afc1ef7aa1f13fbe006d32cd52efb5f3e0cf4816504d070cd992d6b523?offset=96247&length=11873",
+         "label": "中文语音",
+         "duration": 2.910583,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0",
+     "visuals": [
+      {
+       "id": "6a179a76db974c35f2924531",
+       "kind": "spine",
+       "url": "/api/media/v1/2658209ffb7a8b9bd296973879c1e5aa1b0581d0bcffed55a3572dee161d6610",
+       "posterUrl": "/api/media/v1/fa96e5af16a3af798061efe606473d431db814ec4d3247df031470ace58ee73d",
+       "duration": 4,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_serious"
+       ],
+       "storyId": "700100",
+       "fragmentId": "17",
+       "visualKey": "spine:spi_199003_001_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70010018",
+       "speaker": "旁白",
+       "text": "汁石还在地上，就这样砸开，果汁绝对会浪费掉吧…"
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70010019",
+       "speaker": "旁白",
+       "text": "但作为伙伴，能感受到诺诺对待这次「探险」的态度是极为认真的…"
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "70010020",
+       "speaker": "旁白",
+       "text": "所以，比起泼冷水、或是阻拦，「伙伴」更应该说的话是——"
+      }
+     ],
+     "next": "21:0",
+     "choices": [
+      {
+       "text": "嗯，加油上吧！",
+       "next": "21:0"
+      },
+      {
+       "text": "你一定可以的！",
+       "next": "21:0"
+      }
+     ]
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "70010021",
+       "speaker": "诺诺",
+       "text": "哈——轰隆隆隆锤——！！！",
+       "audio": [
+        {
+         "url": "/api/media/v1/5bfacd2b3d65702f7bf39ec3145b1662749de8ef7c03b3005e6396b831567251?offset=152087&length=18449",
+         "label": "中文语音",
+         "duration": 3.799458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "25:0",
+     "visuals": [
+      {
+       "id": "9974d1ecc017ef47d4c5b549",
+       "kind": "spine",
+       "url": "/api/media/v1/10067d205f09286d1a47bd66beec250d48a2c4b53d0b9a5020b39b146fee6bfd",
+       "posterUrl": "/api/media/v1/f6f1ad6e04668689b5d6f37b0f4b526b0a8d3e801c89aee7a1e342614252e9ae",
+       "duration": 4.316666666666666,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "attack_start_smile",
+        "loop_attack_smile"
+       ],
+       "storyId": "700100",
+       "fragmentId": "21",
+       "visualKey": "spine:spi_199003_001_SkeletonData",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "25:0": {
+     "lines": [],
+     "next": "22:0"
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "70010022",
+       "speaker": "旁白",
+       "text": "「哐！！」\n一声巨响惊飞了林中的小鸣鸟。\n汁石在锤子落下的瞬间，被砸得四分五裂。"
+      }
+     ],
+     "next": "23:0"
+    },
+    "23:0": {
+     "lines": [
+      {
+       "id": "70010023",
+       "speaker": "旁白",
+       "text": "汁石果的汁液全部流到了草地上，\n守在一旁的拱拱成了唯一享受到「宝物」的大赢家。\n看它的表情便能明白，汁石果汁的美味。"
+      }
+     ],
+     "next": "24:0"
+    },
+    "24:0": {
+     "lines": [
+      {
+       "id": "70010024",
+       "speaker": "旁白",
+       "text": "但这依然是一场很圆满的探险。\n证明了自己的力量、解决了「结实」的困难、发现了其中的宝物。\n更重要的是，和你一起度过了惬意又愉快的小小时光。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "d9ee3949391ed1653643830b1ba41ef5eb9f677d0aebc5b29671dcde74028bbd"
+  },
+  "optionCount": 3,
+  "lines": [
+   {
+    "id": "70010001",
+    "speaker": "旁白",
+    "text": "一次深呼吸之后，诺诺毫不犹豫地举起了大锤。\n因为速度过快，甚至带起了一阵强劲的上旋气流…",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010002",
+    "speaker": "诺诺",
+    "text": "锤子的状态，很好。\n距离和高度，也没问题。\n接下来只要这样——",
+    "options": [
+     {
+      "slot": 0,
+      "text": "等一下——！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_001_01_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/bbf8cf449b088b8918d82c7af3d436988dea03b638928a5aada95f08f6800180?offset=947326&length=29063",
+      "label": "中文语音",
+      "duration": 7.776271,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010003",
+    "speaker": "诺诺",
+    "text": "嗯…为什么要等？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_02_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/6210e148a8771a96ab0cdf843e5f443a5575628c8157c65e6c10bd11b852f8f2?offset=917760&length=9719",
+      "label": "中文语音",
+      "duration": 2.638396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010004",
+    "speaker": "诺诺",
+    "text": "诺诺很快就能解决的。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_03_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ec3e516efb71193673fba3ba4ab6fc3251ae3a638df968211f37ed42c4a5bb4?offset=133805&length=9201",
+      "label": "中文语音",
+      "duration": 2.254021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010005",
+    "speaker": "诺诺",
+    "text": "虽然，还是第一次见这种果子…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_04_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/cb2fe7feb839f27eb4b847e00ddd770357f7f2d8d6158476993fca40ab4621ab?offset=843157&length=16147",
+      "label": "中文语音",
+      "duration": 4.078875,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010006",
+    "speaker": "诺诺",
+    "text": "掉在地上，也不会坏；\n用手掰，也掰不动；\n拱拱的牙，也刺不穿。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_05_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/e6b7c868a61e0b4507b67f38a818737dedca090eb90fa8a0bf95a2ea422466b1?offset=154654&length=35108",
+      "label": "中文语音",
+      "duration": 9.192563,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010007",
+    "speaker": "诺诺",
+    "text": "但没关系，想打开它，还可以用那一招。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_06_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/593efdc92595cb09232595b300ea1afdffa8f5e17feeddfb74e37be27f20cc0e?offset=265300&length=16364",
+      "label": "中文语音",
+      "duration": 4.167146,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010008",
+    "speaker": "诺诺",
+    "text": "不如说，早就该这么干了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_07_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/39251ec11f8925b97b8d22c4e4bf4379a2c70b1aaf46e3a64436b489ccb77776?offset=351807&length=12151",
+      "label": "中文语音",
+      "duration": 3.053271,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010009",
+    "speaker": "诺诺",
+    "text": "诺诺对自己的力气很有信心。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_08_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/81c7e4303165ef6c511e3099dcdb1af5249dd4622bfa8727c59d8ce3ede42f6c?offset=944448&length=12715",
+      "label": "中文语音",
+      "duration": 2.89325,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010010",
+    "speaker": "诺诺",
+    "text": "要是一下不够的话，可以再来一次。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_09_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/5c6f66344eae0decaa65dcdc6c107cff459c863443a1c04b6e391f1e62e6616e?offset=343210&length=14307",
+      "label": "中文语音",
+      "duration": 3.611563,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010011",
+    "speaker": "诺诺",
+    "text": "然后，发现的宝物，诺诺会和星临者分享。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_10_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/113d72e6c98162917de5accc07fb256bdcceb99722a3d8226ddfe5f48079963a?offset=51347&length=18444",
+      "label": "中文语音",
+      "duration": 4.654563,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010012",
+    "speaker": "诺诺",
+    "text": "因为我们，是一起探险的伙伴。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_11_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/f5f4b3a05510252f16fa7bd1f7012d7fc10b456a760b9cee6306528bc1c69003?offset=981767&length=14309",
+      "label": "中文语音",
+      "duration": 3.382771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010013",
+    "speaker": "旁白",
+    "text": "诺诺的脸上依然没有什么表情。\n但眼神中透出的压迫感，让汁石都为之颤抖。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010014",
+    "speaker": "旁白",
+    "text": "…欸？等等，是锤子反射的光线晃到了眼睛吗？\n还是眼前的画面太过有冲击性，以至于自己看错了？",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010015",
+    "speaker": "旁白",
+    "text": "被诺诺盯上的那颗汁石…竟然真的在颤抖？！",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010016",
+    "speaker": "诺诺",
+    "text": "嗯，是打算退缩吗？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_12_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/d7a70e7d3037b6f7ff44bb4150a93422432671d8a9fea659112dd8a32ca59a97?offset=225660&length=11234",
+      "label": "中文语音",
+      "duration": 2.775938,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010017",
+    "speaker": "诺诺",
+    "text": "诺诺绝不会让你逃掉的——",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_13_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/cdae03afc1ef7aa1f13fbe006d32cd52efb5f3e0cf4816504d070cd992d6b523?offset=96247&length=11873",
+      "label": "中文语音",
+      "duration": 2.910583,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010018",
+    "speaker": "旁白",
+    "text": "汁石还在地上，就这样砸开，果汁绝对会浪费掉吧…",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010019",
+    "speaker": "旁白",
+    "text": "但作为伙伴，能感受到诺诺对待这次「探险」的态度是极为认真的…",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010020",
+    "speaker": "旁白",
+    "text": "所以，比起泼冷水、或是阻拦，「伙伴」更应该说的话是——",
+    "options": [
+     {
+      "slot": 0,
+      "text": "嗯，加油上吧！"
+     },
+     {
+      "slot": 1,
+      "text": "你一定可以的！"
+     }
+    ],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010021",
+    "speaker": "诺诺",
+    "text": "哈——轰隆隆隆锤——！！！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_001_14_199003",
+    "audio": [
+     {
+      "url": "/api/media/v1/5bfacd2b3d65702f7bf39ec3145b1662749de8ef7c03b3005e6396b831567251?offset=152087&length=18449",
+      "label": "中文语音",
+      "duration": 3.799458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70010022",
+    "speaker": "旁白",
+    "text": "「哐！！」\n一声巨响惊飞了林中的小鸣鸟。\n汁石在锤子落下的瞬间，被砸得四分五裂。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010023",
+    "speaker": "旁白",
+    "text": "汁石果的汁液全部流到了草地上，\n守在一旁的拱拱成了唯一享受到「宝物」的大赢家。\n看它的表情便能明白，汁石果汁的美味。",
+    "options": [],
+    "voiceEventId": ""
+   },
+   {
+    "id": "70010024",
+    "speaker": "旁白",
+    "text": "但这依然是一场很圆满的探险。\n证明了自己的力量、解决了「结实」的困难、发现了其中的宝物。\n更重要的是，和你一起度过了惬意又愉快的小小时光。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10001",
+   "storyId": "700100",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "诺诺-汁石就是力量",
+   "href": "/reading/9000001"
+  }
+ },
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "破坏"
+  ],
+  "属性": [
+   "破韧值"
+  ]
+ }
+}

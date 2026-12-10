@@ -1,0 +1,2424 @@
+{
+ "schemaVersion": "azpr-content/2",
+ "module": "soulessence",
+ "id": "10071",
+ "uid": "soulessence:10071",
+ "title": "羽夜的思念",
+ "subtitle": "爆发 · 5星",
+ "summary": "银翼掠过星野， 白羽自天空飘落， 奇迹将在静夜中绽放…",
+ "body": "银翼掠过星野，\n白羽自天空飘落，\n奇迹将在静夜中绽放…",
+ "category": "爆发",
+ "tags": [
+  "5星",
+  "爆发"
+ ],
+ "image": {
+  "url": "/api/media/v1/370327de56a65f4a83228d6a367094963f8e10c9e5d6067d7ffcb8c8bfa88df3",
+  "alt": "羽夜的思念 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "contentType": "image/webp",
+  "source": "CN_PC_3292500_soul-large",
+  "sourcePackageVersion": "3292500"
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "爆发"
+  },
+  {
+   "label": "属性",
+   "value": "攻击加成"
+  },
+  {
+   "label": "基础生命",
+   "value": "430"
+  },
+  {
+   "label": "基础攻击",
+   "value": "78"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2960"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "534"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "攻击加成",
+   "value": "3.6%"
+  },
+  {
+   "label": "80攻击加成",
+   "value": "19.92%"
+  }
+ ],
+ "source": {
+  "entityUid": "soulessence:10071",
+  "primaryId": "10071"
+ },
+ "soulCover": {
+  "id": "10071",
+  "title": "羽夜的思念",
+  "sourceField": "cgPath",
+  "sourceHandle": "native:3292500:soulessence:10071:cgPath",
+  "sourcePath": "native:3292500:soulessence:10071:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "3292500",
+  "source": "CN_PC_3292500_soul-large",
+  "exportClientVersion": "3292500",
+  "viewportSource": "CubismModelAdaption:parent-height",
+  "canvas": {
+   "width": 5120,
+   "height": 2880,
+   "pixelsPerUnit": 2880,
+   "nativeScale": 0.46875
+  },
+  "animation": "loop_action1",
+  "frameTime": 2,
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ],
+  "width": 2400,
+  "height": 1350,
+  "sha256": "370327de56a65f4a83228d6a367094963f8e10c9e5d6067d7ffcb8c8bfa88df3",
+  "bytes": 1990380,
+  "contentType": "image/webp",
+  "nativeResolution": true,
+  "url": "/api/media/v1/370327de56a65f4a83228d6a367094963f8e10c9e5d6067d7ffcb8c8bfa88df3"
+ },
+ "numeric": {
+  "id": "10071",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     78,
+     83,
+     89,
+     95,
+     101,
+     107,
+     112,
+     118,
+     124,
+     130,
+     135,
+     141,
+     147,
+     153,
+     159,
+     164,
+     170,
+     176,
+     182,
+     187,
+     193,
+     199,
+     205,
+     211,
+     216,
+     222,
+     228,
+     234,
+     239,
+     245,
+     251,
+     257,
+     263,
+     268,
+     274,
+     280,
+     286,
+     292,
+     297,
+     303,
+     309,
+     315,
+     320,
+     326,
+     332,
+     338,
+     344,
+     349,
+     355,
+     361,
+     367,
+     372,
+     378,
+     384,
+     390,
+     396,
+     401,
+     407,
+     413,
+     419,
+     425,
+     430,
+     436,
+     442,
+     448,
+     453,
+     459,
+     465,
+     471,
+     477,
+     482,
+     488,
+     494,
+     500,
+     505,
+     511,
+     517,
+     523,
+     529,
+     534,
+     540,
+     546,
+     552,
+     557,
+     563,
+     569,
+     575,
+     581,
+     586,
+     592,
+     598,
+     604,
+     610,
+     615,
+     621,
+     627,
+     633,
+     638,
+     644,
+     650
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     430,
+     462,
+     494,
+     526,
+     558,
+     590,
+     622,
+     654,
+     686,
+     718,
+     750,
+     782,
+     814,
+     846,
+     878,
+     910,
+     942,
+     974,
+     1006,
+     1038,
+     1070,
+     1102,
+     1134,
+     1166,
+     1198,
+     1230,
+     1262,
+     1294,
+     1326,
+     1358,
+     1391,
+     1423,
+     1455,
+     1487,
+     1519,
+     1551,
+     1583,
+     1615,
+     1647,
+     1679,
+     1711,
+     1743,
+     1775,
+     1807,
+     1839,
+     1871,
+     1903,
+     1935,
+     1967,
+     1999,
+     2031,
+     2063,
+     2095,
+     2127,
+     2159,
+     2191,
+     2223,
+     2255,
+     2287,
+     2319,
+     2351,
+     2383,
+     2415,
+     2447,
+     2479,
+     2511,
+     2543,
+     2575,
+     2607,
+     2639,
+     2671,
+     2703,
+     2735,
+     2767,
+     2799,
+     2831,
+     2864,
+     2896,
+     2928,
+     2960,
+     2992,
+     3024,
+     3056,
+     3088,
+     3120,
+     3152,
+     3184,
+     3216,
+     3248,
+     3280,
+     3312,
+     3344,
+     3376,
+     3408,
+     3440,
+     3472,
+     3504,
+     3536,
+     3568,
+     3600
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "1001",
+    "name": "攻击加成",
+    "isRatio": true,
+    "values": [
+     360,
+     360,
+     360,
+     360,
+     462,
+     462,
+     462,
+     462,
+     462,
+     564,
+     564,
+     564,
+     564,
+     564,
+     666,
+     666,
+     666,
+     666,
+     666,
+     768,
+     768,
+     768,
+     768,
+     768,
+     870,
+     870,
+     870,
+     870,
+     870,
+     972,
+     972,
+     972,
+     972,
+     972,
+     1074,
+     1074,
+     1074,
+     1074,
+     1074,
+     1176,
+     1176,
+     1176,
+     1176,
+     1176,
+     1278,
+     1278,
+     1278,
+     1278,
+     1278,
+     1380,
+     1380,
+     1380,
+     1380,
+     1380,
+     1482,
+     1482,
+     1482,
+     1482,
+     1482,
+     1584,
+     1584,
+     1584,
+     1584,
+     1584,
+     1686,
+     1686,
+     1686,
+     1686,
+     1686,
+     1788,
+     1788,
+     1788,
+     1788,
+     1788,
+     1890,
+     1890,
+     1890,
+     1890,
+     1890,
+     1992,
+     1992,
+     1992,
+     1992,
+     1992,
+     2094,
+     2094,
+     2094,
+     2094,
+     2094,
+     2196,
+     2196,
+     2196,
+     2196,
+     2196,
+     2298,
+     2298,
+     2298,
+     2298,
+     2298,
+     2400
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "maxStar": 4,
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900650",
+    "level": 1,
+    "name": "羽夜的思念",
+    "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高10%，重击伤害提高20%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+     },
+     {
+      "text": "10%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，重击伤害提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900650",
+    "level": 2,
+    "name": "羽夜的思念",
+    "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高12.5%，重击伤害提高25%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+     },
+     {
+      "text": "12.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，重击伤害提高"
+     },
+     {
+      "text": "25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900650",
+    "level": 3,
+    "name": "羽夜的思念",
+    "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高15%，重击伤害提高30%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+     },
+     {
+      "text": "15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，重击伤害提高"
+     },
+     {
+      "text": "30%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900650",
+    "level": 4,
+    "name": "羽夜的思念",
+    "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高17.5%，重击伤害提高35%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，重击伤害提高"
+     },
+     {
+      "text": "35%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900650",
+    "level": 5,
+    "name": "羽夜的思念",
+    "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高20%，重击伤害提高40%。",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+     },
+     {
+      "text": "20%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，重击伤害提高"
+     },
+     {
+      "text": "40%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "。"
+     }
+    ],
+    "image": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "attributes": {},
+    "conditional": true,
+    "imageSource": "CN_PC_3217420"
+   }
+  ],
+  "professionName": "爆发"
+ },
+ "skills": [
+  {
+   "id": "1900650",
+   "title": "羽夜的思念",
+   "body": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高10%，重击伤害提高20%。",
+   "image": {
+    "url": "/media/hero-loadout/tex_icon_status_skill_entry_26.webp",
+    "alt": "羽夜的思念",
+    "source": "CN_PC_3217420"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "grade": 0,
+     "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高10%，重击伤害提高20%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+      },
+      {
+       "text": "10%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，重击伤害提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "grade": 1,
+     "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高12.5%，重击伤害提高25%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+      },
+      {
+       "text": "12.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，重击伤害提高"
+      },
+      {
+       "text": "25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "grade": 2,
+     "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高15%，重击伤害提高30%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+      },
+      {
+       "text": "15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，重击伤害提高"
+      },
+      {
+       "text": "30%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "grade": 3,
+     "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高17.5%，重击伤害提高35%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，重击伤害提高"
+      },
+      {
+       "text": "35%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    },
+    {
+     "level": 5,
+     "grade": 4,
+     "description": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高20%，重击伤害提高40%。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上水印记或光印记时，携带者重击暴击率提高"
+      },
+      {
+       "text": "20%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，重击伤害提高"
+      },
+      {
+       "text": "40%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soulStory": {
+  "storyId": "707100",
+  "title": "羽夜的思念",
+  "sourceRowCount": 22,
+  "emptyRowIds": [],
+  "reading": {
+   "root": "23:0",
+   "nodes": {
+    "23:0": {
+     "lines": [],
+     "next": "1:0",
+     "visuals": [
+      {
+       "id": "resourcesassets_video_standalone_soulessence_usm_soulessence_109002_071_usm:707100:23",
+       "kind": "video",
+       "url": "/api/video/v1/0a34a6a6ec21db3420afb86b5b08f5ab42dc4fb215aee1f6d31e3bd3155626e5",
+       "posterUrl": "/api/media/v1/fcd8f15fd61eb22736445d84951712b530b32f799ba01ccfbfe411bb4865bf74",
+       "duration": 17.166,
+       "width": 2560,
+       "height": 1440,
+       "animations": [],
+       "storyId": "707100",
+       "fragmentId": "23",
+       "persistent": false,
+       "loop": false,
+       "visualKey": "video:0a34a6a6ec21db3420afb86b5b08f5ab42dc4fb215aee1f6d31e3bd3155626e5",
+       "title": "客户端原生视频",
+       "sourcePackageVersion": "2302423",
+       "r2Status": "ready",
+       "audioNote": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+       "provenance": {
+        "video": {
+         "version": "2302423",
+         "sourceLabel": "三测",
+         "package": "raw_streaming_package",
+         "usmSha256": "9b1fc6edcdba98eebe3bc100670e85777ff14d0d0132396692cd796cf458cf7e",
+         "ivfSha256": "a1cacf08401fd48b3033e77a0288a9374a6fc6bcfa1ed9c63a905411faf8d80e",
+         "reusedLiveR2Bytes": false
+        },
+        "audio": {
+         "status": "none",
+         "version": null,
+         "sourceLabel": null,
+         "summary": "原生文件没有内嵌音轨；游戏另行触发的配音、音效及配乐未合成进此视频。",
+         "tracks": [],
+         "missingTracks": []
+        },
+        "subtitles": {
+         "status": "none",
+         "timingStatus": "none",
+         "version": null,
+         "sourceLabel": null,
+         "textSource": null,
+         "audioSource": null,
+         "timingSource": null,
+         "url": null,
+         "label": null,
+         "lang": null,
+         "cueCount": 0,
+         "verifiedCueCount": 0,
+         "pendingCueCount": 0,
+         "sha256": null
+        }
+       }
+      }
+     ]
+    },
+    "1:0": {
+     "lines": [
+      {
+       "id": "70710001",
+       "speaker": "夏儿",
+       "text": "今夜的星光好像比往常更加灿烂呢，洛伊莱。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ef0a64ad520bd477aefbe078bc7ff825c5b3982cb665a90337ccf1dba05bfc5?offset=560859&length=23580",
+         "label": "中文语音",
+         "duration": 6.205479,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "70710002",
+       "speaker": "夏儿",
+       "text": "星临者，晚上好。",
+       "audio": [
+        {
+         "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=1006769&length=7891",
+         "label": "中文语音",
+         "duration": 2.126917,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "3:0"
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "70710003",
+       "speaker": "夏儿",
+       "text": "我在陪这孩子一起看星星呢。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=482787&length=10407",
+         "label": "中文语音",
+         "duration": 2.555396,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "4:0",
+     "choices": [
+      {
+       "text": "不愧是「游星天马」！",
+       "next": "4:0"
+      },
+      {
+       "text": "原来洛伊莱喜欢星星。",
+       "next": "4:0"
+      }
+     ],
+     "visuals": [
+      {
+       "id": "c4915bcfce94afcf69bdd9c8",
+       "kind": "live2d",
+       "url": "/api/media/v1/fa9b1c0dd5e40acdc4cc6225bf230ca2f4b192066986a015c47fbbf3019fc69e",
+       "posterUrl": "/api/media/v1/e8c68733e2a4a37f0e1a54e260c7585fdbf17ea8e4334c627cd2020e751db006",
+       "duration": 7.5,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "loop_action1"
+       ],
+       "storyId": "707100",
+       "fragmentId": "3",
+       "visualKey": "live2d:l2d_109002_071",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "70710004",
+       "speaker": "夏儿",
+       "text": "嗯，它喜欢星星，也喜欢在星星之间飞行。",
+       "audio": [
+        {
+         "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=446412&length=20270",
+         "label": "中文语音",
+         "duration": 5.382896,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "70710005",
+       "speaker": "夏儿",
+       "text": "在这片草地上，能清楚地看到星空，它很喜欢。",
+       "audio": [
+        {
+         "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=623731&length=19908",
+         "label": "中文语音",
+         "duration": 5.166292,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "70710006",
+       "speaker": "夏儿",
+       "text": "我们刚成为伙伴的时候，这孩子还不懂得收敛自己的暴躁脾气。",
+       "audio": [
+        {
+         "url": "/api/media/v1/d2c7b9c86e66fdcc8b3ac1403e3979970f13ae0d4cba843d6026e57927f64452?offset=937643&length=22310",
+         "label": "中文语音",
+         "duration": 5.566,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "7:0"
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "70710007",
+       "speaker": "夏儿",
+       "text": "那时候，它可是赫赫有名的烈马。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4db68bfda87a01d826da2e3665bda9247a606c2a48549939b674db61e17c8152?offset=581713&length=13763",
+         "label": "中文语音",
+         "duration": 3.52625,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "8:0",
+     "choices": [
+      {
+       "text": "（现在似乎也是…）",
+       "next": "8:0"
+      },
+      {
+       "text": "（但在夏儿身边时会好一些…）",
+       "next": "8:0"
+      }
+     ]
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "70710008",
+       "speaker": "夏儿",
+       "text": "可每次望着星空，它都会不可思议地平静下来。",
+       "audio": [
+        {
+         "url": "/api/media/v1/756d90dc04f7f6b5f15113b209be89c570fd3eeeaac38436faf6f5af380a9db5?offset=979612&length=17500",
+         "label": "中文语音",
+         "duration": 4.544729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "9:0"
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "70710009",
+       "speaker": "夏儿",
+       "text": "团长告诉我，伙伴之间会互相影响。只要给洛伊莱耐心的陪伴，洛伊莱一定会有所改变。",
+       "audio": [
+        {
+         "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=50894&length=33950",
+         "label": "中文语音",
+         "duration": 8.758875,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "70710010",
+       "speaker": "夏儿",
+       "text": "所以，在洛伊莱还是星泉驹的时候，我便常常陪它一起看星星。",
+       "audio": [
+        {
+         "url": "/api/media/v1/89605ab3b3530da7d415d551c060b6843eff77aca71b14812368876761f114a5?offset=993867&length=26042",
+         "label": "中文语音",
+         "duration": 6.670354,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "11:0"
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "70710011",
+       "speaker": "夏儿",
+       "text": "在星光的照耀下，我和这孩子渐渐心意相通…",
+       "audio": [
+        {
+         "url": "/api/media/v1/ed42e1c0937d138526ecdd1b180c53d964e03a9d813c546b31eceddf50683ac6?offset=694497&length=21268",
+         "label": "中文语音",
+         "duration": 5.5505,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "70710012",
+       "speaker": "夏儿",
+       "text": "慢慢地，洛伊莱长大了，性格也变得温柔了许多。\n啊，就是掉的碎羽毛也变多了…",
+       "audio": [
+        {
+         "url": "/api/media/v1/d7a70e7d3037b6f7ff44bb4150a93422432671d8a9fea659112dd8a32ca59a97?offset=601211&length=36953",
+         "label": "中文语音",
+         "duration": 9.615146,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "13:0",
+     "choices": [
+      {
+       "text": "性格的改变…",
+       "next": "13:0"
+      },
+      {
+       "text": "大概是受到了夏儿的影响吧…",
+       "next": "13:0"
+      }
+     ]
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "70710013",
+       "speaker": "夏儿",
+       "text": "哈哈，或许真的是这样。\n听说，「观星」的行为，能够加深与星结伙伴之间的默契。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=154147&length=35315",
+         "label": "中文语音",
+         "duration": 9.342771,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "70710014",
+       "speaker": "夏儿",
+       "text": "沐浴在星光下的时候，我能够更清晰地感受到洛伊莱的想法。",
+       "audio": [
+        {
+         "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=840421&length=22213",
+         "label": "中文语音",
+         "duration": 5.614542,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "70710015",
+       "speaker": "夏儿",
+       "text": "从刚刚开始，这孩子一直在散发着强烈的情绪…",
+       "audio": [
+        {
+         "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=855481&length=20607",
+         "label": "中文语音",
+         "duration": 5.366458,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "16:0",
+     "choices": [
+      {
+       "text": "肚子饿了？",
+       "next": "16:0"
+      },
+      {
+       "text": "想睡觉了？",
+       "next": "16:0"
+      }
+     ]
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "70710016",
+       "speaker": "夏儿",
+       "text": "哈哈…不是哦。是「开心」。",
+       "audio": [
+        {
+         "url": "/api/media/v1/f5f4b3a05510252f16fa7bd1f7012d7fc10b456a760b9cee6306528bc1c69003?offset=48172&length=13715",
+         "label": "中文语音",
+         "duration": 3.775875,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "70710017",
+       "speaker": "夏儿",
+       "text": "见到你之后，这孩子一直很开心。",
+       "audio": [
+        {
+         "url": "/api/media/v1/d253b1eeb50267182bfb06a40ff5095fd992e5e5e7698cc1d3fe8be1a7fe9d9e?offset=858063&length=12131",
+         "label": "中文语音",
+         "duration": 3.082729,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "70710018",
+       "speaker": "夏儿",
+       "text": "你的纯粹和善良，以及来自星间的气息，洛伊莱都非常喜欢…\n现在，它正希望你能更靠近一些呢。",
+       "audio": [
+        {
+         "url": "/api/media/v1/5ef0a64ad520bd477aefbe078bc7ff825c5b3982cb665a90337ccf1dba05bfc5?offset=694728&length=41340",
+         "label": "中文语音",
+         "duration": 10.806688,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "19:0",
+     "choices": [
+      {
+       "text": "这是「洛伊莱的想法」吗？",
+       "next": "19:0"
+      },
+      {
+       "text": "这是「夏儿的想法」吧。",
+       "next": "19:0"
+      }
+     ]
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "70710019",
+       "speaker": "夏儿",
+       "text": "欸？！嗯…好像被你说破了呢…",
+       "audio": [
+        {
+         "url": "/api/media/v1/b6c2cf535c4cde80313be3ca1e3df3588977595bb0ec5ccd4afa7f290133e9ed?offset=189526&length=20463",
+         "label": "中文语音",
+         "duration": 5.614021,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "20:0",
+     "visuals": [
+      {
+       "id": "fde7ef58388d319339f05ac9",
+       "kind": "live2d",
+       "url": "/api/media/v1/28a8a47edb411f64701dcff06059ce468d25d7f9c351a8bc9a791b2e599ac2b9",
+       "posterUrl": "/api/media/v1/72c35688d0ecfb5a9bbc98f2a761efb9f65b528616677b5925713703e7b9f79c",
+       "duration": 10.5,
+       "width": 1024,
+       "height": 576,
+       "animations": [
+        "action8_action",
+        "idle_shy"
+       ],
+       "storyId": "707100",
+       "fragmentId": "19",
+       "visualKey": "live2d:l2d_109002_071",
+       "sourcePackageVersion": "2302423"
+      }
+     ]
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "70710020",
+       "speaker": "夏儿",
+       "text": "这…既是我的想法，也是洛伊莱的想法。",
+       "audio": [
+        {
+         "url": "/api/media/v1/8cac06bc7a86642c649bd94b0f6a6a43ab06231344af164fa3ab2c231cc32bc9?offset=492231&length=18958",
+         "label": "中文语音",
+         "duration": 5.005271,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "21:0"
+    },
+    "21:0": {
+     "lines": [
+      {
+       "id": "70710021",
+       "speaker": "夏儿",
+       "text": "所以…请那束遥远的星光，来到我们身边吧。",
+       "audio": [
+        {
+         "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=606975&length=21582",
+         "label": "中文语音",
+         "duration": 5.625604,
+         "sourcePackageVersion": "3217420"
+        }
+       ]
+      }
+     ],
+     "next": "22:0"
+    },
+    "22:0": {
+     "lines": [
+      {
+       "id": "70710022",
+       "speaker": "旁白",
+       "text": "接受了夏儿和洛伊莱的邀请。\n坐在她们身边一同畅聊着，直到深夜。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourceKind": "program",
+   "missingRows": [],
+   "missingTargets": [],
+   "sourceSha256": "adf8bea9d000f47ec445b5466fa6b97d2f1406f2be60b09f0476b8ca5998d6c2"
+  },
+  "optionCount": 10,
+  "lines": [
+   {
+    "id": "70710001",
+    "speaker": "夏儿",
+    "text": "今夜的星光好像比往常更加灿烂呢，洛伊莱。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_01_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ef0a64ad520bd477aefbe078bc7ff825c5b3982cb665a90337ccf1dba05bfc5?offset=560859&length=23580",
+      "label": "中文语音",
+      "duration": 6.205479,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710002",
+    "speaker": "夏儿",
+    "text": "星临者，晚上好。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_02_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/de7a284bb6477790840ffe163952afed8f2a1c803a787839e02c9f616d85eb9d?offset=1006769&length=7891",
+      "label": "中文语音",
+      "duration": 2.126917,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710003",
+    "speaker": "夏儿",
+    "text": "我在陪这孩子一起看星星呢。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "不愧是「游星天马」！"
+     },
+     {
+      "slot": 1,
+      "text": "原来洛伊莱喜欢星星。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_071_03_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/4974b78debe6a7b5180ee6c3032f84c415266b500fee5f719d0cd00dccd49306?offset=482787&length=10407",
+      "label": "中文语音",
+      "duration": 2.555396,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710004",
+    "speaker": "夏儿",
+    "text": "嗯，它喜欢星星，也喜欢在星星之间飞行。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_04_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/859cfa826b9c623de528c2fac01f5914bad733e16dc398c2865e8488bf27f222?offset=446412&length=20270",
+      "label": "中文语音",
+      "duration": 5.382896,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710005",
+    "speaker": "夏儿",
+    "text": "在这片草地上，能清楚地看到星空，它很喜欢。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_05_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/429a4b9354c41a15b7886cca97331211f75484e0f9ddc20eb8e0aafaa76df09d?offset=623731&length=19908",
+      "label": "中文语音",
+      "duration": 5.166292,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710006",
+    "speaker": "夏儿",
+    "text": "我们刚成为伙伴的时候，这孩子还不懂得收敛自己的暴躁脾气。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_06_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/d2c7b9c86e66fdcc8b3ac1403e3979970f13ae0d4cba843d6026e57927f64452?offset=937643&length=22310",
+      "label": "中文语音",
+      "duration": 5.566,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710007",
+    "speaker": "夏儿",
+    "text": "那时候，它可是赫赫有名的烈马。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "（现在似乎也是…）"
+     },
+     {
+      "slot": 1,
+      "text": "（但在夏儿身边时会好一些…）"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_071_07_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/4db68bfda87a01d826da2e3665bda9247a606c2a48549939b674db61e17c8152?offset=581713&length=13763",
+      "label": "中文语音",
+      "duration": 3.52625,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710008",
+    "speaker": "夏儿",
+    "text": "可每次望着星空，它都会不可思议地平静下来。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_08_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/756d90dc04f7f6b5f15113b209be89c570fd3eeeaac38436faf6f5af380a9db5?offset=979612&length=17500",
+      "label": "中文语音",
+      "duration": 4.544729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710009",
+    "speaker": "夏儿",
+    "text": "团长告诉我，伙伴之间会互相影响。只要给洛伊莱耐心的陪伴，洛伊莱一定会有所改变。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_09_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/22c0b36858aba1532ebbfbd8df1578e1a95e600405b7b9da68f7c0e31388f44e?offset=50894&length=33950",
+      "label": "中文语音",
+      "duration": 8.758875,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710010",
+    "speaker": "夏儿",
+    "text": "所以，在洛伊莱还是星泉驹的时候，我便常常陪它一起看星星。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_10_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/89605ab3b3530da7d415d551c060b6843eff77aca71b14812368876761f114a5?offset=993867&length=26042",
+      "label": "中文语音",
+      "duration": 6.670354,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710011",
+    "speaker": "夏儿",
+    "text": "在星光的照耀下，我和这孩子渐渐心意相通…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_11_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/ed42e1c0937d138526ecdd1b180c53d964e03a9d813c546b31eceddf50683ac6?offset=694497&length=21268",
+      "label": "中文语音",
+      "duration": 5.5505,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710012",
+    "speaker": "夏儿",
+    "text": "慢慢地，洛伊莱长大了，性格也变得温柔了许多。\n啊，就是掉的碎羽毛也变多了…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "性格的改变…"
+     },
+     {
+      "slot": 1,
+      "text": "大概是受到了夏儿的影响吧…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_071_12_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/d7a70e7d3037b6f7ff44bb4150a93422432671d8a9fea659112dd8a32ca59a97?offset=601211&length=36953",
+      "label": "中文语音",
+      "duration": 9.615146,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710013",
+    "speaker": "夏儿",
+    "text": "哈哈，或许真的是这样。\n听说，「观星」的行为，能够加深与星结伙伴之间的默契。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_13_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=154147&length=35315",
+      "label": "中文语音",
+      "duration": 9.342771,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710014",
+    "speaker": "夏儿",
+    "text": "沐浴在星光下的时候，我能够更清晰地感受到洛伊莱的想法。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_14_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/4117aae104e229d9ee53e8d0c68b80fde17af0698e194a8ea8c86fe259d63429?offset=840421&length=22213",
+      "label": "中文语音",
+      "duration": 5.614542,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710015",
+    "speaker": "夏儿",
+    "text": "从刚刚开始，这孩子一直在散发着强烈的情绪…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "肚子饿了？"
+     },
+     {
+      "slot": 1,
+      "text": "想睡觉了？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_071_15_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/902280bdde9a9ae4e6690ccc036aeb706b067fb56642d8d3bd5c7519e1383045?offset=855481&length=20607",
+      "label": "中文语音",
+      "duration": 5.366458,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710016",
+    "speaker": "夏儿",
+    "text": "哈哈…不是哦。是「开心」。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_16_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/f5f4b3a05510252f16fa7bd1f7012d7fc10b456a760b9cee6306528bc1c69003?offset=48172&length=13715",
+      "label": "中文语音",
+      "duration": 3.775875,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710017",
+    "speaker": "夏儿",
+    "text": "见到你之后，这孩子一直很开心。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_17_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/d253b1eeb50267182bfb06a40ff5095fd992e5e5e7698cc1d3fe8be1a7fe9d9e?offset=858063&length=12131",
+      "label": "中文语音",
+      "duration": 3.082729,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710018",
+    "speaker": "夏儿",
+    "text": "你的纯粹和善良，以及来自星间的气息，洛伊莱都非常喜欢…\n现在，它正希望你能更靠近一些呢。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "这是「洛伊莱的想法」吗？"
+     },
+     {
+      "slot": 1,
+      "text": "这是「夏儿的想法」吧。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_071_18_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/5ef0a64ad520bd477aefbe078bc7ff825c5b3982cb665a90337ccf1dba05bfc5?offset=694728&length=41340",
+      "label": "中文语音",
+      "duration": 10.806688,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710019",
+    "speaker": "夏儿",
+    "text": "欸？！嗯…好像被你说破了呢…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_19_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/b6c2cf535c4cde80313be3ca1e3df3588977595bb0ec5ccd4afa7f290133e9ed?offset=189526&length=20463",
+      "label": "中文语音",
+      "duration": 5.614021,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710020",
+    "speaker": "夏儿",
+    "text": "这…既是我的想法，也是洛伊莱的想法。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_20_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/8cac06bc7a86642c649bd94b0f6a6a43ab06231344af164fa3ab2c231cc32bc9?offset=492231&length=18958",
+      "label": "中文语音",
+      "duration": 5.005271,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710021",
+    "speaker": "夏儿",
+    "text": "所以…请那束遥远的星光，来到我们身边吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_071_21_109002",
+    "audio": [
+     {
+      "url": "/api/media/v1/ed26ea8fc9c0f0aac8aa1efb919b4e1f5984ee485e17edb13b03e1b2d3b17afa?offset=606975&length=21582",
+      "label": "中文语音",
+      "duration": 5.625604,
+      "sourcePackageVersion": "3217420"
+     }
+    ]
+   },
+   {
+    "id": "70710022",
+    "speaker": "旁白",
+    "text": "接受了夏儿和洛伊莱的邀请。\n坐在她们身边一同畅聊着，直到深夜。",
+    "options": [],
+    "voiceEventId": ""
+   }
+  ],
+  "source": {
+   "soulId": "10071",
+   "storyId": "707100",
+   "text": {
+    "packageVersion": "3217420",
+    "tables": [
+     "soulessence",
+     "story",
+     "story_text",
+     "lang_story_text"
+    ]
+   },
+   "visualVersions": [
+    "2302423"
+   ],
+   "audioVersions": [
+    "3217420"
+   ]
+  },
+  "relatedReading": {
+   "title": "夏儿-羽夜的思念",
+   "href": "/reading/9000013"
+  }
+ },
+ "videos": [],
+ "videoNotes": [],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "攻击加成"
+  ]
+ }
+}
