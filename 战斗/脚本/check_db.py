@@ -392,7 +392,8 @@ def check_accessors():
     if peipei['派生段完整'] or not peipei['派生段差额']:
         err('佩佩原始普攻缺次数时必须标记派生段不完整')
     xiaer = loadout.hero('夏儿')['技能'][0]
-    if ('投枪伤害提高600%' not in xiaer['数据']['描述']
+    if ('投枪伤害提高200%' not in xiaer['数据']['描述']
+            or '改为600%' not in xiaer['数据']['描述']
             or not any(m['标签'] == '重击' and m['倍率'] == 7 for m in xiaer['数据']['倍率'])):
         err('夏儿 Lv11 投枪基础倍率或条件增伤读取错误')
     if any('+300%' in note for note in xiaer.get('标注', {}).get('附加效果', [])):
