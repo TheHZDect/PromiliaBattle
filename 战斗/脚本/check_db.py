@@ -242,9 +242,12 @@ def check_soul_annotations(rows):
         elif category == '大月卡5选一':
             if role or item.get('设计对应角色'):
                 err('%s 大月卡5选一不应标角色专武归属' % name)
+        elif category == '家园获得（概率极低）':
+            if role or item.get('设计对应角色'):
+                err('%s 家园获得灵子不应标角色专武归属' % name)
         else:
             err('%s 未知灵子获取分类：%s' % (name, category))
-    if counts != {'大月卡5选一': 5, '角色专武': 11}:
+    if counts != {'大月卡5选一': 5, '角色专武': 11, '家园获得（概率极低）': 10}:
         err('灵子归属条数与用户确认清单不一致：%r' % counts)
 
 
