@@ -3,14 +3,17 @@
 import math
 import os
 
-from common import DATA, OVERLAY, PROFESSIONS, load
+from common import DATA, OVERLAY, ROOT, PROFESSIONS, load
 
+PET_DATA = os.path.join(ROOT, '奇波', '角色战斗', '数据')
+PET_OVERLAY = os.path.join(ROOT, '奇波', '角色战斗', '标注')
 SOURCES = {
     '角色': ('角色.json', '角色'),
     '装备': ('装备.json', '装备'),
     '灵子': ('灵子.json', '灵子'),
     '奇波': ('奇波.json', '奇波'),
 }
+SOURCE_DIRS = {'角色': DATA, '装备': DATA, '灵子': DATA, '奇波': PET_DATA}
 BASE_ATTRIBUTES = {'攻击', '防御', '生命', '超限强度'}
 PERCENT_ALIASES = {'攻击加成': '攻击%', '防御加成': '防御%', '生命加成': '生命%'}
 STAT_ALIASES = {'治疗加成%': '治疗加成', '能量回复增幅%': '能量回复增幅',
@@ -24,7 +27,7 @@ class DataError(ValueError):
 
 def rows(kind):
     filename, key = SOURCES[kind]
-    return load(os.path.join(DATA, filename))[key]
+    return load(os.path.join(SOURCE_DIRS[kind], filename))[key]
 
 
 def find(kind, ref):
@@ -188,7 +191,7 @@ def pet(ref, level=100, pulse=None):
     pulses = source.get('脉动档') or []
     pulse = len(pulses) if pulse is None else pulse
     pulse_row = pick(pulses, '档', pulse, source['名称'] + ' 脉动') if pulse else {'属性': {}, '技能等级': 0}
-    definitions = load(os.path.join(DATA, '全局.json'))['因子']
+    definitions = load(os.path.join(PET_DATA, '因子.json'))['因子']
     refs = source['因子']['先天'] + source['因子']['推荐']
     auxiliary = source.get('辅助因子') or {'默认计入': False, '候选': []}
     candidates = []
@@ -306,7 +309,7 @@ def candidates(kind, slot=None, stat=None, profession=None, element=None, rarity
     if buff:
         if kind != '奇波':
             raise DataError('增益分类筛选只支持奇波')
-        overlay = load(os.path.join(OVERLAY, '增益类奇波分类表.json'))
+        overlay = load(os.path.join(PET_OVERLAY, '增益类奇波分类表.json'))
         for group in overlay['分组']:
             for sub in group['子类']:
                 for entry in sub['条目']:

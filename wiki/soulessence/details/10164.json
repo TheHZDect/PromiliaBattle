@@ -1,0 +1,2234 @@
+{
+ "module": "soulessence",
+ "id": "10164",
+ "title": "斩尽妖影",
+ "href": "/soulessence/10164",
+ "detailUrl": "/content/v2/details/soulessence/10164.json.gz",
+ "image": {
+  "url": "/cn-35102511/catalog/斩尽妖影.webp",
+  "alt": "斩尽妖影 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 331336,
+  "source": "CN_PC_35089360_soul-large",
+  "contentType": "image/webp"
+ },
+ "summary": "那是自踏上旅途以来，唯有在梦中才能与之重逢的景色。 然而，为了追求心中的那份真实，少女依然决意斩断一切——",
+ "category": "爆发",
+ "body": "那是自踏上旅途以来，唯有在梦中才能与之重逢的景色。\n然而，为了追求心中的那份真实，少女依然决意斩断一切——",
+ "source": {
+  "packageVersion": "35102511",
+  "hotfix": {
+   "baselineVersion": "3217420",
+   "patchVersion": "35102511"
+  }
+ },
+ "numeric": {
+  "id": "10164",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     78,
+     83,
+     89,
+     95,
+     101,
+     107,
+     112,
+     118,
+     124,
+     130,
+     135,
+     141,
+     147,
+     153,
+     159,
+     164,
+     170,
+     176,
+     182,
+     187,
+     193,
+     199,
+     205,
+     211,
+     216,
+     222,
+     228,
+     234,
+     239,
+     245,
+     251,
+     257,
+     263,
+     268,
+     274,
+     280,
+     286,
+     292,
+     297,
+     303,
+     309,
+     315,
+     320,
+     326,
+     332,
+     338,
+     344,
+     349,
+     355,
+     361,
+     367,
+     372,
+     378,
+     384,
+     390,
+     396,
+     401,
+     407,
+     413,
+     419,
+     425,
+     430,
+     436,
+     442,
+     448,
+     453,
+     459,
+     465,
+     471,
+     477,
+     482,
+     488,
+     494,
+     500,
+     505,
+     511,
+     517,
+     523,
+     529,
+     534,
+     540,
+     546,
+     552,
+     557,
+     563,
+     569,
+     575,
+     581,
+     586,
+     592,
+     598,
+     604,
+     610,
+     615,
+     621,
+     627,
+     633,
+     638,
+     644,
+     650
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     30,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     39,
+     40,
+     41,
+     43,
+     44,
+     45,
+     47,
+     48,
+     49,
+     51,
+     52,
+     53,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     65,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     81,
+     82,
+     83,
+     85,
+     86,
+     87,
+     89,
+     90,
+     91,
+     93,
+     94,
+     95,
+     97,
+     98,
+     99,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     109,
+     110,
+     111,
+     112,
+     114,
+     115,
+     116,
+     118,
+     119,
+     120,
+     122,
+     123,
+     124,
+     126,
+     127,
+     128,
+     130,
+     131,
+     132,
+     134,
+     135,
+     136,
+     137,
+     139,
+     140,
+     141,
+     143,
+     144,
+     145,
+     147,
+     148
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     430,
+     462,
+     494,
+     526,
+     558,
+     590,
+     622,
+     654,
+     686,
+     718,
+     750,
+     782,
+     814,
+     846,
+     878,
+     910,
+     942,
+     974,
+     1006,
+     1038,
+     1070,
+     1102,
+     1134,
+     1166,
+     1198,
+     1230,
+     1262,
+     1294,
+     1326,
+     1358,
+     1391,
+     1423,
+     1455,
+     1487,
+     1519,
+     1551,
+     1583,
+     1615,
+     1647,
+     1679,
+     1711,
+     1743,
+     1775,
+     1807,
+     1839,
+     1871,
+     1903,
+     1935,
+     1967,
+     1999,
+     2031,
+     2063,
+     2095,
+     2127,
+     2159,
+     2191,
+     2223,
+     2255,
+     2287,
+     2319,
+     2351,
+     2383,
+     2415,
+     2447,
+     2479,
+     2511,
+     2543,
+     2575,
+     2607,
+     2639,
+     2671,
+     2703,
+     2735,
+     2767,
+     2799,
+     2831,
+     2864,
+     2896,
+     2928,
+     2960,
+     2992,
+     3024,
+     3056,
+     3088,
+     3120,
+     3152,
+     3184,
+     3216,
+     3248,
+     3280,
+     3312,
+     3344,
+     3376,
+     3408,
+     3440,
+     3472,
+     3504,
+     3536,
+     3568,
+     3600
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "8",
+    "name": "暴击伤害",
+    "isRatio": true,
+    "values": [
+     750,
+     750,
+     750,
+     750,
+     963,
+     963,
+     963,
+     963,
+     963,
+     1175,
+     1175,
+     1175,
+     1175,
+     1175,
+     1388,
+     1388,
+     1388,
+     1388,
+     1388,
+     1600,
+     1600,
+     1600,
+     1600,
+     1600,
+     1813,
+     1813,
+     1813,
+     1813,
+     1813,
+     2025,
+     2025,
+     2025,
+     2025,
+     2025,
+     2238,
+     2238,
+     2238,
+     2238,
+     2238,
+     2450,
+     2450,
+     2450,
+     2450,
+     2450,
+     2663,
+     2663,
+     2663,
+     2663,
+     2663,
+     2875,
+     2875,
+     2875,
+     2875,
+     2875,
+     3088,
+     3088,
+     3088,
+     3088,
+     3088,
+     3300,
+     3300,
+     3300,
+     3300,
+     3300,
+     3513,
+     3513,
+     3513,
+     3513,
+     3513,
+     3725,
+     3725,
+     3725,
+     3725,
+     3725,
+     3938,
+     3938,
+     3938,
+     3938,
+     3938,
+     4150,
+     4150,
+     4150,
+     4150,
+     4150,
+     4363,
+     4363,
+     4363,
+     4363,
+     4363,
+     4575,
+     4575,
+     4575,
+     4575,
+     4575,
+     4788,
+     4788,
+     4788,
+     4788,
+     4788,
+     5000
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 135,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 140,
+    "expTotal": 405
+   },
+   {
+    "level": 12,
+    "exp": 145,
+    "expTotal": 545
+   },
+   {
+    "level": 13,
+    "exp": 155,
+    "expTotal": 690
+   },
+   {
+    "level": 14,
+    "exp": 160,
+    "expTotal": 845
+   },
+   {
+    "level": 15,
+    "exp": 165,
+    "expTotal": 1005
+   },
+   {
+    "level": 16,
+    "exp": 175,
+    "expTotal": 1170
+   },
+   {
+    "level": 17,
+    "exp": 185,
+    "expTotal": 1345
+   },
+   {
+    "level": 18,
+    "exp": 200,
+    "expTotal": 1530
+   },
+   {
+    "level": 19,
+    "exp": 240,
+    "expTotal": 1730
+   },
+   {
+    "level": 20,
+    "exp": 650,
+    "expTotal": 1970
+   },
+   {
+    "level": 21,
+    "exp": 750,
+    "expTotal": 2620
+   },
+   {
+    "level": 22,
+    "exp": 850,
+    "expTotal": 3370
+   },
+   {
+    "level": 23,
+    "exp": 950,
+    "expTotal": 4220
+   },
+   {
+    "level": 24,
+    "exp": 1050,
+    "expTotal": 5170
+   },
+   {
+    "level": 25,
+    "exp": 1150,
+    "expTotal": 6220
+   },
+   {
+    "level": 26,
+    "exp": 1250,
+    "expTotal": 7370
+   },
+   {
+    "level": 27,
+    "exp": 1350,
+    "expTotal": 8620
+   },
+   {
+    "level": 28,
+    "exp": 1600,
+    "expTotal": 9970
+   },
+   {
+    "level": 29,
+    "exp": 1850,
+    "expTotal": 11570
+   },
+   {
+    "level": 30,
+    "exp": 2100,
+    "expTotal": 13420
+   },
+   {
+    "level": 31,
+    "exp": 2200,
+    "expTotal": 15520
+   },
+   {
+    "level": 32,
+    "exp": 2300,
+    "expTotal": 17720
+   },
+   {
+    "level": 33,
+    "exp": 2400,
+    "expTotal": 20020
+   },
+   {
+    "level": 34,
+    "exp": 2500,
+    "expTotal": 22420
+   },
+   {
+    "level": 35,
+    "exp": 2600,
+    "expTotal": 24920
+   },
+   {
+    "level": 36,
+    "exp": 2700,
+    "expTotal": 27520
+   },
+   {
+    "level": 37,
+    "exp": 2800,
+    "expTotal": 30220
+   },
+   {
+    "level": 38,
+    "exp": 2900,
+    "expTotal": 33020
+   },
+   {
+    "level": 39,
+    "exp": 3000,
+    "expTotal": 35920
+   },
+   {
+    "level": 40,
+    "exp": 3100,
+    "expTotal": 38920
+   },
+   {
+    "level": 41,
+    "exp": 3200,
+    "expTotal": 42020
+   },
+   {
+    "level": 42,
+    "exp": 3300,
+    "expTotal": 45220
+   },
+   {
+    "level": 43,
+    "exp": 3400,
+    "expTotal": 48520
+   },
+   {
+    "level": 44,
+    "exp": 3500,
+    "expTotal": 51920
+   },
+   {
+    "level": 45,
+    "exp": 3600,
+    "expTotal": 55420
+   },
+   {
+    "level": 46,
+    "exp": 3700,
+    "expTotal": 59020
+   },
+   {
+    "level": 47,
+    "exp": 3800,
+    "expTotal": 62720
+   },
+   {
+    "level": 48,
+    "exp": 3900,
+    "expTotal": 66520
+   },
+   {
+    "level": 49,
+    "exp": 4000,
+    "expTotal": 70420
+   },
+   {
+    "level": 50,
+    "exp": 5000,
+    "expTotal": 74420
+   },
+   {
+    "level": 51,
+    "exp": 5200,
+    "expTotal": 79420
+   },
+   {
+    "level": 52,
+    "exp": 5500,
+    "expTotal": 84620
+   },
+   {
+    "level": 53,
+    "exp": 5800,
+    "expTotal": 90120
+   },
+   {
+    "level": 54,
+    "exp": 6100,
+    "expTotal": 95920
+   },
+   {
+    "level": 55,
+    "exp": 6400,
+    "expTotal": 102020
+   },
+   {
+    "level": 56,
+    "exp": 6700,
+    "expTotal": 108420
+   },
+   {
+    "level": 57,
+    "exp": 7000,
+    "expTotal": 115120
+   },
+   {
+    "level": 58,
+    "exp": 7300,
+    "expTotal": 122120
+   },
+   {
+    "level": 59,
+    "exp": 7600,
+    "expTotal": 129420
+   },
+   {
+    "level": 60,
+    "exp": 7800,
+    "expTotal": 137020
+   },
+   {
+    "level": 61,
+    "exp": 8000,
+    "expTotal": 144820
+   },
+   {
+    "level": 62,
+    "exp": 8200,
+    "expTotal": 152820
+   },
+   {
+    "level": 63,
+    "exp": 8400,
+    "expTotal": 161020
+   },
+   {
+    "level": 64,
+    "exp": 8600,
+    "expTotal": 169420
+   },
+   {
+    "level": 65,
+    "exp": 8800,
+    "expTotal": 178020
+   },
+   {
+    "level": 66,
+    "exp": 9000,
+    "expTotal": 186820
+   },
+   {
+    "level": 67,
+    "exp": 9200,
+    "expTotal": 195820
+   },
+   {
+    "level": 68,
+    "exp": 9400,
+    "expTotal": 205020
+   },
+   {
+    "level": 69,
+    "exp": 9600,
+    "expTotal": 214420
+   },
+   {
+    "level": 70,
+    "exp": 10000,
+    "expTotal": 224020
+   },
+   {
+    "level": 71,
+    "exp": 10500,
+    "expTotal": 234020
+   },
+   {
+    "level": 72,
+    "exp": 11000,
+    "expTotal": 244520
+   },
+   {
+    "level": 73,
+    "exp": 11500,
+    "expTotal": 255520
+   },
+   {
+    "level": 74,
+    "exp": 12000,
+    "expTotal": 267020
+   },
+   {
+    "level": 75,
+    "exp": 12500,
+    "expTotal": 279020
+   },
+   {
+    "level": 76,
+    "exp": 13000,
+    "expTotal": 291520
+   },
+   {
+    "level": 77,
+    "exp": 13500,
+    "expTotal": 304520
+   },
+   {
+    "level": 78,
+    "exp": 14000,
+    "expTotal": 318020
+   },
+   {
+    "level": 79,
+    "exp": 14500,
+    "expTotal": 332020
+   },
+   {
+    "level": 80,
+    "exp": 16000,
+    "expTotal": 346520
+   },
+   {
+    "level": 81,
+    "exp": 17000,
+    "expTotal": 362520
+   },
+   {
+    "level": 82,
+    "exp": 18000,
+    "expTotal": 379520
+   },
+   {
+    "level": 83,
+    "exp": 19000,
+    "expTotal": 397520
+   },
+   {
+    "level": 84,
+    "exp": 20000,
+    "expTotal": 416520
+   },
+   {
+    "level": 85,
+    "exp": 21000,
+    "expTotal": 436520
+   },
+   {
+    "level": 86,
+    "exp": 22000,
+    "expTotal": 457520
+   },
+   {
+    "level": 87,
+    "exp": 23000,
+    "expTotal": 479520
+   },
+   {
+    "level": 88,
+    "exp": 24000,
+    "expTotal": 502520
+   },
+   {
+    "level": 89,
+    "exp": 25000,
+    "expTotal": 526520
+   },
+   {
+    "level": 90,
+    "exp": 25500,
+    "expTotal": 551520
+   },
+   {
+    "level": 91,
+    "exp": 26000,
+    "expTotal": 577020
+   },
+   {
+    "level": 92,
+    "exp": 26500,
+    "expTotal": 603020
+   },
+   {
+    "level": 93,
+    "exp": 27000,
+    "expTotal": 629520
+   },
+   {
+    "level": 94,
+    "exp": 27500,
+    "expTotal": 656520
+   },
+   {
+    "level": 95,
+    "exp": 28000,
+    "expTotal": 684020
+   },
+   {
+    "level": 96,
+    "exp": 28500,
+    "expTotal": 712020
+   },
+   {
+    "level": 97,
+    "exp": 29000,
+    "expTotal": 740520
+   },
+   {
+    "level": 98,
+    "exp": 29500,
+    "expTotal": 769520
+   },
+   {
+    "level": 99,
+    "exp": 30000,
+    "expTotal": 799020
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 829020
+   }
+  ],
+  "professionName": "爆发",
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900680",
+    "level": 1,
+    "name": "斩尽妖影",
+    "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加5%暴击率与14%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_26.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+     },
+     {
+      "text": "5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击率与"
+     },
+     {
+      "text": "14%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+     }
+    ]
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900680",
+    "level": 2,
+    "name": "斩尽妖影",
+    "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加6.25%暴击率与17.5%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_26.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+     },
+     {
+      "text": "6.25%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击率与"
+     },
+     {
+      "text": "17.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+     }
+    ]
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900680",
+    "level": 3,
+    "name": "斩尽妖影",
+    "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加7.5%暴击率与21%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_26.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+     },
+     {
+      "text": "7.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击率与"
+     },
+     {
+      "text": "21%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+     }
+    ]
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900680",
+    "level": 4,
+    "name": "斩尽妖影",
+    "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加8.75%暴击率与24.5%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_26.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+     },
+     {
+      "text": "8.75%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击率与"
+     },
+     {
+      "text": "24.5%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+     }
+    ]
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900680",
+    "level": 5,
+    "name": "斩尽妖影",
+    "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加10%暴击率与28%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_26.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+     },
+     {
+      "text": "10%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击率与"
+     },
+     {
+      "text": "28%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+     }
+    ]
+   }
+  ],
+  "maxStar": 4
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "5星"
+  },
+  {
+   "label": "职业",
+   "value": "爆发"
+  },
+  {
+   "label": "属性",
+   "value": "暴击伤害"
+  },
+  {
+   "label": "基础攻击",
+   "value": "78"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "534"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "18"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "122"
+  },
+  {
+   "label": "基础生命",
+   "value": "430"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2960"
+  },
+  {
+   "label": "暴击伤害",
+   "value": "7.5%"
+  },
+  {
+   "label": "80暴击伤害",
+   "value": "41.5%"
+  },
+  {
+   "label": "获取方式",
+   "value": "羁点观测 - 一刃入鞘"
+  }
+ ],
+ "soulStory": {
+  "storyId": "716400",
+  "title": "斩尽妖影",
+  "lines": [
+   {
+    "id": "71640001",
+    "speaker": "源千代",
+    "text": "自幽暗而生的不洁之怨——当退至此世之外！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_01_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/9cf1daef42034500b1783188e23a27f2c00142e3815f16f324788d3219d32058.ogg",
+      "duration": 5.177604166666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640002",
+    "speaker": "源千代",
+    "text": "明明已经喝退了怨鬼，却还是被卷入其中了吗…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "这里是什么地方？"
+     },
+     {
+      "slot": 1,
+      "text": "周围的景色好陌生…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_164_02_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/04264f6090d9fb21735a8639897c6ce87c9f5c8e4ad19e127832e21ac7547169.ogg",
+      "duration": 4.254166666666666,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640003",
+    "speaker": "源千代",
+    "text": "我们现在正身处「空间的夹缝」之中。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_03_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/5574d11373d5eaef84c5060c43879069726477c3774e60defe8cc33fdfe01617.ogg",
+      "duration": 2.7198333333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640004",
+    "speaker": "源千代",
+    "text": "或许是怨鬼趁「胧影」破开空间时藏了进来，并将我们也拉入其中。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_04_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/1d5a5fec41b60dd578e6256386681c80b5f2c0dccad49c31e77f829d7fe0844e.ogg",
+      "duration": 5.721666666666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640005",
+    "speaker": "源千代",
+    "text": "考虑到这里并非实际存在的地点，或许，将其理解为「幻象」会更简单些。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_05_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/4fa27697fb2439c0c223a40576a4355cf06f4fe85e48643318c4d4aefa1be6da.ogg",
+      "duration": 6.5916875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640006",
+    "speaker": "源千代",
+    "text": "依托人内心的思念构建而成，映照出的景色，犹如镜花水月…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "所以这些花朵…"
+     },
+     {
+      "slot": 1,
+      "text": "所以这片浅滩…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_164_06_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/ae661b4a65836265a597d0db9d67194e136be1452665855bb836804cfacd85f8.ogg",
+      "duration": 6.704,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640007",
+    "speaker": "源千代",
+    "text": "…是我记忆里故乡的样子。如何，很美丽吧？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_07_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/ee08aaceb820c379a81ebc8b73d2f069534b0b482eeaaedcf475a7992cb307be.ogg",
+      "duration": 4.8953541666666665,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640008",
+    "speaker": "源千代",
+    "text": "从离家的那天起，已经有多久没见过这鲜红的色彩了呢…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "千代是想家了吗？"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_164_08_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/3ec893e802e179d9efa029b7c6525c0c369d3adb8cccdcf29e371013b93a5de7.ogg",
+      "duration": 5.4718333333333335,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640009",
+    "speaker": "源千代",
+    "text": "嗯，无论走出去多远，都还是想回去看看最初的起点。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_09_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/31f92f07384a766389e585815379ea67fa3bd3691540237667a867f8bfc653e9.ogg",
+      "duration": 5.350875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640010",
+    "speaker": "源千代",
+    "text": "未来，若是有机会，或许能和你一同前往幽歧——",
+    "options": [
+     {
+      "slot": 0,
+      "text": "小心！那边的怨鬼！"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_164_10_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/d4c03796b68f5cd1673eb676b72f1d46a57a685e6b02e45be4a0a60fd230b5e2.ogg",
+      "duration": 5.2331875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640011",
+    "speaker": "源千代",
+    "text": "…你知道吗，这类怨鬼其实是非常弱小的存在。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_11_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/010316451ec982175c7c17c246789044808d960b6ea0ad161a2fcba920319370.ogg",
+      "duration": 5.064708333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640012",
+    "speaker": "源千代",
+    "text": "一旦脱离附身之物，现世之外的缝隙便是它们唯一能藏匿的地点。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_12_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/82ae8b5b254387451d0d34fbacc23bc3f6fed1cd3dc36916d25e33537a0c26c4.ogg",
+      "duration": 6.2742708333333335,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640013",
+    "speaker": "源千代",
+    "text": "人心的缝隙也是一样。它一直在等待着破绽暴露的那一刻，趁机侵入…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_13_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/6d692aa607a4e10fb01717cff46d6d3c2fe7ccfe1b9785c463a9550203bb175e.ogg",
+      "duration": 6.648833333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640014",
+    "speaker": "源千代",
+    "text": "然后，将心灵拖入怨恨的深渊。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_14_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/caf23cc0915fb23e2668f7cf70acbae103706f4819aa767f0a7c676f4c2e777b.ogg",
+      "duration": 3.7188958333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640015",
+    "speaker": "源千代",
+    "text": "但我的内心决不会动摇。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_15_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/827ca22629f8b1822c8f2b53818f6479947031b62141c2a59d026054ad2603b4.ogg",
+      "duration": 2.2396458333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640016",
+    "speaker": "源千代",
+    "text": "更何况，现在还有你，在我的身边。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_16_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/e303368268b5ab67228bdedad511e2ad89506065f1ca00029c39cc5a4056b62d.ogg",
+      "duration": 3.5827708333333335,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640017",
+    "speaker": "源千代",
+    "text": "不如说刚刚的破绽正是为它准备的——当它以为自己将要获得胜利的时刻…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_17_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/dbac4a0c5926cffbf924000e3bf7846202b44e02b048218a1fcae7d8433f1eaa.ogg",
+      "duration": 6.953708333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640018",
+    "speaker": "源千代",
+    "text": "就是它最松懈的时刻！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_18_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/7774ad805588fbab4c1d9c312b90e1b081b1bfea0b65f153a1f6e74f81b76938.ogg",
+      "duration": 2.186958333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640019",
+    "speaker": "源千代",
+    "text": "做好准备，幻象——到此结束了！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_164_19_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/bcd8f1e531b2dba3a8ac786f17503753e3b91ba0e3f5a8cbe5914b21227a0cdf.ogg",
+      "duration": 5.097145833333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71640020",
+    "speaker": "旁白",
+    "text": "少女挥动手中的利刃，刀光划破了眼前的幻影。\n随怨鬼一同逝去的，还有大片大片鲜红的花朵…\n但没关系，总有一天，能和少女一同在她的故乡——与这番美丽的景色重逢。",
+    "options": [],
+    "voiceEventId": "",
+    "audio": []
+   }
+  ],
+  "optionCount": 6,
+  "sourceRowCount": 20,
+  "emptyRowIds": [],
+  "source": {
+   "text": {
+    "packageVersion": "35102511",
+    "tables": [
+     "story_text"
+    ]
+   },
+   "audioVersions": [
+    "35102511"
+   ],
+   "visualVersions": []
+  },
+  "reading": {
+   "root": "1:0",
+   "nodes": {
+    "1:0": {
+     "lines": [
+      {
+       "id": "71640001",
+       "speaker": "源千代",
+       "text": "自幽暗而生的不洁之怨——当退至此世之外！",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/9cf1daef42034500b1783188e23a27f2c00142e3815f16f324788d3219d32058.ogg",
+         "duration": 5.177604166666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "2:0"
+    },
+    "2:0": {
+     "lines": [
+      {
+       "id": "71640002",
+       "speaker": "源千代",
+       "text": "明明已经喝退了怨鬼，却还是被卷入其中了吗…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/04264f6090d9fb21735a8639897c6ce87c9f5c8e4ad19e127832e21ac7547169.ogg",
+         "duration": 4.254166666666666,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "3:0",
+     "choices": [
+      {
+       "text": "这里是什么地方？",
+       "next": "3:0"
+      },
+      {
+       "text": "周围的景色好陌生…",
+       "next": "3:0"
+      }
+     ]
+    },
+    "3:0": {
+     "lines": [
+      {
+       "id": "71640003",
+       "speaker": "源千代",
+       "text": "我们现在正身处「空间的夹缝」之中。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/5574d11373d5eaef84c5060c43879069726477c3774e60defe8cc33fdfe01617.ogg",
+         "duration": 2.7198333333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "4:0"
+    },
+    "4:0": {
+     "lines": [
+      {
+       "id": "71640004",
+       "speaker": "源千代",
+       "text": "或许是怨鬼趁「胧影」破开空间时藏了进来，并将我们也拉入其中。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/1d5a5fec41b60dd578e6256386681c80b5f2c0dccad49c31e77f829d7fe0844e.ogg",
+         "duration": 5.721666666666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "5:0"
+    },
+    "5:0": {
+     "lines": [
+      {
+       "id": "71640005",
+       "speaker": "源千代",
+       "text": "考虑到这里并非实际存在的地点，或许，将其理解为「幻象」会更简单些。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/4fa27697fb2439c0c223a40576a4355cf06f4fe85e48643318c4d4aefa1be6da.ogg",
+         "duration": 6.5916875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "6:0"
+    },
+    "6:0": {
+     "lines": [
+      {
+       "id": "71640006",
+       "speaker": "源千代",
+       "text": "依托人内心的思念构建而成，映照出的景色，犹如镜花水月…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/ae661b4a65836265a597d0db9d67194e136be1452665855bb836804cfacd85f8.ogg",
+         "duration": 6.704,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "7:0",
+     "choices": [
+      {
+       "text": "所以这些花朵…",
+       "next": "7:0"
+      },
+      {
+       "text": "所以这片浅滩…",
+       "next": "7:0"
+      }
+     ]
+    },
+    "7:0": {
+     "lines": [
+      {
+       "id": "71640007",
+       "speaker": "源千代",
+       "text": "…是我记忆里故乡的样子。如何，很美丽吧？",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/ee08aaceb820c379a81ebc8b73d2f069534b0b482eeaaedcf475a7992cb307be.ogg",
+         "duration": 4.8953541666666665,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "8:0"
+    },
+    "8:0": {
+     "lines": [
+      {
+       "id": "71640008",
+       "speaker": "源千代",
+       "text": "从离家的那天起，已经有多久没见过这鲜红的色彩了呢…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/3ec893e802e179d9efa029b7c6525c0c369d3adb8cccdcf29e371013b93a5de7.ogg",
+         "duration": 5.4718333333333335,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "9:0",
+     "choices": [
+      {
+       "text": "千代是想家了吗？",
+       "next": "9:0"
+      }
+     ]
+    },
+    "9:0": {
+     "lines": [
+      {
+       "id": "71640009",
+       "speaker": "源千代",
+       "text": "嗯，无论走出去多远，都还是想回去看看最初的起点。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/31f92f07384a766389e585815379ea67fa3bd3691540237667a867f8bfc653e9.ogg",
+         "duration": 5.350875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "10:0"
+    },
+    "10:0": {
+     "lines": [
+      {
+       "id": "71640010",
+       "speaker": "源千代",
+       "text": "未来，若是有机会，或许能和你一同前往幽歧——",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/d4c03796b68f5cd1673eb676b72f1d46a57a685e6b02e45be4a0a60fd230b5e2.ogg",
+         "duration": 5.2331875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "11:0",
+     "choices": [
+      {
+       "text": "小心！那边的怨鬼！",
+       "next": "11:0"
+      }
+     ]
+    },
+    "11:0": {
+     "lines": [
+      {
+       "id": "71640011",
+       "speaker": "源千代",
+       "text": "…你知道吗，这类怨鬼其实是非常弱小的存在。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/010316451ec982175c7c17c246789044808d960b6ea0ad161a2fcba920319370.ogg",
+         "duration": 5.064708333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "12:0"
+    },
+    "12:0": {
+     "lines": [
+      {
+       "id": "71640012",
+       "speaker": "源千代",
+       "text": "一旦脱离附身之物，现世之外的缝隙便是它们唯一能藏匿的地点。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/82ae8b5b254387451d0d34fbacc23bc3f6fed1cd3dc36916d25e33537a0c26c4.ogg",
+         "duration": 6.2742708333333335,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "13:0"
+    },
+    "13:0": {
+     "lines": [
+      {
+       "id": "71640013",
+       "speaker": "源千代",
+       "text": "人心的缝隙也是一样。它一直在等待着破绽暴露的那一刻，趁机侵入…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/6d692aa607a4e10fb01717cff46d6d3c2fe7ccfe1b9785c463a9550203bb175e.ogg",
+         "duration": 6.648833333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "14:0"
+    },
+    "14:0": {
+     "lines": [
+      {
+       "id": "71640014",
+       "speaker": "源千代",
+       "text": "然后，将心灵拖入怨恨的深渊。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/caf23cc0915fb23e2668f7cf70acbae103706f4819aa767f0a7c676f4c2e777b.ogg",
+         "duration": 3.7188958333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "15:0"
+    },
+    "15:0": {
+     "lines": [
+      {
+       "id": "71640015",
+       "speaker": "源千代",
+       "text": "但我的内心决不会动摇。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/827ca22629f8b1822c8f2b53818f6479947031b62141c2a59d026054ad2603b4.ogg",
+         "duration": 2.2396458333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "16:0"
+    },
+    "16:0": {
+     "lines": [
+      {
+       "id": "71640016",
+       "speaker": "源千代",
+       "text": "更何况，现在还有你，在我的身边。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/e303368268b5ab67228bdedad511e2ad89506065f1ca00029c39cc5a4056b62d.ogg",
+         "duration": 3.5827708333333335,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "17:0"
+    },
+    "17:0": {
+     "lines": [
+      {
+       "id": "71640017",
+       "speaker": "源千代",
+       "text": "不如说刚刚的破绽正是为它准备的——当它以为自己将要获得胜利的时刻…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/dbac4a0c5926cffbf924000e3bf7846202b44e02b048218a1fcae7d8433f1eaa.ogg",
+         "duration": 6.953708333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "18:0"
+    },
+    "18:0": {
+     "lines": [
+      {
+       "id": "71640018",
+       "speaker": "源千代",
+       "text": "就是它最松懈的时刻！",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/7774ad805588fbab4c1d9c312b90e1b081b1bfea0b65f153a1f6e74f81b76938.ogg",
+         "duration": 2.186958333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "19:0"
+    },
+    "19:0": {
+     "lines": [
+      {
+       "id": "71640019",
+       "speaker": "源千代",
+       "text": "做好准备，幻象——到此结束了！",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/bcd8f1e531b2dba3a8ac786f17503753e3b91ba0e3f5a8cbe5914b21227a0cdf.ogg",
+         "duration": 5.097145833333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "20:0"
+    },
+    "20:0": {
+     "lines": [
+      {
+       "id": "71640020",
+       "speaker": "旁白",
+       "text": "少女挥动手中的利刃，刀光划破了眼前的幻影。\n随怨鬼一同逝去的，还有大片大片鲜红的花朵…\n但没关系，总有一天，能和少女一同在她的故乡——与这番美丽的景色重逢。"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourcePackageVersion": "35102511",
+   "sourceKind": "program",
+   "sourceSha256": "203feb151adb8fa3632a16a7c42b6593dbfd3f68f90dfad2f013fbaf4fef48c0",
+   "missingRows": [],
+   "missingTargets": []
+  },
+  "relatedReading": {
+   "title": "斩尽妖影",
+   "href": "/task/330001"
+  }
+ },
+ "subtitle": "爆发 · 5星",
+ "facets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "暴击伤害"
+  ]
+ },
+ "tags": [
+  "5星",
+  "爆发"
+ ],
+ "relations": [
+  {
+   "relation": "推荐角色",
+   "target": "源千代",
+   "to": "/hero/104001"
+  },
+  {
+   "relation": "完整任务剧情",
+   "target": "斩尽妖影",
+   "to": "/task/330001"
+  },
+  {
+   "relation": "获取方式",
+   "target": "羁点观测 - 一刃入鞘",
+   "to": "/gacha"
+  }
+ ],
+ "schemaVersion": "azpr-content/2",
+ "soulCover": {
+  "sourceHandle": "native:35089360:soulessence:10164:cgPath",
+  "sourceType": "soulessence-live2d-poster",
+  "sourcePackageVersion": "35089360",
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "skills": [
+  {
+   "id": "1900680",
+   "title": "斩尽妖影",
+   "body": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加5%暴击率与14%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+   "image": {
+    "url": "/cn-35102511/catalog/tex_icon_status_skill_entry_26.webp",
+    "alt": "斩尽妖影",
+    "source": "CN_PC_35089360"
+   },
+   "levels": [
+    {
+     "grade": 0,
+     "level": 1,
+     "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加5%暴击率与14%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+      },
+      {
+       "text": "5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击率与"
+      },
+      {
+       "text": "14%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+      }
+     ]
+    },
+    {
+     "grade": 1,
+     "level": 2,
+     "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加6.25%暴击率与17.5%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+      },
+      {
+       "text": "6.25%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击率与"
+      },
+      {
+       "text": "17.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+      }
+     ]
+    },
+    {
+     "grade": 2,
+     "level": 3,
+     "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加7.5%暴击率与21%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+      },
+      {
+       "text": "7.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击率与"
+      },
+      {
+       "text": "21%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+      }
+     ]
+    },
+    {
+     "grade": 3,
+     "level": 4,
+     "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加8.75%暴击率与24.5%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+      },
+      {
+       "text": "8.75%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击率与"
+      },
+      {
+       "text": "24.5%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+      }
+     ]
+    },
+    {
+     "grade": 4,
+     "level": 5,
+     "description": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加10%暴击率与28%暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。",
+     "descriptionRuns": [
+      {
+       "text": "拥有2枚及以上暗印记时，携带者施放重击、星鸣技、星决技造成伤害，各使自身获得1、2、3层「利刃」效果：增加"
+      },
+      {
+       "text": "10%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击率与"
+      },
+      {
+       "text": "28%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "暴击伤害，持续12秒，可叠加4层；「利刃」的每种获取方式，冷却时间3秒。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "_catalogFacets": {
+  "稀有度": [
+   "5星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "暴击伤害"
+  ]
+ }
+}

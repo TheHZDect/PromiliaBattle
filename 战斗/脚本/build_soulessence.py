@@ -2,7 +2,7 @@
 """wiki/soulessence/details -> 战斗/数据/灵子.json
 
 逐枚保留：离散等级档基础属性、突破等级上限、星阶被动（描述/属性/条件）、图标。
-details 的 skills[].levels 与 numeric.starSkills 是同一份被动的两种表示（54 枚全部一致），
+details 的 skills[].levels 与 numeric.starSkills 是同一份被动的两种表示，
 只保留信息更全的 starSkills。材料消耗不属于战斗计算，丢弃。
 """
 import glob

@@ -1,0 +1,2141 @@
+{
+ "module": "soulessence",
+ "id": "10148",
+ "title": "不思议集市",
+ "href": "/soulessence/10148",
+ "detailUrl": "/content/v2/details/soulessence/10148.json.gz",
+ "image": {
+  "url": "/cn-35102511/catalog/不思议集市.webp",
+  "alt": "不思议集市 · 灵子原生大图",
+  "width": 2400,
+  "height": 1350,
+  "bytes": 324444,
+  "source": "CN_PC_35089360_soul-large",
+  "contentType": "image/webp"
+ },
+ "summary": "无论是何等超凡脱俗、不可思议的景色， 只要是与你一同走过，都会变成难忘的回忆。 保持着这样的心情，向着「妖怪集市」出发吧！",
+ "category": "爆发",
+ "body": "无论是何等超凡脱俗、不可思议的景色，\n只要是与你一同走过，都会变成难忘的回忆。\n保持着这样的心情，向着「妖怪集市」出发吧！",
+ "source": {
+  "packageVersion": "35102511",
+  "hotfix": {
+   "baselineVersion": "3217420",
+   "patchVersion": "35102511"
+  }
+ },
+ "numeric": {
+  "id": "10148",
+  "maxLevel": 100,
+  "attributes": [
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "values": [
+     53,
+     57,
+     61,
+     65,
+     69,
+     73,
+     77,
+     81,
+     85,
+     89,
+     93,
+     97,
+     101,
+     105,
+     109,
+     113,
+     116,
+     120,
+     124,
+     128,
+     132,
+     136,
+     140,
+     144,
+     148,
+     152,
+     156,
+     160,
+     164,
+     168,
+     172,
+     176,
+     180,
+     184,
+     188,
+     192,
+     196,
+     200,
+     204,
+     208,
+     211,
+     215,
+     219,
+     223,
+     227,
+     231,
+     235,
+     239,
+     243,
+     247,
+     251,
+     255,
+     259,
+     263,
+     267,
+     271,
+     275,
+     279,
+     283,
+     287,
+     291,
+     295,
+     299,
+     303,
+     306,
+     310,
+     314,
+     318,
+     322,
+     326,
+     330,
+     334,
+     338,
+     342,
+     346,
+     350,
+     354,
+     358,
+     362,
+     366,
+     370,
+     374,
+     378,
+     382,
+     386,
+     390,
+     394,
+     398,
+     401,
+     405,
+     409,
+     413,
+     417,
+     421,
+     425,
+     429,
+     433,
+     437,
+     441,
+     445
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "values": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72,
+     73,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     83,
+     84,
+     85,
+     86,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     112
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "values": [
+     301,
+     323,
+     346,
+     368,
+     391,
+     413,
+     435,
+     458,
+     480,
+     503,
+     525,
+     547,
+     570,
+     592,
+     615,
+     637,
+     660,
+     682,
+     704,
+     727,
+     749,
+     772,
+     794,
+     816,
+     839,
+     861,
+     884,
+     906,
+     929,
+     951,
+     973,
+     996,
+     1018,
+     1041,
+     1063,
+     1085,
+     1108,
+     1130,
+     1153,
+     1175,
+     1198,
+     1220,
+     1242,
+     1265,
+     1287,
+     1310,
+     1332,
+     1354,
+     1377,
+     1399,
+     1422,
+     1444,
+     1466,
+     1489,
+     1511,
+     1534,
+     1556,
+     1579,
+     1601,
+     1623,
+     1646,
+     1668,
+     1691,
+     1713,
+     1735,
+     1758,
+     1780,
+     1803,
+     1825,
+     1848,
+     1870,
+     1892,
+     1915,
+     1937,
+     1960,
+     1982,
+     2004,
+     2027,
+     2049,
+     2072,
+     2094,
+     2117,
+     2139,
+     2161,
+     2184,
+     2206,
+     2229,
+     2251,
+     2273,
+     2296,
+     2318,
+     2341,
+     2363,
+     2386,
+     2408,
+     2430,
+     2453,
+     2475,
+     2498,
+     2520
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   {
+    "id": "7",
+    "name": "暴击率",
+    "isRatio": true,
+    "values": [
+     263,
+     263,
+     263,
+     263,
+     337,
+     337,
+     337,
+     337,
+     337,
+     411,
+     411,
+     411,
+     411,
+     411,
+     486,
+     486,
+     486,
+     486,
+     486,
+     560,
+     560,
+     560,
+     560,
+     560,
+     634,
+     634,
+     634,
+     634,
+     634,
+     709,
+     709,
+     709,
+     709,
+     709,
+     783,
+     783,
+     783,
+     783,
+     783,
+     858,
+     858,
+     858,
+     858,
+     858,
+     932,
+     932,
+     932,
+     932,
+     932,
+     1006,
+     1006,
+     1006,
+     1006,
+     1006,
+     1081,
+     1081,
+     1081,
+     1081,
+     1081,
+     1155,
+     1155,
+     1155,
+     1155,
+     1155,
+     1229,
+     1229,
+     1229,
+     1229,
+     1229,
+     1304,
+     1304,
+     1304,
+     1304,
+     1304,
+     1378,
+     1378,
+     1378,
+     1378,
+     1378,
+     1453,
+     1453,
+     1453,
+     1453,
+     1453,
+     1527,
+     1527,
+     1527,
+     1527,
+     1527,
+     1601,
+     1601,
+     1601,
+     1601,
+     1601,
+     1676,
+     1676,
+     1676,
+     1676,
+     1676,
+     1750
+    ],
+    "bonuses": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   }
+  ],
+  "ranks": [
+   {
+    "rank": 1,
+    "levelLimit": 30,
+    "bonus": {},
+    "materials": "",
+    "coin": 10000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 10000
+     }
+    ]
+   },
+   {
+    "rank": 2,
+    "levelLimit": 50,
+    "bonus": {},
+    "materials": "",
+    "coin": 12500,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 12500
+     }
+    ]
+   },
+   {
+    "rank": 3,
+    "levelLimit": 60,
+    "bonus": {},
+    "materials": "",
+    "coin": 15000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 15000
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "levelLimit": 70,
+    "bonus": {},
+    "materials": "",
+    "coin": 20000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 20000
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "levelLimit": 80,
+    "bonus": {},
+    "materials": "",
+    "coin": 25000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 25000
+     }
+    ]
+   },
+   {
+    "rank": 6,
+    "levelLimit": 90,
+    "bonus": {},
+    "materials": "",
+    "coin": 30000,
+    "costs": [
+     {
+      "kind": "10",
+      "id": "2",
+      "name": "尤尼",
+      "quantity": 30000
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "levelLimit": 100,
+    "bonus": {},
+    "materials": "",
+    "coin": 0,
+    "costs": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10,
+    "expTotal": 0
+   },
+   {
+    "level": 2,
+    "exp": 15,
+    "expTotal": 10
+   },
+   {
+    "level": 3,
+    "exp": 20,
+    "expTotal": 25
+   },
+   {
+    "level": 4,
+    "exp": 25,
+    "expTotal": 45
+   },
+   {
+    "level": 5,
+    "exp": 30,
+    "expTotal": 70
+   },
+   {
+    "level": 6,
+    "exp": 35,
+    "expTotal": 100
+   },
+   {
+    "level": 7,
+    "exp": 40,
+    "expTotal": 135
+   },
+   {
+    "level": 8,
+    "exp": 45,
+    "expTotal": 175
+   },
+   {
+    "level": 9,
+    "exp": 50,
+    "expTotal": 220
+   },
+   {
+    "level": 10,
+    "exp": 115,
+    "expTotal": 270
+   },
+   {
+    "level": 11,
+    "exp": 120,
+    "expTotal": 385
+   },
+   {
+    "level": 12,
+    "exp": 125,
+    "expTotal": 505
+   },
+   {
+    "level": 13,
+    "exp": 135,
+    "expTotal": 630
+   },
+   {
+    "level": 14,
+    "exp": 140,
+    "expTotal": 765
+   },
+   {
+    "level": 15,
+    "exp": 145,
+    "expTotal": 905
+   },
+   {
+    "level": 16,
+    "exp": 150,
+    "expTotal": 1050
+   },
+   {
+    "level": 17,
+    "exp": 160,
+    "expTotal": 1200
+   },
+   {
+    "level": 18,
+    "exp": 175,
+    "expTotal": 1360
+   },
+   {
+    "level": 19,
+    "exp": 210,
+    "expTotal": 1535
+   },
+   {
+    "level": 20,
+    "exp": 540,
+    "expTotal": 1745
+   },
+   {
+    "level": 21,
+    "exp": 630,
+    "expTotal": 2285
+   },
+   {
+    "level": 22,
+    "exp": 720,
+    "expTotal": 2915
+   },
+   {
+    "level": 23,
+    "exp": 800,
+    "expTotal": 3635
+   },
+   {
+    "level": 24,
+    "exp": 880,
+    "expTotal": 4435
+   },
+   {
+    "level": 25,
+    "exp": 960,
+    "expTotal": 5315
+   },
+   {
+    "level": 26,
+    "exp": 1040,
+    "expTotal": 6275
+   },
+   {
+    "level": 27,
+    "exp": 1120,
+    "expTotal": 7315
+   },
+   {
+    "level": 28,
+    "exp": 1330,
+    "expTotal": 8435
+   },
+   {
+    "level": 29,
+    "exp": 1550,
+    "expTotal": 9765
+   },
+   {
+    "level": 30,
+    "exp": 1750,
+    "expTotal": 11315
+   },
+   {
+    "level": 31,
+    "exp": 1830,
+    "expTotal": 13065
+   },
+   {
+    "level": 32,
+    "exp": 1910,
+    "expTotal": 14895
+   },
+   {
+    "level": 33,
+    "exp": 2000,
+    "expTotal": 16805
+   },
+   {
+    "level": 34,
+    "exp": 2080,
+    "expTotal": 18805
+   },
+   {
+    "level": 35,
+    "exp": 2160,
+    "expTotal": 20885
+   },
+   {
+    "level": 36,
+    "exp": 2250,
+    "expTotal": 23045
+   },
+   {
+    "level": 37,
+    "exp": 2330,
+    "expTotal": 25295
+   },
+   {
+    "level": 38,
+    "exp": 2410,
+    "expTotal": 27625
+   },
+   {
+    "level": 39,
+    "exp": 2500,
+    "expTotal": 30035
+   },
+   {
+    "level": 40,
+    "exp": 2580,
+    "expTotal": 32535
+   },
+   {
+    "level": 41,
+    "exp": 2660,
+    "expTotal": 35115
+   },
+   {
+    "level": 42,
+    "exp": 2750,
+    "expTotal": 37775
+   },
+   {
+    "level": 43,
+    "exp": 2830,
+    "expTotal": 40525
+   },
+   {
+    "level": 44,
+    "exp": 2910,
+    "expTotal": 43355
+   },
+   {
+    "level": 45,
+    "exp": 3000,
+    "expTotal": 46265
+   },
+   {
+    "level": 46,
+    "exp": 3080,
+    "expTotal": 49265
+   },
+   {
+    "level": 47,
+    "exp": 3160,
+    "expTotal": 52345
+   },
+   {
+    "level": 48,
+    "exp": 3250,
+    "expTotal": 55505
+   },
+   {
+    "level": 49,
+    "exp": 3330,
+    "expTotal": 58755
+   },
+   {
+    "level": 50,
+    "exp": 4170,
+    "expTotal": 62085
+   },
+   {
+    "level": 51,
+    "exp": 4330,
+    "expTotal": 66255
+   },
+   {
+    "level": 52,
+    "exp": 4580,
+    "expTotal": 70585
+   },
+   {
+    "level": 53,
+    "exp": 4840,
+    "expTotal": 75165
+   },
+   {
+    "level": 54,
+    "exp": 5080,
+    "expTotal": 80005
+   },
+   {
+    "level": 55,
+    "exp": 5330,
+    "expTotal": 85085
+   },
+   {
+    "level": 56,
+    "exp": 5590,
+    "expTotal": 90415
+   },
+   {
+    "level": 57,
+    "exp": 5830,
+    "expTotal": 96005
+   },
+   {
+    "level": 58,
+    "exp": 6080,
+    "expTotal": 101835
+   },
+   {
+    "level": 59,
+    "exp": 6340,
+    "expTotal": 107915
+   },
+   {
+    "level": 60,
+    "exp": 6500,
+    "expTotal": 114255
+   },
+   {
+    "level": 61,
+    "exp": 6650,
+    "expTotal": 120755
+   },
+   {
+    "level": 62,
+    "exp": 6800,
+    "expTotal": 127405
+   },
+   {
+    "level": 63,
+    "exp": 6950,
+    "expTotal": 134205
+   },
+   {
+    "level": 64,
+    "exp": 7100,
+    "expTotal": 141155
+   },
+   {
+    "level": 65,
+    "exp": 7250,
+    "expTotal": 148255
+   },
+   {
+    "level": 66,
+    "exp": 7400,
+    "expTotal": 155505
+   },
+   {
+    "level": 67,
+    "exp": 7550,
+    "expTotal": 162905
+   },
+   {
+    "level": 68,
+    "exp": 7700,
+    "expTotal": 170455
+   },
+   {
+    "level": 69,
+    "exp": 7850,
+    "expTotal": 178155
+   },
+   {
+    "level": 70,
+    "exp": 8000,
+    "expTotal": 186005
+   },
+   {
+    "level": 71,
+    "exp": 8400,
+    "expTotal": 194005
+   },
+   {
+    "level": 72,
+    "exp": 8800,
+    "expTotal": 202405
+   },
+   {
+    "level": 73,
+    "exp": 9200,
+    "expTotal": 211205
+   },
+   {
+    "level": 74,
+    "exp": 9600,
+    "expTotal": 220405
+   },
+   {
+    "level": 75,
+    "exp": 10000,
+    "expTotal": 230005
+   },
+   {
+    "level": 76,
+    "exp": 10400,
+    "expTotal": 240005
+   },
+   {
+    "level": 77,
+    "exp": 10800,
+    "expTotal": 250405
+   },
+   {
+    "level": 78,
+    "exp": 11200,
+    "expTotal": 261205
+   },
+   {
+    "level": 79,
+    "exp": 11600,
+    "expTotal": 272405
+   },
+   {
+    "level": 80,
+    "exp": 12800,
+    "expTotal": 284005
+   },
+   {
+    "level": 81,
+    "exp": 13600,
+    "expTotal": 296805
+   },
+   {
+    "level": 82,
+    "exp": 14400,
+    "expTotal": 310405
+   },
+   {
+    "level": 83,
+    "exp": 15200,
+    "expTotal": 324805
+   },
+   {
+    "level": 84,
+    "exp": 16000,
+    "expTotal": 340005
+   },
+   {
+    "level": 85,
+    "exp": 16800,
+    "expTotal": 356005
+   },
+   {
+    "level": 86,
+    "exp": 17600,
+    "expTotal": 372805
+   },
+   {
+    "level": 87,
+    "exp": 18400,
+    "expTotal": 390405
+   },
+   {
+    "level": 88,
+    "exp": 19200,
+    "expTotal": 408805
+   },
+   {
+    "level": 89,
+    "exp": 20000,
+    "expTotal": 428005
+   },
+   {
+    "level": 90,
+    "exp": 20400,
+    "expTotal": 448005
+   },
+   {
+    "level": 91,
+    "exp": 20800,
+    "expTotal": 468405
+   },
+   {
+    "level": 92,
+    "exp": 21200,
+    "expTotal": 489205
+   },
+   {
+    "level": 93,
+    "exp": 21600,
+    "expTotal": 510405
+   },
+   {
+    "level": 94,
+    "exp": 22000,
+    "expTotal": 532005
+   },
+   {
+    "level": 95,
+    "exp": 22400,
+    "expTotal": 554005
+   },
+   {
+    "level": 96,
+    "exp": 22800,
+    "expTotal": 576405
+   },
+   {
+    "level": 97,
+    "exp": 23200,
+    "expTotal": 599205
+   },
+   {
+    "level": 98,
+    "exp": 23600,
+    "expTotal": 622405
+   },
+   {
+    "level": 99,
+    "exp": 24000,
+    "expTotal": 646005
+   },
+   {
+    "level": 100,
+    "exp": 0,
+    "expTotal": 670005
+   }
+  ],
+  "professionName": "爆发",
+  "starSkills": [
+   {
+    "grade": 0,
+    "slot": 1,
+    "id": "1900700",
+    "level": 1,
+    "name": "不思议集市",
+    "description": "携带者每次施放普攻时，自身暴击率提高2.1%，持续3秒，可叠加5层。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_27.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻时，自身暴击率提高"
+     },
+     {
+      "text": "2.1%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加5层。"
+     }
+    ]
+   },
+   {
+    "grade": 1,
+    "slot": 1,
+    "id": "1900700",
+    "level": 2,
+    "name": "不思议集市",
+    "description": "携带者每次施放普攻时，自身暴击率提高2.63%，持续3秒，可叠加5层。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_27.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻时，自身暴击率提高"
+     },
+     {
+      "text": "2.63%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加5层。"
+     }
+    ]
+   },
+   {
+    "grade": 2,
+    "slot": 1,
+    "id": "1900700",
+    "level": 3,
+    "name": "不思议集市",
+    "description": "携带者每次施放普攻时，自身暴击率提高3.15%，持续3秒，可叠加5层。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_27.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻时，自身暴击率提高"
+     },
+     {
+      "text": "3.15%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加5层。"
+     }
+    ]
+   },
+   {
+    "grade": 3,
+    "slot": 1,
+    "id": "1900700",
+    "level": 4,
+    "name": "不思议集市",
+    "description": "携带者每次施放普攻时，自身暴击率提高3.68%，持续3秒，可叠加5层。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_27.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻时，自身暴击率提高"
+     },
+     {
+      "text": "3.68%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加5层。"
+     }
+    ]
+   },
+   {
+    "grade": 4,
+    "slot": 1,
+    "id": "1900700",
+    "level": 5,
+    "name": "不思议集市",
+    "description": "携带者每次施放普攻时，自身暴击率提高4.2%，持续3秒，可叠加5层。",
+    "attributes": {},
+    "conditional": true,
+    "image": "/cn-35102511/catalog/tex_icon_status_skill_entry_27.webp",
+    "imageSource": "CN_PC_35089360",
+    "descriptionRuns": [
+     {
+      "text": "携带者每次施放普攻时，自身暴击率提高"
+     },
+     {
+      "text": "4.2%",
+      "color": "#4d92e7"
+     },
+     {
+      "text": "，持续3秒，可叠加5层。"
+     }
+    ]
+   }
+  ],
+  "maxStar": 4
+ },
+ "attributes": [
+  {
+   "label": "稀有度",
+   "value": "4星"
+  },
+  {
+   "label": "职业",
+   "value": "爆发"
+  },
+  {
+   "label": "属性",
+   "value": "暴击率"
+  },
+  {
+   "label": "基础攻击",
+   "value": "53"
+  },
+  {
+   "label": "80基础攻击",
+   "value": "366"
+  },
+  {
+   "label": "基础物理防御",
+   "value": "13"
+  },
+  {
+   "label": "80基础物理防御",
+   "value": "92"
+  },
+  {
+   "label": "基础生命",
+   "value": "301"
+  },
+  {
+   "label": "80基础生命",
+   "value": "2072"
+  },
+  {
+   "label": "暴击率",
+   "value": "2.63%"
+  },
+  {
+   "label": "80暴击率",
+   "value": "14.53%"
+  },
+  {
+   "label": "获取方式",
+   "value": "源千代牵绊剧情"
+  }
+ ],
+ "soulStory": {
+  "storyId": "714800",
+  "title": "不思议集市",
+  "lines": [
+   {
+    "id": "71480001",
+    "speaker": "源千代",
+    "text": "妖怪中也不乏喜欢热闹的家伙…它们过着怎样的生活、又如何行走于世间？",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_01_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/5306bdefe2483e5789e9831a6ea6f4d2bae6ea6c48e2b35e739de0835eb330b4.ogg",
+      "duration": 7.136708333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480002",
+    "speaker": "源千代",
+    "text": "或许现在，就是一个亲眼见证答案的好机会。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_02_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/9f6ee7d4909c66333525df010e86a9842edee4a0d365578e0d21ee0e9fb1059e.ogg",
+      "duration": 4.054416666666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480003",
+    "speaker": "源千代",
+    "text": "欢迎来到「妖怪集市」——如何，还能适应吗？",
+    "options": [
+     {
+      "slot": 0,
+      "text": "像奇幻故事中的景色…"
+     },
+     {
+      "slot": 1,
+      "text": "像在做不可思议的梦…"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_148_03_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/b7517c447b2b7cda8822b424b9e2b963b3ddb4fde783817dc0c85fb17f3f07c2.ogg",
+      "duration": 5.2786875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480004",
+    "speaker": "源千代",
+    "text": "看你的反应，似乎并不讨厌这里呢…真是太好了。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_04_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/e2930aa1f238d78c6d0e2a78a48eacf76dfccc2490e541ff45daf83923e670b5.ogg",
+      "duration": 5.271416666666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480005",
+    "speaker": "源千代",
+    "text": "妖怪们神出鬼没，现身或消失，完全随心所欲。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_05_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/9a0c067861437f2606fbd30f92f414ad5f0cbf48a1b864c4245e61600ea4ba9c.ogg",
+      "duration": 5.005958333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480006",
+    "speaker": "源千代",
+    "text": "即便它们并无恶念，只想邀人同享热闹…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_06_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/d392eca217a336874e593d14bc591e449f3ddc6f96e723630941718f4d832038.ogg",
+      "duration": 3.6201875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480007",
+    "speaker": "源千代",
+    "text": "仍有世人会因那难以捉摸的力量而心生畏惧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_07_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/c36ef9a5263171fb5ede3a9e1e0693f8c389259ac132a60abfc62fd457d9c9c7.ogg",
+      "duration": 3.5401875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480008",
+    "speaker": "源千代",
+    "text": "不…不光是它们，我们鬼人一族在世人眼中也是如此吧。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_08_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/504ea3e529502a3fea3334f62575c722de48dbc97d97e2485f74bda8f18e7b35.ogg",
+      "duration": 7.073979166666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480009",
+    "speaker": "源千代",
+    "text": "所以岛外的人才会畏惧我们…",
+    "options": [
+     {
+      "slot": 0,
+      "text": "就我看到的来说…"
+     },
+     {
+      "slot": 1,
+      "text": "这是个古怪又可爱的地方。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_148_09_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/b17a1c9ad01a03ebf9378c96021965902ea7b64457a6623d6705d88f09745a73.ogg",
+      "duration": 2.29,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480010",
+    "speaker": "源千代",
+    "text": "欸？可爱？噗、哈哈哈哈…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_10_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/caed8e2c7da6b44b7c6646405c51444f8d891c26f5c95fa98ab5d1dc43808c8c.ogg",
+      "duration": 3.4876875,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480011",
+    "speaker": "源千代",
+    "text": "会这么想的你，在我看来也很古怪哦。",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_11_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/5713dc9ad5a8240a6990fd9f378d4f8861396bf3824ef9702788fe2e5820b5bc.ogg",
+      "duration": 3.3743958333333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480012",
+    "speaker": "源千代",
+    "text": "古怪又温柔…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_12_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/3e6e057ada284f15a16234b0cecd2e0334dff6db29edb0e73ecf449d145ceb31.ogg",
+      "duration": 2.02175,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480013",
+    "speaker": "源千代",
+    "text": "明明{playerName}的身边围绕着更多能被称为「不可思议」的事物…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_13_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/33e53aaa8ee5d4b44f123e1e25af414ad0ee89801c8e89a0c8902fbde645e5c4.ogg",
+      "duration": 4.927645833333333,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480014",
+    "speaker": "源千代",
+    "text": "但你却始终用赤诚又包容的目光看待一切。",
+    "options": [
+     {
+      "slot": 0,
+      "text": "我可不是那种滥好人。"
+     },
+     {
+      "slot": 1,
+      "text": "千代值得被认真对待。"
+     }
+    ],
+    "voiceEventId": "Play_VO_SoulEssence_148_14_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/f229ffbbc8d8346039615fb7e0b4c94d0d8c6ebe7ef57491f375b804553c50de.ogg",
+      "duration": 3.750354166666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480015",
+    "speaker": "源千代",
+    "text": "怎么突然这么说…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_15_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/05951cc2e26deb228b0f9808ad5ca1128d1cd0e17c3ce239871ab8648c2facf9.ogg",
+      "duration": 3.2258541666666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480016",
+    "speaker": "源千代",
+    "text": "那个——集市已经开场了，我们快进去吧！",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_16_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/ceea7f44ce6e4ea14215b5e0e503c0d32a33828051cb32874d3abc422bcc538b.ogg",
+      "duration": 4.263916666666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480017",
+    "speaker": "源千代",
+    "text": "就算只是一夜不可思议的梦…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_17_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/51a315cbc55ed12705e34717bc2bc365e59380e6ecb4df57bdb7325a36f91564.ogg",
+      "duration": 2.3197916666666667,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480018",
+    "speaker": "源千代",
+    "text": "醒来之后，也请不要忘记曾在此处流连…",
+    "options": [],
+    "voiceEventId": "Play_VO_SoulEssence_148_18_104001",
+    "audio": [
+     {
+      "url": "/cn-35102511/voices/d957fb85a5a421c9897c7118cafa570f870999a3902b7dfac21813fbd4eb8a87.ogg",
+      "duration": 4.800666666666666,
+      "sourcePackageVersion": "35102511",
+      "label": "中文语音"
+     }
+    ]
+   },
+   {
+    "id": "71480019",
+    "speaker": "旁白",
+    "text": "此起彼伏的吆喝声掩盖住了心跳的声音。\n少女的侧脸在灯影的笼罩下披上了一层柔和的色彩。",
+    "options": [],
+    "voiceEventId": "",
+    "audio": []
+   },
+   {
+    "id": "71480020",
+    "speaker": "旁白",
+    "text": "就这样肩并着肩漫步前行，\n走进这如同「百鬼夜行」般的妖冶画卷中…",
+    "options": [],
+    "voiceEventId": "",
+    "audio": []
+   }
+  ],
+  "optionCount": 6,
+  "sourceRowCount": 20,
+  "emptyRowIds": [],
+  "source": {
+   "text": {
+    "packageVersion": "35102511",
+    "tables": [
+     "story_text"
+    ]
+   },
+   "audioVersions": [
+    "35102511"
+   ],
+   "visualVersions": []
+  },
+  "reading": {
+   "root": "51:0",
+   "nodes": {
+    "51:0": {
+     "lines": [
+      {
+       "id": "71480001",
+       "speaker": "源千代",
+       "text": "妖怪中也不乏喜欢热闹的家伙…它们过着怎样的生活、又如何行走于世间？",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/5306bdefe2483e5789e9831a6ea6f4d2bae6ea6c48e2b35e739de0835eb330b4.ogg",
+         "duration": 7.136708333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "52:0"
+    },
+    "52:0": {
+     "lines": [
+      {
+       "id": "71480002",
+       "speaker": "源千代",
+       "text": "或许现在，就是一个亲眼见证答案的好机会。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/9f6ee7d4909c66333525df010e86a9842edee4a0d365578e0d21ee0e9fb1059e.ogg",
+         "duration": 4.054416666666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "53:0"
+    },
+    "53:0": {
+     "lines": [
+      {
+       "id": "71480003",
+       "speaker": "源千代",
+       "text": "欢迎来到「妖怪集市」——如何，还能适应吗？",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/b7517c447b2b7cda8822b424b9e2b963b3ddb4fde783817dc0c85fb17f3f07c2.ogg",
+         "duration": 5.2786875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "54:0",
+     "choices": [
+      {
+       "text": "像奇幻故事中的景色…",
+       "next": "54:0"
+      },
+      {
+       "text": "像在做不可思议的梦…",
+       "next": "54:0"
+      }
+     ]
+    },
+    "54:0": {
+     "lines": [
+      {
+       "id": "71480004",
+       "speaker": "源千代",
+       "text": "看你的反应，似乎并不讨厌这里呢…真是太好了。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/e2930aa1f238d78c6d0e2a78a48eacf76dfccc2490e541ff45daf83923e670b5.ogg",
+         "duration": 5.271416666666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "55:0"
+    },
+    "55:0": {
+     "lines": [
+      {
+       "id": "71480005",
+       "speaker": "源千代",
+       "text": "妖怪们神出鬼没，现身或消失，完全随心所欲。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/9a0c067861437f2606fbd30f92f414ad5f0cbf48a1b864c4245e61600ea4ba9c.ogg",
+         "duration": 5.005958333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "56:0"
+    },
+    "56:0": {
+     "lines": [
+      {
+       "id": "71480006",
+       "speaker": "源千代",
+       "text": "即便它们并无恶念，只想邀人同享热闹…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/d392eca217a336874e593d14bc591e449f3ddc6f96e723630941718f4d832038.ogg",
+         "duration": 3.6201875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "57:0"
+    },
+    "57:0": {
+     "lines": [
+      {
+       "id": "71480007",
+       "speaker": "源千代",
+       "text": "仍有世人会因那难以捉摸的力量而心生畏惧。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/c36ef9a5263171fb5ede3a9e1e0693f8c389259ac132a60abfc62fd457d9c9c7.ogg",
+         "duration": 3.5401875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "58:0"
+    },
+    "58:0": {
+     "lines": [
+      {
+       "id": "71480008",
+       "speaker": "源千代",
+       "text": "不…不光是它们，我们鬼人一族在世人眼中也是如此吧。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/504ea3e529502a3fea3334f62575c722de48dbc97d97e2485f74bda8f18e7b35.ogg",
+         "duration": 7.073979166666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "59:0"
+    },
+    "59:0": {
+     "lines": [
+      {
+       "id": "71480009",
+       "speaker": "源千代",
+       "text": "所以岛外的人才会畏惧我们…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/b17a1c9ad01a03ebf9378c96021965902ea7b64457a6623d6705d88f09745a73.ogg",
+         "duration": 2.29,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "60:0",
+     "choices": [
+      {
+       "text": "就我看到的来说…",
+       "next": "60:0"
+      },
+      {
+       "text": "这是个古怪又可爱的地方。",
+       "next": "60:0"
+      }
+     ]
+    },
+    "60:0": {
+     "lines": [
+      {
+       "id": "71480010",
+       "speaker": "源千代",
+       "text": "欸？可爱？噗、哈哈哈哈…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/caed8e2c7da6b44b7c6646405c51444f8d891c26f5c95fa98ab5d1dc43808c8c.ogg",
+         "duration": 3.4876875,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "61:0"
+    },
+    "61:0": {
+     "lines": [
+      {
+       "id": "71480011",
+       "speaker": "源千代",
+       "text": "会这么想的你，在我看来也很古怪哦。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/5713dc9ad5a8240a6990fd9f378d4f8861396bf3824ef9702788fe2e5820b5bc.ogg",
+         "duration": 3.3743958333333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "62:0"
+    },
+    "62:0": {
+     "lines": [
+      {
+       "id": "71480012",
+       "speaker": "源千代",
+       "text": "古怪又温柔…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/3e6e057ada284f15a16234b0cecd2e0334dff6db29edb0e73ecf449d145ceb31.ogg",
+         "duration": 2.02175,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "63:0"
+    },
+    "63:0": {
+     "lines": [
+      {
+       "id": "71480013",
+       "speaker": "源千代",
+       "text": "明明星临者的身边围绕着更多能被称为「不可思议」的事物…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/33e53aaa8ee5d4b44f123e1e25af414ad0ee89801c8e89a0c8902fbde645e5c4.ogg",
+         "duration": 4.927645833333333,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "64:0"
+    },
+    "64:0": {
+     "lines": [
+      {
+       "id": "71480014",
+       "speaker": "源千代",
+       "text": "但你却始终用赤诚又包容的目光看待一切。",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/f229ffbbc8d8346039615fb7e0b4c94d0d8c6ebe7ef57491f375b804553c50de.ogg",
+         "duration": 3.750354166666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "65:0",
+     "choices": [
+      {
+       "text": "我可不是那种滥好人。",
+       "next": "65:0"
+      },
+      {
+       "text": "千代值得被认真对待。",
+       "next": "65:0"
+      }
+     ]
+    },
+    "65:0": {
+     "lines": [
+      {
+       "id": "71480015",
+       "speaker": "源千代",
+       "text": "怎么突然这么说…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/05951cc2e26deb228b0f9808ad5ca1128d1cd0e17c3ce239871ab8648c2facf9.ogg",
+         "duration": 3.2258541666666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "66:0"
+    },
+    "66:0": {
+     "lines": [
+      {
+       "id": "71480016",
+       "speaker": "源千代",
+       "text": "那个——集市已经开场了，我们快进去吧！",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/ceea7f44ce6e4ea14215b5e0e503c0d32a33828051cb32874d3abc422bcc538b.ogg",
+         "duration": 4.263916666666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "67:0"
+    },
+    "67:0": {
+     "lines": [
+      {
+       "id": "71480017",
+       "speaker": "源千代",
+       "text": "就算只是一夜不可思议的梦…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/51a315cbc55ed12705e34717bc2bc365e59380e6ecb4df57bdb7325a36f91564.ogg",
+         "duration": 2.3197916666666667,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "68:0"
+    },
+    "68:0": {
+     "lines": [
+      {
+       "id": "71480018",
+       "speaker": "源千代",
+       "text": "醒来之后，也请不要忘记曾在此处流连…",
+       "audio": [
+        {
+         "url": "/cn-35102511/voices/d957fb85a5a421c9897c7118cafa570f870999a3902b7dfac21813fbd4eb8a87.ogg",
+         "duration": 4.800666666666666,
+         "sourcePackageVersion": "35102511",
+         "label": "中文语音"
+        }
+       ]
+      }
+     ],
+     "next": "69:0"
+    },
+    "69:0": {
+     "lines": [
+      {
+       "id": "71480019",
+       "speaker": "旁白",
+       "text": "此起彼伏的吆喝声掩盖住了心跳的声音。\n少女的侧脸在灯影的笼罩下披上了一层柔和的色彩。"
+      }
+     ],
+     "next": "70:0"
+    },
+    "70:0": {
+     "lines": [
+      {
+       "id": "71480020",
+       "speaker": "旁白",
+       "text": "就这样肩并着肩漫步前行，\n走进这如同「百鬼夜行」般的妖冶画卷中…"
+      }
+     ],
+     "next": null
+    }
+   },
+   "sourcePackageVersion": "35102511",
+   "sourceKind": "program",
+   "sourceSha256": "b26292cd468ba78010f90c0bb9cf02be86055058d14ad352155ba39282de0fbf",
+   "missingRows": [],
+   "missingTargets": []
+  },
+  "relatedReading": {
+   "title": "修行之道·三",
+   "href": "/task/340011"
+  }
+ },
+ "subtitle": "爆发 · 4星",
+ "facets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "暴击率"
+  ]
+ },
+ "tags": [
+  "4星",
+  "爆发"
+ ],
+ "relations": [
+  {
+   "relation": "推荐角色",
+   "target": "源千代",
+   "to": "/hero/104001"
+  },
+  {
+   "relation": "获取方式",
+   "target": "源千代牵绊剧情 · 修行之道·三",
+   "to": "/task/340011"
+  }
+ ],
+ "schemaVersion": "azpr-content/2",
+ "soulCover": {
+  "sourceHandle": "native:35089360:soulessence:10148:cgPath",
+  "sourceType": "soulessence-spine-poster",
+  "sourcePackageVersion": "35089360",
+  "uncertaintyFlags": [
+   "native_animation_reconstruction_not_game_capture"
+  ]
+ },
+ "skills": [
+  {
+   "id": "1900700",
+   "title": "不思议集市",
+   "body": "携带者每次施放普攻时，自身暴击率提高2.1%，持续3秒，可叠加5层。",
+   "image": {
+    "url": "/cn-35102511/catalog/tex_icon_status_skill_entry_27.webp",
+    "alt": "不思议集市",
+    "source": "CN_PC_35089360"
+   },
+   "levels": [
+    {
+     "grade": 0,
+     "level": 1,
+     "description": "携带者每次施放普攻时，自身暴击率提高2.1%，持续3秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻时，自身暴击率提高"
+      },
+      {
+       "text": "2.1%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "grade": 1,
+     "level": 2,
+     "description": "携带者每次施放普攻时，自身暴击率提高2.63%，持续3秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻时，自身暴击率提高"
+      },
+      {
+       "text": "2.63%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "grade": 2,
+     "level": 3,
+     "description": "携带者每次施放普攻时，自身暴击率提高3.15%，持续3秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻时，自身暴击率提高"
+      },
+      {
+       "text": "3.15%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "grade": 3,
+     "level": 4,
+     "description": "携带者每次施放普攻时，自身暴击率提高3.68%，持续3秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻时，自身暴击率提高"
+      },
+      {
+       "text": "3.68%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加5层。"
+      }
+     ]
+    },
+    {
+     "grade": 4,
+     "level": 5,
+     "description": "携带者每次施放普攻时，自身暴击率提高4.2%，持续3秒，可叠加5层。",
+     "descriptionRuns": [
+      {
+       "text": "携带者每次施放普攻时，自身暴击率提高"
+      },
+      {
+       "text": "4.2%",
+       "color": "#4d92e7"
+      },
+      {
+       "text": "，持续3秒，可叠加5层。"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "_catalogFacets": {
+  "稀有度": [
+   "4星"
+  ],
+  "职业": [
+   "爆发"
+  ],
+  "属性": [
+   "暴击率"
+  ]
+ }
+}

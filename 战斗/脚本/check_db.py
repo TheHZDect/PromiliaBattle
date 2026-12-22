@@ -4,6 +4,8 @@
 import os
 import sys
 from common import ROOT, DATA, OVERLAY, load, attr_table, PROFESSIONS, tier_levels
+PET_DATA = os.path.join(ROOT, '奇波', '角色战斗', '数据')
+PET_OVERLAY = os.path.join(ROOT, '奇波', '角色战斗', '标注')
 
 ERRORS = []
 
@@ -64,8 +66,8 @@ def check_annotations():
 def check_heroes(table):
     d = load(os.path.join(DATA, '角色.json'))
     rows = d['角色']
-    if len(rows) != 22:
-        err('角色条数 %d != 22' % len(rows))
+    if len(rows) != 23:
+        err('角色条数 %d != 23' % len(rows))
     ids = [x['id'] for x in rows]
     if len(ids) != len(set(ids)):
         err('角色 id 重复')
@@ -135,7 +137,7 @@ def check_heroes(table):
                     if segment['状态'] != 'verified' and segment['倍率'] is not None:
                         err('%s/%s Lv%s 未核验破韧段不得给值' % (h['名称'], s['名称'], lv['Lv']))
     counts = {name: sum(1 for h in rows if h.get('职业') == name) for name in PROFESSIONS}
-    expected = {'猛攻': 5, '爆发': 2, '赋予': 4, '增幅': 7, '破坏': 4}
+    expected = {'猛攻': 5, '爆发': 3, '赋予': 4, '增幅': 7, '破坏': 4}
     if counts != expected:
         err('职业分布 %r != %r' % (counts, expected))
     if sum(1 for h in rows if h['名称'] == '星临者（主角）') != 1:
@@ -189,8 +191,8 @@ def check_equipment(table):
 def check_soul():
     d = load(os.path.join(DATA, '灵子.json'))
     rows = d['灵子']
-    if len(rows) != 54:
-        err('灵子条数 %d != 54' % len(rows))
+    if len(rows) != 57:
+        err('灵子条数 %d != 57' % len(rows))
     for x in rows:
         if x['图标'] and not exists(x['图标']):
             err('%s 灵子图标路径无效: %s' % (x['名称'], x['图标']))
@@ -247,16 +249,16 @@ def check_soul_annotations(rows):
                 err('%s 家园获得灵子不应标角色专武归属' % name)
         else:
             err('%s 未知灵子获取分类：%s' % (name, category))
-    if counts != {'大月卡5选一': 5, '角色专武': 11, '家园获得（概率极低）': 10}:
+    if counts != {'大月卡5选一': 5, '角色专武': 12, '家园获得（概率极低）': 10}:
         err('灵子归属条数与用户确认清单不一致：%r' % counts)
 
 
 def check_pet():
-    d = load(os.path.join(DATA, '奇波.json'))
+    d = load(os.path.join(PET_DATA, '奇波.json'))
     rows = d['奇波']
-    if len(rows) != 215:
-        err('奇波条数 %d != 215' % len(rows))
-    fac = load(os.path.join(DATA, '全局.json'))['因子']
+    if len(rows) != 216:
+        err('奇波条数 %d != 216' % len(rows))
+    fac = load(os.path.join(PET_DATA, '因子.json'))['因子']
     ids = {x['id'] for x in rows}
     if len(ids) != len(rows):
         err('奇波 id 重复')
@@ -294,7 +296,7 @@ def check_pet():
 
 def check_pet_annotations(pets):
     by_name = {x['名称']: x for x in pets}
-    overlay = load(os.path.join(OVERLAY, '增益类奇波分类表.json'))
+    overlay = load(os.path.join(PET_OVERLAY, '增益类奇波分类表.json'))
     for group in overlay['分组']:
         for sub in group['子类']:
             for entry in sub['条目']:
@@ -353,8 +355,6 @@ def check_global():
     for key, want in (('词条', 23), ('印记', 9), ('元素超限', 9), ('武器回能', 8)):
         if len(g[key]) != want:
             err('%s 应为 %d 条，实际 %d' % (key, want, len(g[key])))
-    if len(g['因子']) != 234:
-        err('因子应为 234 条，实际 %d' % len(g['因子']))
     zy = sorted(k for k, v in g['词条'].items() if v['质变起始级'])
     if zy != ['壁立', '生息', '累势', '超限强度']:
         err('质变词条判定漂移: %s' % zy)
@@ -362,18 +362,12 @@ def check_global():
         err('克制边数应为 16，实际 %d' % g['克制']['边数'])
     if sorted(g['品级倍率']) != ['1', '2', '3', '4', '5']:
         err('品级倍率缺档')
-    for eid, f in g['因子'].items():
-        for k, v in (f.get('属性') or {}).items():
-            if k in FLAT_ATTR:
-                continue
-            if abs(v) > 1:
-                err('因子 %s 的 %s=%s 疑似未换算为小数' % (eid, k, v))
 
 
 def check_accessors():
     import loadout
     groups = loadout.professions()
-    if {k: len(v) for k, v in groups.items()} != {'猛攻': 5, '爆发': 2, '赋予': 4, '增幅': 7, '破坏': 4}:
+    if {k: len(v) for k, v in groups.items()} != {'猛攻': 5, '爆发': 3, '赋予': 4, '增幅': 7, '破坏': 4}:
         err('统一查询的职业分组不一致')
     lightning = loadout.candidates('装备', stat='雷属性伤害增幅')
     if not lightning or any('雷属性伤害增幅' not in x['主属性'] for x in lightning):

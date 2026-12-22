@@ -1,0 +1,10599 @@
+{
+ "module": "pet",
+ "id": "500639",
+ "title": "薄金鬼",
+ "href": "/pet/500639",
+ "detailUrl": "/content/v2/details/pet/500639.json.gz",
+ "image": {
+  "url": "/cn-35102511/pet/tex_icon_pet_500639.png",
+  "width": 311,
+  "height": 303,
+  "source": "CN_PC_35089360",
+  "alt": "薄金鬼"
+ },
+ "summary": "与通常的狱鬼面不同，薄金鬼的本体宿于一套以薄金装饰的华丽盔甲之中。\n据说，这副大铠原本是源氏一门某位家老的遗物，在其主人经过了忠心耿耿而直言敢谏的一生后被后人们恭敬地供奉起来，视作「义」的象征与无上的荣耀。",
+ "category": "暗、火",
+ "facets": {
+  "元素": [
+   "暗",
+   "火"
+  ],
+  "种族": [
+   "幻生类·精怪族"
+  ],
+  "阶段": [
+   "成熟期"
+  ],
+  "家园工种": [
+   "锻造",
+   "元素"
+  ],
+  "体型": [
+   "中"
+  ],
+  "战斗定位": [
+   "辅助"
+  ],
+  "异色": [
+   "无"
+  ],
+  "特殊": [
+   "是"
+  ],
+  "对决标签": [
+   "近攻",
+   "爆发"
+  ],
+  "获得印记": [],
+  "消耗印记": [],
+  "牧场产物": [
+   "凝形晶核",
+   "密文轮盘"
+  ],
+  "击杀掉落": [],
+  "捕捉地图": [],
+  "骑乘类型": [
+   "不可骑乘"
+  ],
+  "对决联动": [
+   "腐蚀"
+  ]
+ },
+ "iconographyNumber": "159A",
+ "body": "与通常的狱鬼面不同，薄金鬼的本体宿于一套以薄金装饰的华丽盔甲之中。\n据说，这副大铠原本是源氏一门某位家老的遗物，在其主人经过了忠心耿耿而直言敢谏的一生后被后人们恭敬地供奉起来，视作「义」的象征与无上的荣耀。",
+ "source": {
+  "packageVersion": "35102511",
+  "hotfix": {
+   "baselineVersion": "3217420",
+   "patchVersion": "35102511"
+  }
+ },
+ "numeric": {
+  "id": "500639",
+  "maxLevel": 100,
+  "experienceTableMaxLevel": 100,
+  "attributes": [
+   {
+    "id": "5",
+    "name": "生命",
+    "isRatio": false,
+    "icon": "tex_icon_status_hp.png",
+    "values": [
+     1715,
+     1796,
+     1876,
+     1956,
+     2036,
+     2116,
+     2196,
+     2276,
+     2356,
+     2436,
+     2516,
+     2596,
+     2676,
+     2758,
+     2838,
+     2918,
+     2998,
+     3078,
+     3158,
+     3238,
+     3318,
+     3398,
+     3478,
+     3558,
+     3639,
+     3719,
+     3799,
+     3880,
+     3960,
+     4040,
+     4120,
+     4200,
+     4280,
+     4360,
+     4440,
+     4521,
+     4601,
+     4681,
+     4761,
+     4841,
+     4922,
+     5002,
+     5082,
+     5162,
+     5242,
+     5322,
+     5403,
+     5483,
+     5563,
+     5643,
+     5723,
+     5803,
+     5883,
+     5963,
+     6044,
+     6124,
+     6204,
+     6285,
+     6365,
+     6445,
+     6525,
+     6605,
+     6685,
+     6765,
+     6845,
+     6925,
+     7005,
+     7085,
+     7167,
+     7247,
+     7327,
+     7407,
+     7487,
+     7567,
+     7647,
+     7727,
+     7807,
+     7887,
+     7967,
+     8048,
+     8128,
+     8209,
+     8289,
+     8369,
+     8449,
+     8529,
+     8609,
+     8689,
+     8769,
+     8849,
+     8930,
+     9010,
+     9090,
+     9170,
+     9250,
+     9331,
+     9411,
+     9491,
+     9571,
+     9651
+    ],
+    "talents": [
+     {
+      "level": 1,
+      "interA": 80,
+      "interB": 80,
+      "nextExpVal": 100,
+      "nextAttrVal": 90
+     },
+     {
+      "level": 2,
+      "interA": 90,
+      "interB": 90,
+      "nextExpVal": 100,
+      "nextAttrVal": 100
+     },
+     {
+      "level": 3,
+      "interA": 100,
+      "interB": 100,
+      "nextExpVal": 100,
+      "nextAttrVal": 110
+     },
+     {
+      "level": 4,
+      "interA": 110,
+      "interB": 110,
+      "nextExpVal": 100,
+      "nextAttrVal": 120
+     },
+     {
+      "level": 5,
+      "interA": 120,
+      "interB": 120,
+      "nextExpVal": 100,
+      "nextAttrVal": 130
+     },
+     {
+      "level": 6,
+      "interA": 130,
+      "interB": 130,
+      "nextExpVal": 100,
+      "nextAttrVal": 140
+     },
+     {
+      "level": 7,
+      "interA": 140,
+      "interB": 140,
+      "nextExpVal": 100,
+      "nextAttrVal": 150
+     },
+     {
+      "level": 8,
+      "interA": 150,
+      "interB": 150,
+      "nextExpVal": 100,
+      "nextAttrVal": 165
+     },
+     {
+      "level": 9,
+      "interA": 165,
+      "interB": 165,
+      "nextExpVal": 0,
+      "nextAttrVal": 0
+     }
+    ],
+    "feedItem": {
+     "id": "1700002",
+     "name": "命灯笼",
+     "experience": 100
+    }
+   },
+   {
+    "id": "1",
+    "name": "攻击",
+    "isRatio": false,
+    "icon": "tex_icon_status_atk.png",
+    "values": [
+     18,
+     20,
+     21,
+     23,
+     25,
+     27,
+     29,
+     30,
+     32,
+     34,
+     37,
+     40,
+     42,
+     45,
+     48,
+     50,
+     53,
+     56,
+     59,
+     61,
+     65,
+     69,
+     72,
+     76,
+     80,
+     83,
+     87,
+     91,
+     94,
+     98,
+     103,
+     109,
+     114,
+     120,
+     125,
+     131,
+     136,
+     141,
+     147,
+     155,
+     161,
+     166,
+     172,
+     177,
+     183,
+     189,
+     194,
+     200,
+     205,
+     211,
+     216,
+     222,
+     227,
+     233,
+     238,
+     243,
+     249,
+     254,
+     260,
+     265,
+     271,
+     277,
+     283,
+     288,
+     293,
+     299,
+     304,
+     310,
+     315,
+     321,
+     327,
+     334,
+     339,
+     345,
+     352,
+     358,
+     364,
+     371,
+     376,
+     383,
+     389,
+     395,
+     402,
+     407,
+     414,
+     420,
+     426,
+     433,
+     439,
+     445,
+     450,
+     456,
+     462,
+     467,
+     473,
+     478,
+     484,
+     489,
+     495,
+     500
+    ],
+    "talents": [
+     {
+      "level": 1,
+      "interA": 80,
+      "interB": 80,
+      "nextExpVal": 100,
+      "nextAttrVal": 90
+     },
+     {
+      "level": 2,
+      "interA": 90,
+      "interB": 90,
+      "nextExpVal": 100,
+      "nextAttrVal": 100
+     },
+     {
+      "level": 3,
+      "interA": 100,
+      "interB": 100,
+      "nextExpVal": 100,
+      "nextAttrVal": 110
+     },
+     {
+      "level": 4,
+      "interA": 110,
+      "interB": 110,
+      "nextExpVal": 100,
+      "nextAttrVal": 120
+     },
+     {
+      "level": 5,
+      "interA": 120,
+      "interB": 120,
+      "nextExpVal": 100,
+      "nextAttrVal": 130
+     },
+     {
+      "level": 6,
+      "interA": 130,
+      "interB": 130,
+      "nextExpVal": 100,
+      "nextAttrVal": 140
+     },
+     {
+      "level": 7,
+      "interA": 140,
+      "interB": 140,
+      "nextExpVal": 100,
+      "nextAttrVal": 150
+     },
+     {
+      "level": 8,
+      "interA": 150,
+      "interB": 150,
+      "nextExpVal": 100,
+      "nextAttrVal": 165
+     },
+     {
+      "level": 9,
+      "interA": 165,
+      "interB": 165,
+      "nextExpVal": 0,
+      "nextAttrVal": 0
+     }
+    ],
+    "feedItem": {
+     "id": "1700001",
+     "name": "波力果",
+     "experience": 100
+    }
+   },
+   {
+    "id": "3",
+    "name": "防御",
+    "isRatio": false,
+    "icon": "tex_icon_status_def.png",
+    "values": [
+     64,
+     68,
+     72,
+     74,
+     78,
+     79,
+     83,
+     87,
+     89,
+     93,
+     97,
+     99,
+     102,
+     104,
+     108,
+     112,
+     114,
+     118,
+     119,
+     123,
+     127,
+     129,
+     133,
+     135,
+     138,
+     142,
+     144,
+     148,
+     152,
+     154,
+     158,
+     159,
+     163,
+     167,
+     169,
+     173,
+     175,
+     178,
+     182,
+     184,
+     188,
+     190,
+     194,
+     198,
+     199,
+     203,
+     207,
+     209,
+     213,
+     215,
+     218,
+     222,
+     224,
+     228,
+     230,
+     234,
+     237,
+     239,
+     243,
+     245,
+     249,
+     253,
+     255,
+     258,
+     260,
+     264,
+     268,
+     270,
+     274,
+     277,
+     279,
+     283,
+     285,
+     289,
+     293,
+     295,
+     298,
+     300,
+     304,
+     308,
+     310,
+     314,
+     316,
+     319,
+     323,
+     325,
+     329,
+     333,
+     335,
+     338,
+     340,
+     344,
+     348,
+     350,
+     354,
+     356,
+     359,
+     363,
+     365,
+     369
+    ],
+    "talents": [
+     {
+      "level": 1,
+      "interA": 80,
+      "interB": 80,
+      "nextExpVal": 100,
+      "nextAttrVal": 90
+     },
+     {
+      "level": 2,
+      "interA": 90,
+      "interB": 90,
+      "nextExpVal": 100,
+      "nextAttrVal": 100
+     },
+     {
+      "level": 3,
+      "interA": 100,
+      "interB": 100,
+      "nextExpVal": 100,
+      "nextAttrVal": 110
+     },
+     {
+      "level": 4,
+      "interA": 110,
+      "interB": 110,
+      "nextExpVal": 100,
+      "nextAttrVal": 120
+     },
+     {
+      "level": 5,
+      "interA": 120,
+      "interB": 120,
+      "nextExpVal": 100,
+      "nextAttrVal": 130
+     },
+     {
+      "level": 6,
+      "interA": 130,
+      "interB": 130,
+      "nextExpVal": 100,
+      "nextAttrVal": 140
+     },
+     {
+      "level": 7,
+      "interA": 140,
+      "interB": 140,
+      "nextExpVal": 100,
+      "nextAttrVal": 150
+     },
+     {
+      "level": 8,
+      "interA": 150,
+      "interB": 150,
+      "nextExpVal": 100,
+      "nextAttrVal": 165
+     },
+     {
+      "level": 9,
+      "interA": 165,
+      "interB": 165,
+      "nextExpVal": 0,
+      "nextAttrVal": 0
+     }
+    ],
+    "feedItem": {
+     "id": "1700003",
+     "name": "鳞壳果",
+     "experience": 100
+    }
+   },
+   {
+    "id": "7",
+    "name": "暴击率",
+    "isRatio": true,
+    "icon": "tex_icon_status_bjl.png",
+    "values": [
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731
+    ],
+    "talents": [
+     {
+      "level": 1,
+      "interA": 0,
+      "interB": 0,
+      "nextExpVal": 100,
+      "nextAttrVal": 50
+     },
+     {
+      "level": 2,
+      "interA": 50,
+      "interB": 50,
+      "nextExpVal": 100,
+      "nextAttrVal": 100
+     },
+     {
+      "level": 3,
+      "interA": 100,
+      "interB": 100,
+      "nextExpVal": 100,
+      "nextAttrVal": 200
+     },
+     {
+      "level": 4,
+      "interA": 200,
+      "interB": 200,
+      "nextExpVal": 100,
+      "nextAttrVal": 400
+     },
+     {
+      "level": 5,
+      "interA": 400,
+      "interB": 400,
+      "nextExpVal": 100,
+      "nextAttrVal": 800
+     },
+     {
+      "level": 6,
+      "interA": 800,
+      "interB": 800,
+      "nextExpVal": 100,
+      "nextAttrVal": 1200
+     },
+     {
+      "level": 7,
+      "interA": 1200,
+      "interB": 1200,
+      "nextExpVal": 100,
+      "nextAttrVal": 1400
+     },
+     {
+      "level": 8,
+      "interA": 1400,
+      "interB": 1400,
+      "nextExpVal": 100,
+      "nextAttrVal": 1820
+     },
+     {
+      "level": 9,
+      "interA": 1820,
+      "interB": 1820,
+      "nextExpVal": 0,
+      "nextAttrVal": 0
+     }
+    ],
+    "feedItem": {
+     "id": "1700005",
+     "name": "刺球果",
+     "experience": 100
+    }
+   },
+   {
+    "id": "230",
+    "name": "破韧值",
+    "isRatio": false,
+    "icon": "tex_icon_status_brk.png",
+    "values": [
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240
+    ],
+    "talents": [
+     {
+      "level": 1,
+      "interA": 80,
+      "interB": 80,
+      "nextExpVal": 100,
+      "nextAttrVal": 90
+     },
+     {
+      "level": 2,
+      "interA": 90,
+      "interB": 90,
+      "nextExpVal": 100,
+      "nextAttrVal": 100
+     },
+     {
+      "level": 3,
+      "interA": 100,
+      "interB": 100,
+      "nextExpVal": 100,
+      "nextAttrVal": 110
+     },
+     {
+      "level": 4,
+      "interA": 110,
+      "interB": 110,
+      "nextExpVal": 100,
+      "nextAttrVal": 120
+     },
+     {
+      "level": 5,
+      "interA": 120,
+      "interB": 120,
+      "nextExpVal": 100,
+      "nextAttrVal": 130
+     },
+     {
+      "level": 6,
+      "interA": 130,
+      "interB": 130,
+      "nextExpVal": 100,
+      "nextAttrVal": 140
+     },
+     {
+      "level": 7,
+      "interA": 140,
+      "interB": 140,
+      "nextExpVal": 100,
+      "nextAttrVal": 150
+     },
+     {
+      "level": 8,
+      "interA": 150,
+      "interB": 150,
+      "nextExpVal": 100,
+      "nextAttrVal": 165
+     },
+     {
+      "level": 9,
+      "interA": 165,
+      "interB": 165,
+      "nextExpVal": 0,
+      "nextAttrVal": 0
+     }
+    ],
+    "feedItem": {
+     "id": "1700004",
+     "name": "尖尖果",
+     "experience": 100
+    }
+   },
+   {
+    "id": "229",
+    "name": "超限强度",
+    "isRatio": false,
+    "icon": "tex_icon_status_jstk.png",
+    "values": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     35,
+     36,
+     39,
+     41,
+     42,
+     45,
+     47,
+     48,
+     51,
+     53,
+     55,
+     57,
+     59,
+     61,
+     63,
+     65,
+     67,
+     69,
+     71,
+     73,
+     75,
+     77,
+     79,
+     81,
+     84,
+     85,
+     87,
+     90,
+     91,
+     94,
+     96,
+     97,
+     100,
+     102,
+     104,
+     106,
+     108,
+     110,
+     112,
+     114,
+     116,
+     118,
+     120,
+     122,
+     124,
+     126,
+     128,
+     130,
+     132,
+     134,
+     136,
+     139,
+     140,
+     142,
+     145,
+     146,
+     149,
+     151,
+     153,
+     155,
+     157,
+     159,
+     161,
+     163,
+     165,
+     167,
+     169,
+     171,
+     173,
+     175,
+     177,
+     179,
+     181,
+     183,
+     185,
+     188,
+     189,
+     191,
+     194,
+     195,
+     197,
+     200,
+     202,
+     204,
+     206,
+     208,
+     210,
+     212,
+     214,
+     216,
+     218,
+     220,
+     222,
+     224,
+     226
+    ],
+    "talents": [
+     {
+      "level": 1,
+      "interA": 80,
+      "interB": 80,
+      "nextExpVal": 100,
+      "nextAttrVal": 90
+     },
+     {
+      "level": 2,
+      "interA": 90,
+      "interB": 90,
+      "nextExpVal": 100,
+      "nextAttrVal": 100
+     },
+     {
+      "level": 3,
+      "interA": 100,
+      "interB": 100,
+      "nextExpVal": 100,
+      "nextAttrVal": 110
+     },
+     {
+      "level": 4,
+      "interA": 110,
+      "interB": 110,
+      "nextExpVal": 100,
+      "nextAttrVal": 120
+     },
+     {
+      "level": 5,
+      "interA": 120,
+      "interB": 120,
+      "nextExpVal": 100,
+      "nextAttrVal": 130
+     },
+     {
+      "level": 6,
+      "interA": 130,
+      "interB": 130,
+      "nextExpVal": 100,
+      "nextAttrVal": 140
+     },
+     {
+      "level": 7,
+      "interA": 140,
+      "interB": 140,
+      "nextExpVal": 100,
+      "nextAttrVal": 150
+     },
+     {
+      "level": 8,
+      "interA": 150,
+      "interB": 150,
+      "nextExpVal": 100,
+      "nextAttrVal": 165
+     },
+     {
+      "level": 9,
+      "interA": 165,
+      "interB": 165,
+      "nextExpVal": 0,
+      "nextAttrVal": 0
+     }
+    ],
+    "feedItem": {
+     "id": "1700006",
+     "name": "灵晶果",
+     "experience": 100
+    }
+   },
+   {
+    "id": "8",
+    "name": "暴击伤害",
+    "isRatio": true,
+    "icon": "tex_icon_status_bjsh.png",
+    "values": [
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000
+    ],
+    "talents": []
+   },
+   {
+    "id": "23",
+    "name": "治疗加成",
+    "isRatio": true,
+    "icon": "tex_icon_status_zhljc.png",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "talents": []
+   },
+   {
+    "id": "24",
+    "name": "受到治疗加成",
+    "isRatio": true,
+    "icon": "tex_icon_status_zhljc2.png",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "talents": []
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "exp": 10
+   },
+   {
+    "level": 2,
+    "exp": 15
+   },
+   {
+    "level": 3,
+    "exp": 20
+   },
+   {
+    "level": 4,
+    "exp": 25
+   },
+   {
+    "level": 5,
+    "exp": 30
+   },
+   {
+    "level": 6,
+    "exp": 35
+   },
+   {
+    "level": 7,
+    "exp": 40
+   },
+   {
+    "level": 8,
+    "exp": 45
+   },
+   {
+    "level": 9,
+    "exp": 50
+   },
+   {
+    "level": 10,
+    "exp": 135
+   },
+   {
+    "level": 11,
+    "exp": 140
+   },
+   {
+    "level": 12,
+    "exp": 145
+   },
+   {
+    "level": 13,
+    "exp": 155
+   },
+   {
+    "level": 14,
+    "exp": 160
+   },
+   {
+    "level": 15,
+    "exp": 165
+   },
+   {
+    "level": 16,
+    "exp": 175
+   },
+   {
+    "level": 17,
+    "exp": 185
+   },
+   {
+    "level": 18,
+    "exp": 200
+   },
+   {
+    "level": 19,
+    "exp": 235
+   },
+   {
+    "level": 20,
+    "exp": 270
+   },
+   {
+    "level": 21,
+    "exp": 300
+   },
+   {
+    "level": 22,
+    "exp": 330
+   },
+   {
+    "level": 23,
+    "exp": 400
+   },
+   {
+    "level": 24,
+    "exp": 470
+   },
+   {
+    "level": 25,
+    "exp": 530
+   },
+   {
+    "level": 26,
+    "exp": 600
+   },
+   {
+    "level": 27,
+    "exp": 670
+   },
+   {
+    "level": 28,
+    "exp": 730
+   },
+   {
+    "level": 29,
+    "exp": 800
+   },
+   {
+    "level": 30,
+    "exp": 1330
+   },
+   {
+    "level": 31,
+    "exp": 1400
+   },
+   {
+    "level": 32,
+    "exp": 1470
+   },
+   {
+    "level": 33,
+    "exp": 1530
+   },
+   {
+    "level": 34,
+    "exp": 1600
+   },
+   {
+    "level": 35,
+    "exp": 1670
+   },
+   {
+    "level": 36,
+    "exp": 1730
+   },
+   {
+    "level": 37,
+    "exp": 1800
+   },
+   {
+    "level": 38,
+    "exp": 1870
+   },
+   {
+    "level": 39,
+    "exp": 1930
+   },
+   {
+    "level": 40,
+    "exp": 2000
+   },
+   {
+    "level": 41,
+    "exp": 2070
+   },
+   {
+    "level": 42,
+    "exp": 2130
+   },
+   {
+    "level": 43,
+    "exp": 2200
+   },
+   {
+    "level": 44,
+    "exp": 2270
+   },
+   {
+    "level": 45,
+    "exp": 2330
+   },
+   {
+    "level": 46,
+    "exp": 2400
+   },
+   {
+    "level": 47,
+    "exp": 2470
+   },
+   {
+    "level": 48,
+    "exp": 2530
+   },
+   {
+    "level": 49,
+    "exp": 2600
+   },
+   {
+    "level": 50,
+    "exp": 3330
+   },
+   {
+    "level": 51,
+    "exp": 3400
+   },
+   {
+    "level": 52,
+    "exp": 3470
+   },
+   {
+    "level": 53,
+    "exp": 3530
+   },
+   {
+    "level": 54,
+    "exp": 3600
+   },
+   {
+    "level": 55,
+    "exp": 3670
+   },
+   {
+    "level": 56,
+    "exp": 3730
+   },
+   {
+    "level": 57,
+    "exp": 3800
+   },
+   {
+    "level": 58,
+    "exp": 3870
+   },
+   {
+    "level": 59,
+    "exp": 3930
+   },
+   {
+    "level": 60,
+    "exp": 4000
+   },
+   {
+    "level": 61,
+    "exp": 4100
+   },
+   {
+    "level": 62,
+    "exp": 4100
+   },
+   {
+    "level": 63,
+    "exp": 4200
+   },
+   {
+    "level": 64,
+    "exp": 4300
+   },
+   {
+    "level": 65,
+    "exp": 4300
+   },
+   {
+    "level": 66,
+    "exp": 4400
+   },
+   {
+    "level": 67,
+    "exp": 4500
+   },
+   {
+    "level": 68,
+    "exp": 4500
+   },
+   {
+    "level": 69,
+    "exp": 4600
+   },
+   {
+    "level": 70,
+    "exp": 6000
+   },
+   {
+    "level": 71,
+    "exp": 6100
+   },
+   {
+    "level": 72,
+    "exp": 6300
+   },
+   {
+    "level": 73,
+    "exp": 6400
+   },
+   {
+    "level": 74,
+    "exp": 6500
+   },
+   {
+    "level": 75,
+    "exp": 6700
+   },
+   {
+    "level": 76,
+    "exp": 6800
+   },
+   {
+    "level": 77,
+    "exp": 6900
+   },
+   {
+    "level": 78,
+    "exp": 7100
+   },
+   {
+    "level": 79,
+    "exp": 7200
+   },
+   {
+    "level": 80,
+    "exp": 9300
+   },
+   {
+    "level": 81,
+    "exp": 9500
+   },
+   {
+    "level": 82,
+    "exp": 9600
+   },
+   {
+    "level": 83,
+    "exp": 9700
+   },
+   {
+    "level": 84,
+    "exp": 9900
+   },
+   {
+    "level": 85,
+    "exp": 10000
+   },
+   {
+    "level": 86,
+    "exp": 10100
+   },
+   {
+    "level": 87,
+    "exp": 10300
+   },
+   {
+    "level": 88,
+    "exp": 10400
+   },
+   {
+    "level": 89,
+    "exp": 10500
+   },
+   {
+    "level": 90,
+    "exp": 13300
+   },
+   {
+    "level": 91,
+    "exp": 13800
+   },
+   {
+    "level": 92,
+    "exp": 14300
+   },
+   {
+    "level": 93,
+    "exp": 14800
+   },
+   {
+    "level": 94,
+    "exp": 15300
+   },
+   {
+    "level": 95,
+    "exp": 15800
+   },
+   {
+    "level": 96,
+    "exp": 16300
+   },
+   {
+    "level": 97,
+    "exp": 16800
+   },
+   {
+    "level": 98,
+    "exp": 17300
+   },
+   {
+    "level": 99,
+    "exp": 17800
+   },
+   {
+    "level": 100,
+    "exp": 0
+   }
+  ],
+  "ranks": [
+   {
+    "nextPetId": "",
+    "levelNeed": 0,
+    "materials": "",
+    "costs": [],
+    "nextPetName": "",
+    "nextPetVisible": false
+   }
+  ],
+  "homeTalentGroups": [
+   "300501#1#3",
+   "300502#1#3",
+   "200501#1#3",
+   "200504#1#3",
+   "800801#1#3",
+   "800803#1#3"
+  ],
+  "homeNormalSkills": [
+   "1#50000713",
+   "2#50000714"
+  ],
+  "homeSkills": [
+   "9999#609999",
+   "4002#604002",
+   "2005#613004",
+   "3005#603005",
+   "4006#604006"
+  ]
+ },
+ "petProgress": {
+  "pulse": {
+   "templateId": "3000",
+   "echo": {
+    "kind": "3",
+    "id": "2290009",
+    "name": "薄金鬼的回响",
+    "quantity": 1,
+    "href": "/items/2290009",
+    "image": {
+     "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+     "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+     "alt": "薄金鬼的回响",
+     "width": 252,
+     "height": 252,
+     "bytes": 22300,
+     "contentType": "image/webp",
+     "source": "CN_PC_3217420"
+    }
+   },
+   "stages": [
+    {
+     "group": 1,
+     "nodes": [
+      {
+       "id": "300101",
+       "node": 1,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 25,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 800,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 21,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 25,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 800,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 21,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 0,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 5000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [],
+       "unlockCondition": "unlocklevel:0",
+       "requiredPlayerLevel": 0,
+       "effectSourceId": "300102"
+      },
+      {
+       "id": "300102",
+       "node": 2,
+       "breakthrough": true,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 25,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 800,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 21,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 0,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 10000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [],
+       "unlockCondition": "unlocklevel:0",
+       "requiredPlayerLevel": 0,
+       "effectSourceId": "300201"
+      }
+     ]
+    },
+    {
+     "group": 2,
+     "nodes": [
+      {
+       "id": "300201",
+       "node": 1,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 100,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 3200,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 84,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 0,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 16000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [],
+       "unlockCondition": "unlocklevel:50",
+       "requiredPlayerLevel": 50,
+       "effectSourceId": "300202"
+      },
+      {
+       "id": "300202",
+       "node": 2,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 4.55,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 3,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 100,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 3200,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 84,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 4.55,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 3,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 0,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 40,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 16000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [],
+       "unlockCondition": "unlocklevel:50",
+       "requiredPlayerLevel": 50,
+       "effectSourceId": "300203"
+      },
+      {
+       "id": "300203",
+       "node": 3,
+       "breakthrough": true,
+       "bonuses": [],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 100,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 3200,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 84,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 4.55,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 3,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 1,
+       "cumulativeSkillLevels": 1,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 60,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 24000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 20,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:50",
+       "requiredPlayerLevel": 50,
+       "effectSourceId": "300203"
+      }
+     ]
+    },
+    {
+     "group": 3,
+     "nodes": [
+      {
+       "id": "300301",
+       "node": 1,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 150,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 4800,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 126,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 4.55,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 3,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 1,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 24000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:60",
+       "requiredPlayerLevel": 60,
+       "effectSourceId": "300302"
+      },
+      {
+       "id": "300302",
+       "node": 2,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 4.55,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 3,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 150,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 4800,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 126,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 9.1,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 6,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 1,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 30,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 24000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:60",
+       "requiredPlayerLevel": 60,
+       "effectSourceId": "300303"
+      },
+      {
+       "id": "300303",
+       "node": 3,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 200,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 6400,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 168,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 9.1,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 6,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 1,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 24000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 15,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:60",
+       "requiredPlayerLevel": 60,
+       "effectSourceId": "300304"
+      },
+      {
+       "id": "300304",
+       "node": 4,
+       "breakthrough": true,
+       "bonuses": [],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 200,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 6400,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 168,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 9.1,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 6,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 1,
+       "cumulativeSkillLevels": 2,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 50,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 30000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 2,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 15,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:60",
+       "requiredPlayerLevel": 60,
+       "effectSourceId": "300304"
+      }
+     ]
+    },
+    {
+     "group": 4,
+     "nodes": [
+      {
+       "id": "300401",
+       "node": 1,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 250,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 8000,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 210,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 9.1,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 6,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 2,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 30000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:70",
+       "requiredPlayerLevel": 70,
+       "effectSourceId": "300402"
+      },
+      {
+       "id": "300402",
+       "node": 2,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 300,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 9600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 252,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 9.1,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 6,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 2,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 36000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:70",
+       "requiredPlayerLevel": 70,
+       "effectSourceId": "300403"
+      },
+      {
+       "id": "300403",
+       "node": 3,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 4.65,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 3,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 300,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 9600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 252,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 13.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 9,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 2,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 36000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:70",
+       "requiredPlayerLevel": 70,
+       "effectSourceId": "300404"
+      },
+      {
+       "id": "300404",
+       "node": 4,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 50,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 1600,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 42,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 350,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 11200,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 294,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 13.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 9,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 2,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 36000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 15,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:70",
+       "requiredPlayerLevel": 70,
+       "effectSourceId": "300405"
+      },
+      {
+       "id": "300405",
+       "node": 5,
+       "breakthrough": true,
+       "bonuses": [],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 350,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 11200,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 294,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 13.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 9,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 1,
+       "cumulativeSkillLevels": 3,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 40000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 15,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:70",
+       "requiredPlayerLevel": 70,
+       "effectSourceId": "300405"
+      }
+     ]
+    },
+    {
+     "group": 5,
+     "nodes": [
+      {
+       "id": "300501",
+       "node": 1,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 100,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 2300,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 44,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 450,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 13500,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 338,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 13.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 9,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 3,
+       "costs": [
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 40000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 6,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:80",
+       "requiredPlayerLevel": 80,
+       "effectSourceId": "300502"
+      },
+      {
+       "id": "300502",
+       "node": 2,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 5,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 4,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 450,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 13500,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 338,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 18.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 13,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 3,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 5,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 45000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 6,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:80",
+       "requiredPlayerLevel": 80,
+       "effectSourceId": "300503"
+      },
+      {
+       "id": "300503",
+       "node": 3,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 5,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 4,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 450,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 13500,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 338,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 23.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 17,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 3,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 10,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 45000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 3,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 6,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:80",
+       "requiredPlayerLevel": 80,
+       "effectSourceId": "300504"
+      },
+      {
+       "id": "300504",
+       "node": 4,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 5,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 4,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 450,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 13500,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 338,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 28.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 21,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 3,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 10,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 45000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 8,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 6,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:80",
+       "requiredPlayerLevel": 80,
+       "effectSourceId": "300505"
+      },
+      {
+       "id": "300505",
+       "node": 5,
+       "breakthrough": false,
+       "bonuses": [
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 5,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 4,
+         "isRatio": false
+        }
+       ],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 450,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 13500,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 338,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 33.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 25,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 0,
+       "cumulativeSkillLevels": 3,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 10,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 45000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 13,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 6,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:80",
+       "requiredPlayerLevel": 80,
+       "effectSourceId": "300506"
+      },
+      {
+       "id": "300506",
+       "node": 6,
+       "breakthrough": true,
+       "bonuses": [],
+       "cumulativeBonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 450,
+         "isRatio": false
+        },
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 13500,
+         "isRatio": false
+        },
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 338,
+         "isRatio": false
+        },
+        {
+         "id": "7",
+         "name": "暴击率",
+         "value": 33.75,
+         "isRatio": true
+        },
+        {
+         "id": "230",
+         "name": "破韧值",
+         "value": 25,
+         "isRatio": false
+        }
+       ],
+       "skillLevels": 1,
+       "cumulativeSkillLevels": 4,
+       "costs": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 15,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 60000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 3,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "refunds": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 50,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 40,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 30,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 18,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 6,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ],
+       "unlockCondition": "unlocklevel:80",
+       "requiredPlayerLevel": 80,
+       "effectSourceId": "300506"
+      }
+     ]
+    }
+   ],
+   "effectMapping": "ordinary-next-row-or-current-skill"
+  },
+  "manual": {
+   "taskGroups": [
+    {
+     "root": "4249",
+     "category": "技能释放",
+     "tasks": [
+      {
+       "id": "4249",
+       "title": "累计释放薄金鬼主动战斗技能3次",
+       "surveyPoints": 10,
+       "target": 3
+      },
+      {
+       "id": "4250",
+       "title": "累计释放薄金鬼主动战斗技能10次",
+       "surveyPoints": 10,
+       "target": 10
+      },
+      {
+       "id": "4251",
+       "title": "累计释放薄金鬼主动战斗技能15次",
+       "surveyPoints": 10,
+       "target": 15
+      },
+      {
+       "id": "4252",
+       "title": "累计释放薄金鬼主动战斗技能25次",
+       "surveyPoints": 10,
+       "target": 25
+      },
+      {
+       "id": "4253",
+       "title": "累计释放薄金鬼主动战斗技能50次",
+       "surveyPoints": 10,
+       "target": 50
+      }
+     ]
+    },
+    {
+     "root": "4254",
+     "category": "等级",
+     "tasks": [
+      {
+       "id": "4254",
+       "title": "将薄金鬼的等级提升至30级",
+       "surveyPoints": 10,
+       "target": 30
+      },
+      {
+       "id": "4255",
+       "title": "将薄金鬼的等级提升至50级",
+       "surveyPoints": 10,
+       "target": 50
+      },
+      {
+       "id": "4256",
+       "title": "将薄金鬼的等级提升至60级",
+       "surveyPoints": 10,
+       "target": 60
+      },
+      {
+       "id": "4257",
+       "title": "将薄金鬼的等级提升至70级",
+       "surveyPoints": 10,
+       "target": 70
+      },
+      {
+       "id": "4258",
+       "title": "将薄金鬼的等级提升至80级",
+       "surveyPoints": 10,
+       "target": 80
+      },
+      {
+       "id": "4259",
+       "title": "将薄金鬼的等级提升至90级",
+       "surveyPoints": 10,
+       "target": 90
+      },
+      {
+       "id": "4260",
+       "title": "将薄金鬼的等级提升至100级",
+       "surveyPoints": 10,
+       "target": 100
+      }
+     ]
+    },
+    {
+     "root": "4261",
+     "category": "亲和",
+     "tasks": [
+      {
+       "id": "4261",
+       "title": "将薄金鬼的亲和等级提升至2级",
+       "surveyPoints": 10,
+       "target": 2
+      },
+      {
+       "id": "4262",
+       "title": "将薄金鬼的亲和等级提升至4级",
+       "surveyPoints": 10,
+       "target": 4
+      },
+      {
+       "id": "4263",
+       "title": "将薄金鬼的亲和等级提升至6级",
+       "surveyPoints": 10,
+       "target": 6
+      },
+      {
+       "id": "4264",
+       "title": "将薄金鬼的亲和等级提升至8级",
+       "surveyPoints": 10,
+       "target": 8
+      },
+      {
+       "id": "4265",
+       "title": "将薄金鬼的亲和等级提升至9级",
+       "surveyPoints": 10,
+       "target": 9
+      },
+      {
+       "id": "4266",
+       "title": "将薄金鬼的亲和等级提升至10级",
+       "surveyPoints": 10,
+       "target": 10
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "label": "图志等级",
+     "sourceRange": "2381–2390",
+     "levels": [
+      {
+       "id": "2381",
+       "level": 1,
+       "title": "新星Ⅰ",
+       "requiredPoints": 10,
+       "surveyFactor": 0,
+       "bonuses": [],
+       "rewards": []
+      },
+      {
+       "id": "2382",
+       "level": 2,
+       "title": "新星Ⅱ",
+       "requiredPoints": 10,
+       "surveyFactor": 0,
+       "bonuses": [
+        {
+         "id": "2001",
+         "name": "攻击",
+         "value": 16,
+         "isRatio": false
+        }
+       ],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 2,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 800,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2383",
+       "level": 3,
+       "title": "新星Ⅲ",
+       "requiredPoints": 10,
+       "surveyFactor": 0,
+       "bonuses": [],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 3,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 1200,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2384",
+       "level": 4,
+       "title": "合星Ⅰ",
+       "requiredPoints": 20,
+       "surveyFactor": 0,
+       "bonuses": [
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 6,
+         "isRatio": false
+        }
+       ],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720001",
+         "name": "青涩的源脉果",
+         "quantity": 4,
+         "href": "/items/1720001",
+         "image": {
+          "sha256": "90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "url": "/api/media/v1/90cf99f6531f5c0ee7d9468c9e004e4b91ced74fe95bd01d082ea65011156c23",
+          "alt": "tex_icon_item_starsoul_fruit01.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 10404,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 1600,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2385",
+       "level": 5,
+       "title": "合星Ⅱ",
+       "requiredPoints": 20,
+       "surveyFactor": 0,
+       "bonuses": [],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 2,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 2500,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2386",
+       "level": 6,
+       "title": "合星Ⅲ",
+       "requiredPoints": 20,
+       "surveyFactor": 0,
+       "bonuses": [
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 4,
+         "isRatio": false
+        }
+       ],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720002",
+         "name": "成熟的源脉果",
+         "quantity": 3,
+         "href": "/items/1720002",
+         "image": {
+          "sha256": "e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "url": "/api/media/v1/e3e0e133e681b8f2b44ce38dfcc68627a85ab79a3a579ecec4367354fdf99800",
+          "alt": "tex_icon_item_starsoul_fruit02.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 12186,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 3000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2387",
+       "level": 7,
+       "title": "伴星Ⅰ",
+       "requiredPoints": 30,
+       "surveyFactor": 0,
+       "bonuses": [],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 2,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 4000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2388",
+       "level": 8,
+       "title": "伴星Ⅱ",
+       "requiredPoints": 30,
+       "surveyFactor": 0,
+       "bonuses": [
+        {
+         "id": "2003",
+         "name": "防御",
+         "value": 4,
+         "isRatio": false
+        }
+       ],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720003",
+         "name": "饱满的源脉果",
+         "quantity": 3,
+         "href": "/items/1720003",
+         "image": {
+          "sha256": "37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "url": "/api/media/v1/37b0b14cc2ca3d1c83e7faaf8691961bbc62ba6017d771530519cad4ca6759f3",
+          "alt": "tex_icon_item_starsoul_fruit03.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 13928,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 5000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2389",
+       "level": 9,
+       "title": "伴星Ⅲ",
+       "requiredPoints": 30,
+       "surveyFactor": 0,
+       "bonuses": [],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 1,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 6000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2390",
+       "level": 10,
+       "title": "结星",
+       "requiredPoints": 0,
+       "surveyFactor": 0,
+       "bonuses": [
+        {
+         "id": "2005",
+         "name": "生命",
+         "value": 80,
+         "isRatio": false
+        }
+       ],
+       "rewards": [
+        {
+         "kind": "3",
+         "id": "1720004",
+         "name": "完美的源脉果",
+         "quantity": 2,
+         "href": "/items/1720004",
+         "image": {
+          "sha256": "b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "url": "/api/media/v1/b12bdf740f51e3a37ec354f4bac781007a6c2c4e97a8e618de2e573ca36897b1",
+          "alt": "tex_icon_item_starsoul_fruit04.png",
+          "width": 252,
+          "height": 252,
+          "bytes": 16494,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "10",
+         "id": "2",
+         "name": "尤尼",
+         "quantity": 8000,
+         "href": "/items/2-2",
+         "image": {
+          "sha256": "e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "url": "/api/media/v1/e51012ba445fea435193a17e76771b99f6778b420fec60cc6b8f9800bda00be4",
+          "alt": "tex_icon_currency_gold.png",
+          "width": 42,
+          "height": 42,
+          "bytes": 1740,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        },
+        {
+         "kind": "3",
+         "id": "2290009",
+         "name": "薄金鬼的回响",
+         "quantity": 1,
+         "href": "/items/2290009",
+         "image": {
+          "sha256": "8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "url": "/api/media/v1/8ff07f8fbf37c2215c027845190976b6c5a1fb75ea2f4ab220c5c645b80d2c9a",
+          "alt": "薄金鬼的回响",
+          "width": 252,
+          "height": 252,
+          "bytes": 22300,
+          "contentType": "image/webp",
+          "source": "CN_PC_3217420"
+         }
+        }
+       ]
+      }
+     ],
+     "totalBonuses": [
+      {
+       "id": "2001",
+       "name": "攻击",
+       "value": 16,
+       "isRatio": false
+      },
+      {
+       "id": "2003",
+       "name": "防御",
+       "value": 14,
+       "isRatio": false
+      },
+      {
+       "id": "2005",
+       "name": "生命",
+       "value": 80,
+       "isRatio": false
+      }
+     ]
+    }
+   ]
+  },
+  "source": {
+   "petId": "500639",
+   "starsoulTemplateId": "3000",
+   "taskRoots": [
+    "4249",
+    "4254",
+    "4261"
+   ]
+  }
+ },
+ "petSkills": {
+  "battle": [
+   {
+    "id": "50063901",
+    "slot": 1,
+    "configuredLevel": 1,
+    "category": "特技",
+    "title": "狱火连斩",
+    "image": {
+     "url": "/cn-35102511/extra/tex_icon_petskill_500639_01.png",
+     "width": 99,
+     "height": 96,
+     "source": "CN_PC_35089360"
+    },
+    "cooldownSeconds": 24,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "50063901_1–50063901_5",
+      "levels": [
+       {
+        "level": 1,
+        "description": "自身周围爆发能量，并斩击敌方，至多造成397.5%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成485.6%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。",
+        "power": 350,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "自身周围爆发能量，并斩击敌方，至多造成397.5%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成485.6%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。"
+         }
+        ]
+       },
+       {
+        "level": 2,
+        "description": "自身周围爆发能量，并斩击敌方，至多造成476.6%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成582.7%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。",
+        "power": 350,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "自身周围爆发能量，并斩击敌方，至多造成476.6%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成582.7%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。"
+         }
+        ]
+       },
+       {
+        "level": 3,
+        "description": "自身周围爆发能量，并斩击敌方，至多造成595.9%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成728.4%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。",
+        "power": 350,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "自身周围爆发能量，并斩击敌方，至多造成595.9%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成728.4%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。"
+         }
+        ]
+       },
+       {
+        "level": 4,
+        "description": "自身周围爆发能量，并斩击敌方，至多造成714.9%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成874%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。",
+        "power": 350,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "自身周围爆发能量，并斩击敌方，至多造成714.9%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成874%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。"
+         }
+        ]
+       },
+       {
+        "level": 5,
+        "description": "自身周围爆发能量，并斩击敌方，至多造成794.5%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成971.1%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。",
+        "power": 350,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "自身周围爆发能量，并斩击敌方，至多造成794.5%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成971.1%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。\n「束缚」：使持有者无法移动。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "9",
+    "iconColor": "#9a76f5"
+   },
+   {
+    "id": "509003",
+    "slot": 1,
+    "configuredLevel": 1,
+    "category": "技能",
+    "title": "暗影斩",
+    "cooldownSeconds": 3,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "509003_1–509003_5",
+      "levels": [
+       {
+        "level": 1,
+        "description": "斩击前方，对前方区域内的敌方造成39.3%攻击力的暗属性伤害。",
+        "power": 25,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "斩击前方，对前方区域内的敌方造成39.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 2,
+        "description": "斩击前方，对前方区域内的敌方造成47.2%攻击力的暗属性伤害。",
+        "power": 25,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "斩击前方，对前方区域内的敌方造成47.2%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 3,
+        "description": "斩击前方，对前方区域内的敌方造成59%攻击力的暗属性伤害。",
+        "power": 25,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "斩击前方，对前方区域内的敌方造成59%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 4,
+        "description": "斩击前方，对前方区域内的敌方造成70.8%攻击力的暗属性伤害。",
+        "power": 25,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "斩击前方，对前方区域内的敌方造成70.8%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 5,
+        "description": "斩击前方，对前方区域内的敌方造成78.7%攻击力的暗属性伤害。",
+        "power": 25,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "斩击前方，对前方区域内的敌方造成78.7%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "9",
+    "iconColor": "#9a76f5",
+    "image": {
+     "url": "/cn-35102511/companion/tex_icon_petskill_509003.png",
+     "width": 90,
+     "height": 95,
+     "contentType": "image/png",
+     "source": "CN_PC_35089360"
+    }
+   },
+   {
+    "id": "509019",
+    "slot": 2,
+    "configuredLevel": 1,
+    "category": "技能",
+    "title": "幽火爆裂",
+    "cooldownSeconds": 16,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "509019_1–509019_5",
+      "levels": [
+       {
+        "level": 1,
+        "description": "以自身为中心爆发幽火暗焰，对范围内敌方造成8.5%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成3.6%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者3.6%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者12.8%攻击力的暗属性伤害。",
+        "power": 75,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "以自身为中心爆发幽火暗焰，对范围内敌方造成8.5%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。随后向敌方发射大量幽火球，每颗命中时造成3.6%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者3.6%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，持续6秒，结束时对持有者造成等同于赋予者12.8%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 2,
+        "description": "以自身为中心爆发幽火暗焰，对范围内敌方造成10.2%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成4.3%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者4.3%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者15.3%攻击力的暗属性伤害。",
+        "power": 75,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "以自身为中心爆发幽火暗焰，对范围内敌方造成10.2%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。随后向敌方发射大量幽火球，每颗命中时造成4.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者4.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，持续6秒，结束时对持有者造成等同于赋予者15.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 3,
+        "description": "以自身为中心爆发幽火暗焰，对范围内敌方造成12.8%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成5.3%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者5.3%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者19.2%攻击力的暗属性伤害。",
+        "power": 75,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "以自身为中心爆发幽火暗焰，对范围内敌方造成12.8%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。随后向敌方发射大量幽火球，每颗命中时造成5.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者5.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，持续6秒，结束时对持有者造成等同于赋予者19.2%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 4,
+        "description": "以自身为中心爆发幽火暗焰，对范围内敌方造成15.3%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成6.4%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者6.4%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者23%攻击力的暗属性伤害。",
+        "power": 75,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "以自身为中心爆发幽火暗焰，对范围内敌方造成15.3%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。随后向敌方发射大量幽火球，每颗命中时造成6.4%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者6.4%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，持续6秒，结束时对持有者造成等同于赋予者23%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       },
+       {
+        "level": 5,
+        "description": "以自身为中心爆发幽火暗焰，对范围内敌方造成17%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成7.1%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者7.1%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者25.6%攻击力的暗属性伤害。",
+        "power": 75,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "以自身为中心爆发幽火暗焰，对范围内敌方造成17%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。随后向敌方发射大量幽火球，每颗命中时造成7.1%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并赋予敌方「鬼火」效果。\n「鬼火」：每秒对持有者造成等同于赋予者7.1%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，持续6秒，结束时对持有者造成等同于赋予者25.6%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "9",
+    "iconColor": "#9a76f5",
+    "image": {
+     "url": "/cn-35102511/companion/tex_icon_petskillpool_509019.png",
+     "width": 85,
+     "height": 87,
+     "contentType": "image/png",
+     "source": "CN_PC_35089360"
+    }
+   },
+   {
+    "id": "50063904",
+    "slot": 601,
+    "configuredLevel": 1,
+    "category": "合击",
+    "title": "薄金爪",
+    "cooldownSeconds": 5,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "50063904_1–50063904_5",
+      "levels": [
+       {
+        "level": 1,
+        "description": "攻击敌方，造成251.1%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+        "power": 10,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "攻击敌方，造成251.1%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，对敌方架势槽造成大量伤害。"
+         }
+        ]
+       },
+       {
+        "level": 2,
+        "description": "攻击敌方，造成351.6%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+        "power": 10,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "攻击敌方，造成351.6%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，对敌方架势槽造成大量伤害。"
+         }
+        ]
+       },
+       {
+        "level": 3,
+        "description": "攻击敌方，造成452%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+        "power": 10,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "攻击敌方，造成452%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，对敌方架势槽造成大量伤害。"
+         }
+        ]
+       },
+       {
+        "level": 4,
+        "description": "攻击敌方，造成552.5%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+        "power": 10,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "攻击敌方，造成552.5%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，对敌方架势槽造成大量伤害。"
+         }
+        ]
+       },
+       {
+        "level": 5,
+        "description": "攻击敌方，造成652.9%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+        "power": 10,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "攻击敌方，造成652.9%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，对敌方架势槽造成大量伤害。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "9",
+    "iconColor": "#9a76f5",
+    "image": {
+     "url": "/cn-35102511/companion/tex_icon_skill_petbreakatk.png",
+     "width": 108,
+     "height": 99,
+     "contentType": "image/png",
+     "source": "CN_PC_35089360"
+    }
+   }
+  ],
+  "duel": [
+   {
+    "id": "50063905",
+    "slot": 206,
+    "configuredLevel": 1,
+    "category": "特技",
+    "title": "狱火连斩",
+    "image": {
+     "url": "/cn-35102511/extra/tex_icon_petskill_500639_01.png",
+     "width": 99,
+     "height": 96,
+     "source": "CN_PC_35089360"
+    },
+    "cooldownSeconds": 0,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "50063905_1–50063905_1",
+      "levels": [
+       {
+        "level": 1,
+        "description": "自身周围爆发能量，赋予敌方「束缚」效果，持续5秒。斩击敌方，至多造成257%攻击力的暗属性伤害，并使敌方受到的暗属性伤害提高20%，持续16秒。最终斩出一段剑气，至多对敌方造成121%攻击力的暗属性伤害，该次攻击命中时，若敌方被赋予的「腐蚀」效果达10层及以上，则清空「腐蚀」层数，并造成其最大生命值25%的伤害。\n「束缚」：使持有者无法移动。\n「腐蚀」：每秒对拥有者造成其生命值上限0.4%的无属性伤害，其中20%为真实伤害，至多可叠加20层，持续10秒。",
+        "power": 190,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "自身周围爆发能量，赋予敌方「束缚」效果，持续5秒。斩击敌方，至多造成257%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，并使敌方受到的暗属性伤害提高20%，持续16秒。最终斩出一段剑气，至多对敌方造成121%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "，该次攻击命中时，若敌方被赋予的「腐蚀」效果达10层及以上，则清空「腐蚀」层数，并造成其最大生命值25%的伤害。\n「束缚」：使持有者无法移动。\n「腐蚀」：每秒对拥有者造成其生命值上限0.4%的无属性伤害，其中20%为真实伤害，至多可叠加20层，持续10秒。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "9",
+    "iconColor": "#9a76f5"
+   },
+   {
+    "id": "5090012",
+    "slot": 1,
+    "configuredLevel": 1,
+    "category": "技能",
+    "title": "暗星",
+    "cooldownSeconds": 3,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "5090012_1–5090012_1",
+      "levels": [
+       {
+        "level": 1,
+        "description": "向敌方发射3颗暗星，每颗造成20%攻击力的暗属性伤害。",
+        "power": 15,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "向敌方发射3颗暗星，每颗造成20%攻击力的"
+         },
+         {
+          "text": "暗属性伤害",
+          "color": "#7d5bbc"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "9",
+    "iconColor": "#9a76f5",
+    "image": {
+     "url": "/cn-35102511/companion/tex_icon_petskill_509001.png",
+     "width": 92,
+     "height": 86,
+     "contentType": "image/png",
+     "source": "CN_PC_35089360"
+    }
+   },
+   {
+    "id": "5010013",
+    "slot": 2,
+    "configuredLevel": 1,
+    "category": "技能",
+    "title": "爆裂火球",
+    "cooldownSeconds": 8,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "5010013_1–5010013_1",
+      "levels": [
+       {
+        "level": 1,
+        "description": "向敌方发射1枚大火球，造成160%攻击力的火属性伤害。",
+        "power": 40,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "向敌方发射1枚大火球，造成160%攻击力的"
+         },
+         {
+          "text": "火属性伤害",
+          "color": "#d25556"
+         },
+         {
+          "text": "。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "1",
+    "iconColor": "#fb7675",
+    "image": {
+     "url": "/cn-35102511/companion/tex_icon_petskill_501016.png",
+     "width": 107,
+     "height": 107,
+     "contentType": "image/png",
+     "source": "CN_PC_35089360"
+    }
+   },
+   {
+    "id": "510200639",
+    "slot": 351,
+    "configuredLevel": 1,
+    "category": "特性",
+    "title": "特性",
+    "cooldownSeconds": 0,
+    "variants": [
+     {
+      "label": "当前原生配置",
+      "sourceRange": "510200639_1–510200639_1",
+      "levels": [
+       {
+        "level": 1,
+        "description": "攻击命中时，有30%的概率赋予敌方1层「腐蚀」效果。\n处于待部署状态时，每秒为自身恢复25点能量。\n「腐蚀」：每秒对拥有者造成其生命值上限0.4%的无属性伤害，其中20%为真实伤害，至多可叠加20层，持续10秒。",
+        "power": 0,
+        "missingValue": false,
+        "descriptionRuns": [
+         {
+          "text": "攻击命中时，有30%的概率赋予敌方1层「腐蚀」效果。\n处于待部署状态时，每秒为自身恢复25点能量。\n「腐蚀」：每秒对拥有者造成其生命值上限0.4%的无属性伤害，其中20%为真实伤害，至多可叠加20层，持续10秒。"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "elementId": "0",
+    "iconColor": "#828282",
+    "image": {
+     "url": "/cn-35102511/companion/tex_icon_skill_199001_04.png",
+     "width": 126,
+     "height": 127,
+     "contentType": "image/png",
+     "source": "CN_PC_35089360"
+    }
+   }
+  ],
+  "tags": [
+   {
+    "id": "101",
+    "name": "近攻"
+   },
+   {
+    "id": "202",
+    "name": "爆发"
+   }
+  ],
+  "pulseSkillLevels": 4,
+  "source": {
+   "petId": "500639",
+   "tables": [
+    "pet",
+    "skill",
+    "skill_level",
+    "skillsub_logic",
+    "kibo_duel_tag"
+   ]
+  }
+ },
+ "petFactors": {
+  "innate": [
+   {
+    "id": "532071",
+    "name": "开心果·普通",
+    "rarity": 3,
+    "type": "伤害提升类",
+    "description": "战斗开始后，友方全体暴击率提高3%，持续10秒。"
+   },
+   {
+    "id": "532072",
+    "name": "开心果·优良",
+    "rarity": 4,
+    "type": "伤害提升类",
+    "description": "战斗开始后，友方全体暴击率提高4%，持续10秒。"
+   },
+   {
+    "id": "532073",
+    "name": "开心果·卓越",
+    "rarity": 5,
+    "type": "伤害提升类",
+    "description": "战斗开始后，友方全体暴击率提高5%，持续10秒。"
+   },
+   {
+    "id": "532080",
+    "name": "开朗·普通",
+    "rarity": 3,
+    "type": "伤害提升类",
+    "description": "友方全体攻击力提高1%，暴击率提高1%，造成暴击伤害提高1.5%。"
+   },
+   {
+    "id": "532081",
+    "name": "开朗·优良",
+    "rarity": 4,
+    "type": "伤害提升类",
+    "description": "友方全体攻击力提高2%，暴击率提高1.5%，造成暴击伤害提高2%。"
+   },
+   {
+    "id": "532082",
+    "name": "开朗·卓越",
+    "rarity": 5,
+    "type": "伤害提升类",
+    "description": "友方全体攻击力提高2%，暴击率提高2%，造成暴击伤害提高3%。"
+   }
+  ],
+  "recommended": [
+   {
+    "id": "533022",
+    "name": "孤傲·普通",
+    "rarity": 3,
+    "type": "伤害提升类",
+    "description": "自身造成的暗属性伤害提高10%。"
+   },
+   {
+    "id": "533023",
+    "name": "孤傲·优良",
+    "rarity": 4,
+    "type": "伤害提升类",
+    "description": "自身造成的暗属性伤害提高15%。"
+   },
+   {
+    "id": "533024",
+    "name": "孤傲·卓越",
+    "rarity": 5,
+    "type": "伤害提升类",
+    "description": "自身造成的暗属性伤害提高20%。"
+   },
+   {
+    "id": "533043",
+    "name": "热情·普通",
+    "rarity": 3,
+    "type": "伤害提升类",
+    "description": "自身造成的火属性伤害提高10%。"
+   },
+   {
+    "id": "533044",
+    "name": "热情·优良",
+    "rarity": 4,
+    "type": "伤害提升类",
+    "description": "自身造成的火属性伤害提高15%。"
+   },
+   {
+    "id": "533045",
+    "name": "热情·卓越",
+    "rarity": 5,
+    "type": "伤害提升类",
+    "description": "自身造成的火属性伤害提高20%。"
+   },
+   {
+    "id": "533010",
+    "name": "好胜·普通",
+    "rarity": 3,
+    "type": "伤害提升类",
+    "description": "自身攻击力提高100点。"
+   },
+   {
+    "id": "533011",
+    "name": "好胜·优良",
+    "rarity": 4,
+    "type": "伤害提升类",
+    "description": "自身攻击力提高200点。"
+   },
+   {
+    "id": "533012",
+    "name": "好胜·卓越",
+    "rarity": 5,
+    "type": "伤害提升类",
+    "description": "自身攻击力提高300点。"
+   },
+   {
+    "id": "533034",
+    "name": "斗士·普通",
+    "rarity": 3,
+    "type": "伤害提升类",
+    "description": "自身攻击力提高7.1%。"
+   },
+   {
+    "id": "533035",
+    "name": "斗士·优良",
+    "rarity": 4,
+    "type": "伤害提升类",
+    "description": "自身攻击力提高10.7%。"
+   },
+   {
+    "id": "533036",
+    "name": "斗士·卓越",
+    "rarity": 5,
+    "type": "伤害提升类",
+    "description": "自身攻击力提高14.3%。"
+   },
+   {
+    "id": "533082",
+    "name": "敦厚·普通",
+    "rarity": 3,
+    "type": "特殊效能类",
+    "description": "自身攻击力提高3.6%，防御力提高2.5%。"
+   },
+   {
+    "id": "533083",
+    "name": "敦厚·优良",
+    "rarity": 4,
+    "type": "特殊效能类",
+    "description": "自身攻击力提高5.4%，防御力提高3.8%。"
+   },
+   {
+    "id": "533084",
+    "name": "敦厚·卓越",
+    "rarity": 5,
+    "type": "特殊效能类",
+    "description": "自身攻击力提高7.2%，防御力提高5%。"
+   },
+   {
+    "id": "533085",
+    "name": "健壮·普通",
+    "rarity": 3,
+    "type": "特殊效能类",
+    "description": "自身攻击力提高75点，生命值提高200点。"
+   },
+   {
+    "id": "533086",
+    "name": "健壮·优良",
+    "rarity": 4,
+    "type": "特殊效能类",
+    "description": "自身攻击力提高110点，生命值提高300点。"
+   },
+   {
+    "id": "533087",
+    "name": "健壮·卓越",
+    "rarity": 5,
+    "type": "特殊效能类",
+    "description": "自身攻击力提高150点，生命值提高400点。"
+   }
+  ],
+  "randomDrops": [],
+  "unresolvedBaseIds": [
+   "530120",
+   "530292",
+   "530464"
+  ],
+  "source": {
+   "petId": "500639",
+   "tables": [
+    "pet",
+    "pet_dna",
+    "pet_dna_type",
+    "skill_level",
+    "pet_dnadrop",
+    "pet_dnapool"
+   ]
+  }
+ },
+ "petEcology": {
+  "ranch": [
+   {
+    "dropId": "12093",
+    "itemId": "302024",
+    "name": "凝形晶核",
+    "href": "/items/302024",
+    "probabilityPercent": 100,
+    "min": 1,
+    "max": 1,
+    "intervalSeconds": 720,
+    "expectedPerDay": 120
+   },
+   {
+    "dropId": "11093",
+    "itemId": "302025",
+    "name": "密文轮盘",
+    "href": "/items/302025",
+    "probabilityPercent": 100,
+    "min": 1,
+    "max": 1,
+    "intervalSeconds": 720,
+    "expectedPerDay": 120
+   }
+  ],
+  "labor": [
+   {
+    "id": "11",
+    "name": "锻造",
+    "min": 40,
+    "max": 40
+   },
+   {
+    "id": "4",
+    "name": "元素",
+    "min": 20,
+    "max": 20
+   }
+  ],
+  "talentPools": [
+   {
+    "groupId": "300501",
+    "name": "元素先锋",
+    "laborTypeId": "4",
+    "levels": [
+     {
+      "level": 1,
+      "name": "元素先锋",
+      "description": "派驻元素石炉时，加工所需时间-3%。"
+     },
+     {
+      "level": 2,
+      "name": "元素先锋",
+      "description": "派驻元素石炉时，加工所需时间-5%。"
+     },
+     {
+      "level": 3,
+      "name": "元素先锋",
+      "description": "派驻元素石炉时，加工所需时间-10%。"
+     }
+    ]
+   },
+   {
+    "groupId": "300502",
+    "name": "提炼天性",
+    "laborTypeId": "4",
+    "levels": [
+     {
+      "level": 1,
+      "name": "提炼天性",
+      "description": "派驻于元素石炉时，加工完成后，1%概率返还一个基础材料。"
+     },
+     {
+      "level": 2,
+      "name": "提炼天性",
+      "description": "派驻于元素石炉时，加工完成后，1.5%概率返还一个基础材料。"
+     },
+     {
+      "level": 3,
+      "name": "提炼天性",
+      "description": "派驻于元素石炉时，加工完成后，2%概率返还一个基础材料。"
+     }
+    ]
+   },
+   {
+    "groupId": "200501",
+    "name": "暗元素能手",
+    "laborTypeId": "4",
+    "levels": [
+     {
+      "level": 1,
+      "name": "暗元素能手",
+      "description": "元素祭坛暗元素产物3%概率翻倍。"
+     },
+     {
+      "level": 2,
+      "name": "暗元素能手",
+      "description": "元素祭坛暗元素产物5%概率翻倍。"
+     },
+     {
+      "level": 3,
+      "name": "暗元素能手",
+      "description": "元素祭坛暗元素产物10%概率翻倍。"
+     }
+    ]
+   },
+   {
+    "groupId": "200504",
+    "name": "火元素能手",
+    "laborTypeId": "4",
+    "levels": [
+     {
+      "level": 1,
+      "name": "火元素能手",
+      "description": "元素祭坛火元素产物3%概率翻倍。"
+     },
+     {
+      "level": 2,
+      "name": "火元素能手",
+      "description": "元素祭坛火元素产物5%概率翻倍。"
+     },
+     {
+      "level": 3,
+      "name": "火元素能手",
+      "description": "元素祭坛火元素产物10%概率翻倍。"
+     }
+    ]
+   },
+   {
+    "groupId": "800801",
+    "name": "锻造先锋",
+    "laborTypeId": "11",
+    "levels": [
+     {
+      "level": 1,
+      "name": "锻造先锋",
+      "description": "派驻锻造铺时，加工所需时间-3%。"
+     },
+     {
+      "level": 2,
+      "name": "锻造先锋",
+      "description": "派驻锻造铺时，加工所需时间-5%。"
+     },
+     {
+      "level": 3,
+      "name": "锻造先锋",
+      "description": "派驻锻造铺时，加工所需时间-10%。"
+     }
+    ]
+   },
+   {
+    "groupId": "800803",
+    "name": "小胃口的好帮手",
+    "laborTypeId": "11",
+    "levels": [
+     {
+      "level": 1,
+      "name": "小胃口的好帮手",
+      "description": "派驻锻造铺时，饱腹值消耗降低3%。"
+     },
+     {
+      "level": 2,
+      "name": "小胃口的好帮手",
+      "description": "派驻锻造铺时，饱腹值消耗降低5%。"
+     },
+     {
+      "level": 3,
+      "name": "小胃口的好帮手",
+      "description": "派驻锻造铺时，饱腹值消耗降低10%。"
+     }
+    ]
+   }
+  ],
+  "killDrops": [],
+  "acquisition": {
+   "evolvesFrom": [],
+   "locations": [],
+   "catchable": false
+  }
+ },
+ "petAttributeModel": {
+  "petId": "500639",
+  "stage": 3,
+  "rarity": 5,
+  "recommended": [
+   "1"
+  ],
+  "primaryElement": "9",
+  "primaryElementName": "暗属性",
+  "preciseBaseAttributes": [
+   {
+    "id": "5",
+    "values": [
+     1715.9546,
+     1796.0396,
+     1876.1246,
+     1956.2096,
+     2036.2946,
+     2116.3796,
+     2196.4646,
+     2276.5496,
+     2356.6346,
+     2436.7196,
+     2516.8046,
+     2596.8896,
+     2676.9746,
+     2758.1274,
+     2838.2124,
+     2918.2974,
+     2998.3824,
+     3078.4674,
+     3158.5524,
+     3238.6374,
+     3318.7224,
+     3398.8074,
+     3478.8924,
+     3558.9774,
+     3639.0624,
+     3719.1474,
+     3799.2324,
+     3880.3852,
+     3960.4702,
+     4040.5552,
+     4120.6402,
+     4200.7252,
+     4280.8102,
+     4360.8952,
+     4440.9802,
+     4521.0652,
+     4601.1502,
+     4681.2352,
+     4761.3202,
+     4841.4052,
+     4922.558,
+     5002.643,
+     5082.728,
+     5162.813,
+     5242.898,
+     5322.983,
+     5403.068,
+     5483.153,
+     5563.238,
+     5643.323,
+     5723.408,
+     5803.493,
+     5883.578,
+     5963.663,
+     6044.8158,
+     6124.9008,
+     6204.9858,
+     6285.0708,
+     6365.1558,
+     6445.2408,
+     6525.3258,
+     6605.4108,
+     6685.4958,
+     6765.5808,
+     6845.6658,
+     6925.7508,
+     7005.8358,
+     7085.9208,
+     7167.0736,
+     7247.1586,
+     7327.2436,
+     7407.3286,
+     7487.4136,
+     7567.4986,
+     7647.5836,
+     7727.6686,
+     7807.7536,
+     7887.8386,
+     7967.9236,
+     8048.0086,
+     8128.0936,
+     8209.2464,
+     8289.3314,
+     8369.4164,
+     8449.5014,
+     8529.5864,
+     8609.6714,
+     8689.7564,
+     8769.8414,
+     8849.9264,
+     8930.0114,
+     9010.0964,
+     9090.1814,
+     9170.2664,
+     9250.3514,
+     9331.5042,
+     9411.5892,
+     9491.6742,
+     9571.7592,
+     9651.8442
+    ]
+   },
+   {
+    "id": "1",
+    "values": [
+     18.204,
+     20.0244,
+     21.8448,
+     23.6652,
+     25.4856,
+     27.306,
+     29.1264,
+     30.9468,
+     32.7672,
+     34.5876,
+     37.3182,
+     40.0488,
+     42.7794,
+     45.51,
+     48.2406,
+     50.9712,
+     53.7018,
+     56.4324,
+     59.163,
+     61.8936,
+     65.5344,
+     69.1752,
+     72.816,
+     76.4568,
+     80.0976,
+     83.7384,
+     87.3792,
+     91.02,
+     94.6608,
+     98.3016,
+     103.7628,
+     109.224,
+     114.6852,
+     120.1464,
+     125.6076,
+     131.0688,
+     136.53,
+     141.9912,
+     147.4524,
+     155.6442,
+     161.1054,
+     166.5666,
+     172.0278,
+     177.489,
+     183.8604,
+     189.3216,
+     194.7828,
+     200.244,
+     205.7052,
+     211.1664,
+     216.6276,
+     222.0888,
+     227.55,
+     233.0112,
+     238.4724,
+     243.9336,
+     249.3948,
+     254.856,
+     260.3172,
+     265.7784,
+     271.2396,
+     277.611,
+     283.0722,
+     288.5334,
+     293.9946,
+     299.4558,
+     304.917,
+     310.3782,
+     315.8394,
+     321.3006,
+     327.672,
+     334.0434,
+     339.5046,
+     345.876,
+     352.2474,
+     358.6188,
+     364.9902,
+     371.3616,
+     376.8228,
+     383.1942,
+     389.5656,
+     395.937,
+     402.3084,
+     407.7696,
+     414.141,
+     420.5124,
+     426.8838,
+     433.2552,
+     439.6266,
+     445.0878,
+     450.549,
+     456.9204,
+     462.3816,
+     467.8428,
+     473.304,
+     478.7652,
+     484.2264,
+     489.6876,
+     495.1488,
+     500.61
+    ]
+   },
+   {
+    "id": "3",
+    "values": [
+     64.7326,
+     68.5404,
+     72.3482,
+     74.2521,
+     78.0599,
+     79.9638,
+     83.7716,
+     87.5794,
+     89.4833,
+     93.2911,
+     97.0989,
+     99.0028,
+     102.8106,
+     104.7145,
+     108.5223,
+     112.3301,
+     114.234,
+     118.0418,
+     119.9457,
+     123.7535,
+     127.5613,
+     129.4652,
+     133.273,
+     135.1769,
+     138.9847,
+     142.7925,
+     144.6964,
+     148.5042,
+     152.312,
+     154.2159,
+     158.0237,
+     159.9276,
+     163.7354,
+     167.5432,
+     169.4471,
+     173.2549,
+     175.1588,
+     178.9666,
+     182.7744,
+     184.6783,
+     188.4861,
+     190.39,
+     194.1978,
+     198.0056,
+     199.9095,
+     203.7173,
+     207.5251,
+     209.429,
+     213.2368,
+     215.1407,
+     218.9485,
+     222.7563,
+     224.6602,
+     228.468,
+     230.3719,
+     234.1797,
+     237.9875,
+     239.8914,
+     243.6992,
+     245.6031,
+     249.4109,
+     253.2187,
+     255.1226,
+     258.9304,
+     260.8343,
+     264.6421,
+     268.4499,
+     270.3538,
+     274.1616,
+     277.9694,
+     279.8733,
+     283.6811,
+     285.585,
+     289.3928,
+     293.2006,
+     295.1045,
+     298.9123,
+     300.8162,
+     304.624,
+     308.4318,
+     310.3357,
+     314.1435,
+     316.0474,
+     319.8552,
+     323.663,
+     325.5669,
+     329.3747,
+     333.1825,
+     335.0864,
+     338.8942,
+     340.7981,
+     344.6059,
+     348.4137,
+     350.3176,
+     354.1254,
+     356.0293,
+     359.8371,
+     363.6449,
+     365.5488,
+     369.3566
+    ]
+   },
+   {
+    "id": "7",
+    "values": [
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731,
+     1731
+    ]
+   },
+   {
+    "id": "230",
+    "values": [
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240,
+     240
+    ]
+   },
+   {
+    "id": "229",
+    "values": [
+     24.7455,
+     26.9451,
+     28.5948,
+     30.7944,
+     32.994,
+     35.1936,
+     36.8433,
+     39.0429,
+     41.2425,
+     42.8922,
+     45.0918,
+     47.2914,
+     48.9411,
+     51.1407,
+     53.3403,
+     55.5399,
+     57.1896,
+     59.3892,
+     61.5888,
+     63.2385,
+     65.4381,
+     67.6377,
+     69.8373,
+     71.487,
+     73.6866,
+     75.8862,
+     77.5359,
+     79.7355,
+     81.9351,
+     84.1347,
+     85.7844,
+     87.984,
+     90.1836,
+     91.8333,
+     94.0329,
+     96.2325,
+     97.8822,
+     100.0818,
+     102.2814,
+     104.481,
+     106.1307,
+     108.3303,
+     110.5299,
+     112.1796,
+     114.3792,
+     116.5788,
+     118.7784,
+     120.4281,
+     122.6277,
+     124.8273,
+     126.477,
+     128.6766,
+     130.8762,
+     132.5259,
+     134.7255,
+     136.9251,
+     139.1247,
+     140.7744,
+     142.974,
+     145.1736,
+     146.8233,
+     149.0229,
+     151.2225,
+     153.4221,
+     155.0718,
+     157.2714,
+     159.471,
+     161.1207,
+     163.3203,
+     165.5199,
+     167.1696,
+     169.3692,
+     171.5688,
+     173.7684,
+     175.4181,
+     177.6177,
+     179.8173,
+     181.467,
+     183.6666,
+     185.8662,
+     188.0658,
+     189.7155,
+     191.9151,
+     194.1147,
+     195.7644,
+     197.964,
+     200.1636,
+     202.3632,
+     204.0129,
+     206.2125,
+     208.4121,
+     210.0618,
+     212.2614,
+     214.461,
+     216.1107,
+     218.3103,
+     220.5099,
+     222.7095,
+     224.3592,
+     226.5588
+    ]
+   },
+   {
+    "id": "8",
+    "values": [
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000,
+     15000
+    ]
+   },
+   {
+    "id": "23",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "24",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "extraAttributes": [
+   {
+    "id": "52",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "53",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "54",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "55",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "56",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "57",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "58",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "59",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "60",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "22",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "105",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "51",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "222",
+    "values": [
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000,
+     10000
+    ]
+   },
+   {
+    "id": "29",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "35",
+    "values": [
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5,
+     8.5
+    ]
+   },
+   {
+    "id": "61",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "62",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "63",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "64",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "65",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "66",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "67",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "68",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "69",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "70",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "id": "21",
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "gradeBands": [
+   {
+    "name": "F",
+    "icon": "/media/pet-ui/tex_pet_icon_f.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg6.png",
+    "id": "163",
+    "min": 0,
+    "max": 4991
+   },
+   {
+    "name": "E",
+    "icon": "/media/pet-ui/tex_pet_icon_e.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg6.png",
+    "id": "164",
+    "min": 4992,
+    "max": 5599
+   },
+   {
+    "name": "D",
+    "icon": "/media/pet-ui/tex_pet_icon_d.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg5.png",
+    "id": "165",
+    "min": 5600,
+    "max": 6399
+   },
+   {
+    "name": "C",
+    "icon": "/media/pet-ui/tex_pet_icon_c.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg5.png",
+    "id": "166",
+    "min": 6400,
+    "max": 8799
+   },
+   {
+    "name": "B",
+    "icon": "/media/pet-ui/tex_pet_icon_b.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg4.png",
+    "id": "167",
+    "min": 8800,
+    "max": 9599
+   },
+   {
+    "name": "A",
+    "icon": "/media/pet-ui/tex_pet_icon_a.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg4.png",
+    "id": "168",
+    "min": 9600,
+    "max": 12799
+   },
+   {
+    "name": "S",
+    "icon": "/media/pet-ui/tex_pet_icon_s.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg3.png",
+    "id": "169",
+    "min": 12800,
+    "max": 15999
+   },
+   {
+    "name": "SS",
+    "icon": "/media/pet-ui/tex_pet_icon_ss.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg2.png",
+    "id": "170",
+    "min": 16000,
+    "max": 18399
+   },
+   {
+    "name": "SSS",
+    "icon": "/media/pet-ui/tex_pet_icon_sss.png",
+    "background": "/media/pet-ui/tex_pet_bg_ratingbg1.png",
+    "id": "171",
+    "min": 18400,
+    "max": 99999
+   }
+  ]
+ },
+ "subtitle": "暗、火",
+ "tags": [
+  "辅助",
+  "暗",
+  "火",
+  "幻生类·精怪族",
+  "成熟期",
+  "暗、火"
+ ],
+ "relations": [
+  {
+   "relation": "搭档",
+   "target": "源千代",
+   "to": "/hero/104001"
+  },
+  {
+   "relation": "源脉材料",
+   "target": "薄金鬼的回响",
+   "to": "/items/2290009"
+  }
+ ],
+ "schemaVersion": "azpr-content/2",
+ "attributes": [
+  {
+   "label": "元素",
+   "value": "暗、火"
+  },
+  {
+   "label": "种族",
+   "value": "幻生类·精怪族"
+  },
+  {
+   "label": "阶段",
+   "value": "成熟期"
+  },
+  {
+   "label": "标签",
+   "value": "辅助"
+  },
+  {
+   "label": "身高",
+   "value": "165cm"
+  },
+  {
+   "label": "体型",
+   "value": "中"
+  },
+  {
+   "label": "家园工种",
+   "value": "锻造、元素"
+  },
+  {
+   "label": "掉落素材",
+   "value": "密文轮盘、凝形晶核"
+  },
+  {
+   "label": "图鉴编号",
+   "value": "NO.159A"
+  }
+ ],
+ "petTraits": [
+  {
+   "id": "5101316",
+   "title": "心眼",
+   "body": "自身造成的暴击伤害提高22%。",
+   "level": 1,
+   "levelRowId": "5101316_1",
+   "sourceField": "pet.fPropertyskillList"
+  }
+ ],
+ "petAcquisition": {
+  "petId": "500639",
+  "sourcePackageVersion": "35102511",
+  "evolution": {
+   "nodes": [
+    {
+     "id": "500639",
+     "name": "薄金鬼",
+     "href": "/pet/500639",
+     "image": {
+      "url": "/cn-35102511/pet/tex_icon_pet_500639.png",
+      "width": 311,
+      "height": 303,
+      "source": "CN_PC_35089360",
+      "alt": "薄金鬼"
+     },
+     "stage": "成熟期"
+    }
+   ],
+   "steps": [],
+   "exclusive": true
+  },
+  "eggs": [],
+  "sources": [
+   {
+    "kind": "角色牵绊奖励",
+    "title": "源千代的专属奇波",
+    "href": "/hero/104001",
+    "description": "牵绊等级6级领取",
+    "evidence": [
+     "char_kibo:104001.getType=1 / unlockCondition=13000#104001#6",
+     "hero:104001.kiboId=500639",
+     "pet_customized:500639 → pet:500639"
+    ],
+    "quantity": 1,
+    "receivedLevel": 1,
+    "presetId": "500639",
+    "status": "configured"
+   }
+  ],
+  "locations": [],
+  "coverage": {
+   "directSources": 1,
+   "eggPresets": 0,
+   "evolutionSteps": 0,
+   "captureRegions": 0
+  },
+  "notice": "源千代牵绊等级达到 6 级后领取，不通过野外捕捉或孵化获得。"
+ },
+ "petTraining": {
+  "heading": "潜能训练",
+  "unlockHint": "星识等级达到20级时开启",
+  "rules": [
+   "进行潜能训练时，需为待训练奇波选择一只陪练奇波。",
+   "训练完成后，待训练奇波的潜能属性会提升。",
+   "陪练奇波在对应潜能属性上的等级必须高于待训练奇波。",
+   "训练完成后，陪练奇波将被放生。",
+   "潜能属性等级处于 F～B 级时，每次训练可能提升多个等级。",
+   "达到 A 级后，每次训练只能提升 1 级。"
+  ],
+  "material": {
+   "title": "潜能训练补给",
+   "href": "/items/1760000",
+   "recommended": 640,
+   "other": 320
+  }
+ },
+ "petComparison": {
+  "labor": [
+   {
+    "id": "11",
+    "name": "锻造",
+    "min": 40,
+    "max": 40
+   },
+   {
+    "id": "4",
+    "name": "元素",
+    "min": 20,
+    "max": 20
+   }
+  ],
+  "ranch": [
+   {
+    "id": "302024",
+    "name": "凝形晶核",
+    "expectedPerDay": 120
+   },
+   {
+    "id": "302025",
+    "name": "密文轮盘",
+    "expectedPerDay": 120
+   }
+  ],
+  "marks": [],
+  "mount": null
+ },
+ "petDuelRoles": {
+  "腐蚀": "施加并引爆腐蚀"
+ },
+ "petSkillSearch": [
+  "战斗技能 · 狱火连斩：自身周围爆发能量，并斩击敌方，至多造成397.5%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成485.6%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。 「束缚」：使持有者无法移动。",
+  "战斗技能 · 狱火连斩：自身周围爆发能量，并斩击敌方，至多造成476.6%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成582.7%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。 「束缚」：使持有者无法移动。",
+  "战斗技能 · 狱火连斩：自身周围爆发能量，并斩击敌方，至多造成595.9%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成728.4%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。 「束缚」：使持有者无法移动。",
+  "战斗技能 · 狱火连斩：自身周围爆发能量，并斩击敌方，至多造成714.9%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成874%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。 「束缚」：使持有者无法移动。",
+  "战斗技能 · 狱火连斩：自身周围爆发能量，并斩击敌方，至多造成794.5%攻击力的暗属性伤害，并赋予敌方「束缚」效果，持续5秒。最终斩出1段剑气，至多对敌方造成971.1%攻击力的暗属性伤害。攻击命中时，赋予敌方「受到伤害提高·大」效果，使敌方受到的伤害提高4%，持续16秒。 「束缚」：使持有者无法移动。",
+  "战斗技能 · 暗影斩：斩击前方，对前方区域内的敌方造成39.3%攻击力的暗属性伤害。",
+  "战斗技能 · 暗影斩：斩击前方，对前方区域内的敌方造成47.2%攻击力的暗属性伤害。",
+  "战斗技能 · 暗影斩：斩击前方，对前方区域内的敌方造成59%攻击力的暗属性伤害。",
+  "战斗技能 · 暗影斩：斩击前方，对前方区域内的敌方造成70.8%攻击力的暗属性伤害。",
+  "战斗技能 · 暗影斩：斩击前方，对前方区域内的敌方造成78.7%攻击力的暗属性伤害。",
+  "战斗技能 · 幽火爆裂：以自身为中心爆发幽火暗焰，对范围内敌方造成8.5%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成3.6%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。 「鬼火」：每秒对持有者造成等同于赋予者3.6%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者12.8%攻击力的暗属性伤害。",
+  "战斗技能 · 幽火爆裂：以自身为中心爆发幽火暗焰，对范围内敌方造成10.2%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成4.3%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。 「鬼火」：每秒对持有者造成等同于赋予者4.3%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者15.3%攻击力的暗属性伤害。",
+  "战斗技能 · 幽火爆裂：以自身为中心爆发幽火暗焰，对范围内敌方造成12.8%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成5.3%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。 「鬼火」：每秒对持有者造成等同于赋予者5.3%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者19.2%攻击力的暗属性伤害。",
+  "战斗技能 · 幽火爆裂：以自身为中心爆发幽火暗焰，对范围内敌方造成15.3%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成6.4%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。 「鬼火」：每秒对持有者造成等同于赋予者6.4%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者23%攻击力的暗属性伤害。",
+  "战斗技能 · 幽火爆裂：以自身为中心爆发幽火暗焰，对范围内敌方造成17%攻击力的暗属性伤害。随后向敌方发射大量幽火球，每颗命中时造成7.1%攻击力的暗属性伤害，并赋予敌方「鬼火」效果。 「鬼火」：每秒对持有者造成等同于赋予者7.1%攻击力的暗属性伤害，持续6秒，结束时对持有者造成等同于赋予者25.6%攻击力的暗属性伤害。",
+  "战斗技能 · 薄金爪：攻击敌方，造成251.1%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+  "战斗技能 · 薄金爪：攻击敌方，造成351.6%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+  "战斗技能 · 薄金爪：攻击敌方，造成452%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+  "战斗技能 · 薄金爪：攻击敌方，造成552.5%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+  "战斗技能 · 薄金爪：攻击敌方，造成652.9%攻击力的暗属性伤害，对敌方架势槽造成大量伤害。",
+  "对决技能 · 狱火连斩：自身周围爆发能量，赋予敌方「束缚」效果，持续5秒。斩击敌方，至多造成257%攻击力的暗属性伤害，并使敌方受到的暗属性伤害提高20%，持续16秒。最终斩出一段剑气，至多对敌方造成121%攻击力的暗属性伤害，该次攻击命中时，若敌方被赋予的「腐蚀」效果达10层及以上，则清空「腐蚀」层数，并造成其最大生命值25%的伤害。 「束缚」：使持有者无法移动。 「腐蚀」：每秒对拥有者造成其生命值上限0.4%的无属性伤害，其中20%为真实伤害，至多可叠加20层，持续10秒。",
+  "对决技能 · 暗星：向敌方发射3颗暗星，每颗造成20%攻击力的暗属性伤害。",
+  "对决技能 · 爆裂火球：向敌方发射1枚大火球，造成160%攻击力的火属性伤害。",
+  "对决技能 · 特性：攻击命中时，有30%的概率赋予敌方1层「腐蚀」效果。 处于待部署状态时，每秒为自身恢复25点能量。 「腐蚀」：每秒对拥有者造成其生命值上限0.4%的无属性伤害，其中20%为真实伤害，至多可叠加20层，持续10秒。"
+ ],
+ "_catalogFacets": {
+  "元素": [
+   "暗",
+   "火"
+  ],
+  "种族": [
+   "幻生类·精怪族"
+  ],
+  "阶段": [
+   "成熟期"
+  ],
+  "家园工种": [
+   "锻造",
+   "元素"
+  ],
+  "体型": [
+   "中"
+  ],
+  "战斗定位": [
+   "辅助"
+  ],
+  "异色": [
+   "无"
+  ],
+  "特殊": [
+   "是"
+  ],
+  "对决标签": [
+   "近攻",
+   "爆发"
+  ],
+  "获得印记": [],
+  "消耗印记": [],
+  "牧场产物": [
+   "凝形晶核",
+   "密文轮盘"
+  ],
+  "击杀掉落": [],
+  "捕捉地图": [],
+  "骑乘类型": [
+   "不可骑乘"
+  ],
+  "对决联动": [
+   "腐蚀"
+  ]
+ },
+ "_chainId": "500639",
+ "_chainOrder": 1,
+ "_chainNo": 100
+}
