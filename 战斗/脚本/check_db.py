@@ -314,6 +314,14 @@ def check_cumulative(heroes):
             bad = set(r.get('技能等级') or {}) - nums
             if bad:
                 err('%s 临阶 技能等级 键 %s 不在技能序号里' % (x['名称'], sorted(bad)))
+            if len(r.get('槽位') or []) != 5:
+                err('%s 临阶 %s 槽位应为 5 个' % (x['名称'], r['阶']))
+            for sl in r.get('槽位') or []:
+                if sl.get('类') == '永耀' and sl.get('技能加成'):
+                    err('%s 永耀槽不应带技能加成' % x['名称'])
+                for k in (sl.get('技能加成') or {}):
+                    if k not in nums:
+                        err('%s 临阶槽位 技能加成键 %s 非法' % (x['名称'], k))
         for key in ('临阶', '定弦', '好感'):
             rows = x.get(key) or []
             seen = {}
@@ -362,6 +370,9 @@ def check_global():
         err('克制边数应为 16，实际 %d' % g['克制']['边数'])
     if sorted(g['品级倍率']) != ['1', '2', '3', '4', '5']:
         err('品级倍率缺档')
+    xc = g.get('星赐') or {}
+    if xc.get('永耀之星辰', {}).get('每板颗数', {}).get('总计') != 6:
+        err('全局 星赐 规则缺失或永耀颗数错误')
 
 
 def check_accessors():
@@ -375,9 +386,9 @@ def check_accessors():
     souls = loadout.candidates('灵子', profession='猛攻')
     if not souls or any(x['职业'] not in ('猛攻', '全职业通用') for x in souls):
         err('灵子职业候选筛选错误')
-    h = loadout.hero('末音', level=80, rank=12)
-    if h['状态'] != {'等级': 80, '临阶': 12, '定弦': 0, '好感': 0}:
-        err('末音 Lv80 基线状态解析错误')
+    h = loadout.hero('末音', level=100, rank=12)
+    if h['状态'] != {'等级': 100, '临阶': 12, '定弦': 0, '好感': 0}:
+        err('末音 Lv100 基线状态解析错误')
     if h['技能'][0]['有效等级'] != 11:
         err('末音技能等级未按基础 + 满临阶星赐推导')
     skill = h['技能'][0]['数据']
@@ -417,10 +428,16 @@ def check_accessors():
         err('夏儿派生段只能落在已核验的 Lv11，不得外推其他等级')
     if loadout.hero('星临者（女）')['名称'] != '星临者（主角）':
         err('主角上游名称未归一')
+    for lv, rk in ((80, None), (90, 7), (10, 0)):
+        ok_h = loadout.hero('末音', level=lv, rank=rk)
+        if ok_h['状态']['等级'] != lv:
+            err('星赐开启等级下限口径错误：Lv%s 临阶%s 被拒绝' % (lv, rk))
+    if loadout.hero('末音', level=80)['状态']['临阶'] != 7:
+        err('省略临阶时应取人物等级可开启的最高星赐阶')
     for func, label in (
             (lambda: loadout.hero('末音', level=81), '未配置角色等级'),
-            (lambda: loadout.hero('末音', level=90, rank=7), '临阶等级上限'),
-            (lambda: loadout.hero('末音', level=10, rank=0), '零临阶等级上限'),
+            (lambda: loadout.hero('末音', level=70, rank=7), '星赐开启等级不足'),
+            (lambda: loadout.hero('末音', level=90, rank=9), '高阶星赐人物等级不足'),
             (lambda: loadout.hero('末音', skill_overrides={'1': 0}), '非法技能覆盖'),
             (lambda: loadout.soulessence('厨房的秘密', level=81, rank=5), '灵子突破等级上限')):
         try:
@@ -492,7 +509,7 @@ def check_damage():
     uplift = damage.compare({'总期望': 100}, {'总期望': 110})
     if abs(uplift['提升率'] - 0.1) > 1e-9:
         err('提升率计算错误')
-    h = loadout.hero('末音', level=80, rank=12)
+    h = loadout.hero('末音', level=80, rank=7)
     soul = loadout.soulessence('厨房的秘密', level=80, rank=5, star=0)
     weapon = loadout.equipment('雷殛')
     built = loadout.build(h, [weapon], soul)

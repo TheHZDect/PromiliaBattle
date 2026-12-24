@@ -67,7 +67,8 @@ PromiliaBattle/
 - `派生段.段` 统一表示技能文案段号；`原生段` 表示对应的原始伤害段号。已确认映射逐角色保存，不按数字直接对齐；未映射时先用整套总倍率与候选段合计对账。
 - 游戏原始数据中的空技能占位保留位置并标记 `空占位: true`，附说明；这不是本库漏数，也不代表已生效技能。
 - 破韧只抽 `breakInfo` 的动作总段及状态；未核验段的倍率为 `null`，不展开逐 hit 原始窗口。
-- 临阶/定弦/好感及奇波脉动属性为累计值。
+- 临阶/定弦/好感及奇波脉动属性为累计值。其中「临阶」即星赐，每阶为 5 槽板子，需填满当前板才能升下一阶，升阶另需人物等级达到该阶 `开启等级`（`levelLimit`，是人物等级下限而非上限）。
+- 临阶的 `属性`/`技能等级` 按 **1..N 阶 5 槽全填满** 累计（满 12 阶全槽有效技能等级为 Lv11）；`升阶属性`/`升阶材料` 仅为升阶本身收益，`槽位` 存各槽增量（`类` 为 技能/属性/永耀）。只升阶未填槽或跳过永耀槽时不能直接用满槽累计值。完整规则与「拿满各板技能的最低永耀之星辰消耗」（停 10 板 0 颗 / 停 11 板 1 颗 / 开 12 板填技能槽 3 颗，12 板自身 3 颗永耀不用填）见 `数据/全局.json` 的 `星赐`。
 - 装备主属性已折入传奇品级倍率；查询其他品级时由查询器换算，不能重复乘。
 - 公开仓不附美术，图标和立绘字段为 `null`；用户自行补图后，构建器可恢复本地图片引用。
 
@@ -76,7 +77,7 @@ PromiliaBattle/
 | 字段 | 来源 |
 |---|---|
 | 角色离散等级属性、定弦、好感 | `wiki/hero/loadout.json` |
-| 临阶/星赐累计属性与技能等级收益 | `wiki/hero/details` 的 `numeric.ranks` |
+| 临阶/星赐开启等级、升阶属性/材料、各槽属性与技能收益 | `wiki/hero/details` 的 `numeric.ranks`（升阶/永耀实机规则标注在 `战斗/标注/公共机制.json`） |
 | 技能原文、整套与可用派生段倍率、冷却、能量、总段破韧 | `wiki/hero/details`；本地派生段取自已核验 `breakInfo.damageDetails.groups.hits.normalStage`，破韧来自逐级 `breakInfo` |
 | 装备主属性、强化/星级上限、逐星词条 | `wiki/equipment/details` |
 | 装备词条阶梯与套装数值 | `wiki/hero/loadout.json` |
@@ -124,14 +125,14 @@ python 战斗/脚本/query.py candidates 灵子 --profession 猛攻
 python 战斗/脚本/query.py candidates 奇波 --element 雷
 python 战斗/脚本/query.py candidates 奇波 --buff 雷印
 python 战斗/脚本/query.py candidates 奇波 --buff 团队雷属性增伤
-python 战斗/脚本/query.py hero 末音 --level 80 --rank 12
-python 战斗/脚本/query.py hero 末音 --level 80 --rank 12 --skill 涌雷动之跃
+python 战斗/脚本/query.py hero 末音 --level 80 --rank 7
+python 战斗/脚本/query.py hero 末音 --level 80 --rank 7 --skill 涌雷动之跃
 python 战斗/脚本/query.py equipment 雷殛 --level 15 --star 6 --quality 5
 python 战斗/脚本/query.py soul 厨房的秘密 --level 80 --rank 5 --star 0
 python 战斗/脚本/query.py pet 电锯螳 --level 80 --pulse 5
 ```
 
-默认角色基线为 Lv100、满临阶/星赐、定弦 0、好感 0、裸装。用户指定 Lv80 时仍按指定或默认满临阶取档，不自动选择“最低可用临阶”。
+默认角色基线为 Lv100、满临阶/星赐、定弦 0、好感 0、裸装。用户只指定 Lv80 等较低等级而省略 `rank` 时，默认取该人物等级可开启的最高星赐阶（如 Lv80 → 星赐 7）；显式同时指定 `level` 与 `rank` 时必须满足 `level ≥ 开启等级`（`rank=0` 不限等级），人物等级高于开启等级合法（如 Lv100 + 星赐 7）。`rank=N` 的技能与属性默认 N 阶以下槽位已全填满，部分填槽用 `--skill-bonuses` / `--skill-overrides` 显式指定。
 
 进入对应比较步骤后，装备（含武器）默认取自身强化上限、星级上限、品级 5；灵子默认 Lv100、满突破，**五星灵子星阶 0、四星灵子取满星阶**。这是付费五星与长期可获取四星的不同持有口径，不代表当前账号一定已满星，用户指定时优先采用指定档。省略灵子星阶时，查询器和计算入口也按稀有度取上述默认值。
 

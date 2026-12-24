@@ -88,12 +88,14 @@ def hero(ref, level=100, rank=None, grade=0, favorability=0,
     source = find('角色', ref)
     level_row = pick(source['等级档'], 'Lv', level, source['名称'] + ' 等级')
     ranks = source.get('临阶') or []
-    rank = max((x['阶'] for x in ranks), default=0) if rank is None else rank
+    # 省略 rank 时取人物等级可开启的最高星赐阶（开启等级 ≤ level）
+    rank = (max((x['阶'] for x in ranks if (x.get('开启等级') or 1) <= level), default=0)
+            if rank is None else rank)
     rank_row = pick(ranks, '阶', rank, source['名称'] + ' 临阶') if rank else {'属性': {}, '技能等级': {}}
-    cap = rank_row.get('等级上限') if rank else (ranks[0].get('等级上限') if ranks else None)
-    if cap is not None and level > cap:
-        raise DataError('%s 临阶 %s 的等级上限为 %s，不能取 Lv%s' %
-                        (source['名称'], rank, cap, level))
+    min_level = (rank_row.get('开启等级') or 1) if rank else 1
+    if level < min_level:
+        raise DataError('%s 星赐/临阶 %s 阶需人物等级≥%s，不能取 Lv%s' %
+                        (source['名称'], rank, min_level, level))
     grade_row = pick(source.get('定弦') or [], '阶', grade, source['名称'] + ' 定弦') if grade else {'属性': {}}
     favor_row = (pick(source.get('好感') or [], 'Lv', favorability, source['名称'] + ' 好感')
                  if favorability else {'属性': {}})

@@ -25,8 +25,7 @@ def attr_map(d):
 
 
 def build_rank(r, table):
-    """一阶的全部收益合成一条：阶本身属性 + 该阶 5 个星赐槽的属性与技能等级。
-    星赐最终都会点满，逐槽的名称/槽位/类型对伤害模拟没有消费方，故折叠掉。"""
+    """一阶板子：属性/技能等级为「本板5槽全填满」累计；升阶属性/槽位供部分填槽单独取用。"""
     attrs = {}
     skills = {}
     for src in [conv_attrs(r.get('attributes'), table)] +                [conv_attrs(ru.get('attributes'), table) for ru in r.get('runes', [])]:
@@ -38,8 +37,20 @@ def build_rank(r, table):
         for idx, n in (ru.get('skill') or {}).items():
             key = str(int(idx) + 1)
             skills[key] = skills.get(key, 0) + int(n)
-    return {'阶': r['rank'], '等级上限': r.get('levelLimit'),
-            '属性': attrs, '技能等级': skills}
+    slots = []
+    for ru in r.get('runes', []):
+        ru_skills = {str(int(idx) + 1): int(n) for idx, n in (ru.get('skill') or {}).items()}
+        kind = '永耀' if '永耀之星辰' in ru.get('name', '') else ('技能' if ru_skills else '属性')
+        slot = {'槽': ru.get('slot'), '类': kind,
+                '属性': conv_attrs(ru.get('attributes'), table),
+                '材料': {c['name']: c['quantity'] for c in (ru.get('costs') or [])}}
+        if ru_skills:
+            slot['技能加成'] = ru_skills
+        slots.append(slot)
+    return {'阶': r['rank'], '开启等级': r.get('levelLimit'),
+            '升阶属性': conv_attrs(r.get('attributes'), table),
+            '升阶材料': {c['name']: c['quantity'] for c in (r.get('costs') or [])},
+            '槽位': slots, '属性': attrs, '技能等级': skills}
 
 
 def cumulative(rows, keys=('属性',)):
@@ -257,9 +268,14 @@ def main():
                  '派生段是整套普攻倍率的逐段拆分，不得与整套倍率重复相加。'
                  '派生段完整=false 时只保留已确认段与整套差额，不反推缺失次数。'
                  '空占位是游戏原始数据本身的状态，不代表已生效技能。',
+        '_星赐规则': '临阶=游戏内星赐，每阶为5槽板子。开启等级是升该阶所需人物最低等级（非上限；人物等级可更高）；'
+                     '升阶前置为人物等级达标且上一阶5槽全填满。临阶 属性/技能等级 为 1..N 阶全槽填满累计（满12全槽=有效Lv11）；'
+                     '只升阶不填槽只拿 升阶属性。部分填槽按 升阶属性+已填槽位 累加或用 skill_bonuses/skill_overrides。'
+                     '永耀之星辰·煌在10/11/12板为1/2/3个纯属性槽（无技能加成）；拿满各板技能最低永耀消耗为停10板0颗/停11板1颗/开12板填技能槽3颗。'
+                     '完整规则见 全局.json 的 星赐。',
         '_档位': {'等级': tier_levels(100)},
         '_生成': '战斗/脚本/build_hero.py',
-        '_来源': ['wiki/hero/details', 'wiki/hero/loadout.json', '战斗/标注/角色.json'],
+        '_来源': ['wiki/hero/details', 'wiki/hero/loadout.json', '战斗/标注/角色.json', '战斗/标注/公共机制.json'],
         '_条数': len(heroes),
         '角色': heroes,
     })

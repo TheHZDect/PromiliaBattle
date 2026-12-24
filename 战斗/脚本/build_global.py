@@ -130,7 +130,7 @@ def main():
     mechanics = load(os.path.join(OVERLAY, '公共机制.json'))
     save(os.path.join(ROOT, '战斗', '数据', OUT), {
         '_说明': '全局常量表：装备词条档位与质变、品级倍率、九系印记与元素超限、'
-                 '武器回能、克制矩阵、敌人防御系数。乘区规则见根目录 README.md，此处只有数值。',
+                 '武器回能、克制矩阵、敌人防御系数、星赐规则（含部分填槽与永耀之星辰口径）。',
         '_生成': '战斗/脚本/build_global.py',
         '_来源': ['wiki/hero/loadout.json', '战斗/标注/公共机制.json'],
         '词条': t,
@@ -140,6 +140,7 @@ def main():
         '武器回能': mechanics['武器回能'],
         '克制': mechanics['克制'],
         '敌人防御': mechanics['敌人防御'],
+        '星赐': mechanics['星赐'],
     })
     zy = sorted(n for n, v in t.items() if v['质变起始级'])
     print('词条 %d | 品级 %d 档 | 印记 %d | 超限 %d | 武器 %d | 克制边 %d | 敌人分级 %d'

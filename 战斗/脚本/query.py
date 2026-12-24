@@ -6,7 +6,7 @@
     python 战斗/脚本/query.py professions
     python 战斗/脚本/query.py candidates 装备 --slot 耳环 --stat 雷属性伤害增幅
     python 战斗/脚本/query.py candidates 奇波 --element 雷 --buff 雷印
-    python 战斗/脚本/query.py hero 末音 --level 80 --rank 12
+    python 战斗/脚本/query.py hero 末音 --level 80 --rank 7
     python 战斗/脚本/query.py equipment 雷殛 --level 15 --star 5 --quality 5
     python 战斗/脚本/query.py soul 厨房的秘密 --level 80 --rank 5 --star 0
     python 战斗/脚本/query.py pet 电锯螳 --level 80 --pulse 5
