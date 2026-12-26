@@ -82,7 +82,7 @@ PromiliaBattle/
 | 装备主属性、强化/星级上限、逐星词条 | `wiki/equipment/details` |
 | 装备词条阶梯与套装数值 | `wiki/hero/loadout.json` |
 | 灵子等级属性、突破、星阶 | `wiki/soulessence/details` |
-| 灵子获取分类与设计对应角色 | `战斗/标注/灵子归属.json`（用户确认；不限制其他角色使用） |
+| 灵子获取分类、机制备注与设计对应角色 | `战斗/标注/灵子归属.json`（用户/实机确认；不限制其他角色使用） |
 | 奇波等级成长、battle 技能、特性、脉动、因子引用 | `奇波/角色战斗/数据/奇波.json`（由 `wiki/pet/details` 生成） |
 | 因子定义与数值 | `奇波/角色战斗/数据/因子.json`（由 `wiki/pet/attribute-model.json` 与 `奇波/角色战斗/标注/辅助因子.json` 生成） |
 | 印记、超限、武器回能、克制、敌人防御 | `战斗/标注/公共机制.json` |

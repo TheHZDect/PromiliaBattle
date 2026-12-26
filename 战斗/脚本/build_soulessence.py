@@ -48,6 +48,8 @@ def main():
             rec['获取分类'] = meta['分类']
             if meta.get('角色'):
                 rec['设计对应角色'] = meta['角色']
+            if meta.get('备注'):
+                rec['备注'] = meta['备注']
         items.append(rec)
 
     save(os.path.join(DATA, '灵子.json'), {

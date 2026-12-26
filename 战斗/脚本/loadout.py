@@ -181,7 +181,7 @@ def soulessence(ref, level=100, rank=None, star=None):
     result = {'id': source['id'], '名称': source['名称'], '职业': source['职业'],
               '状态': {'等级': level, '突破': rank, '星阶': star},
               '基础属性': level_row['属性'], '被动': star_row, '_来源': source['_来源']}
-    for key in ('获取分类', '设计对应角色'):
+    for key in ('获取分类', '设计对应角色', '备注'):
         if source.get(key) is not None:
             result[key] = source[key]
     return result

@@ -236,6 +236,8 @@ def check_soul_annotations(rows):
             continue
         if item.get('获取分类') != category:
             err('%s 获取分类未写入生成数据' % name)
+        if entry.get('备注') and item.get('备注') != entry['备注']:
+            err('%s 灵子备注未写入生成数据' % name)
         if category == '角色专武':
             if role not in heroes:
                 err('%s 设计对应角色不存在：%s' % (name, role))
@@ -249,7 +251,7 @@ def check_soul_annotations(rows):
                 err('%s 家园获得灵子不应标角色专武归属' % name)
         else:
             err('%s 未知灵子获取分类：%s' % (name, category))
-    if counts != {'大月卡5选一': 5, '角色专武': 12, '家园获得（概率极低）': 10}:
+    if counts != {'大月卡5选一': 5, '角色专武': 12, '家园获得（概率极低）': 12}:
         err('灵子归属条数与用户确认清单不一致：%r' % counts)
 
 
@@ -462,6 +464,9 @@ def check_accessors():
     moon = loadout.soulessence('月下秘仪')
     if moon.get('获取分类') != '角色专武' or moon.get('设计对应角色') != '红宝石':
         err('精确灵子查询未返回获取分类或设计对应角色')
+    mw = loadout.soulessence('美味稍等片刻', star=1)
+    if '5.63%' not in mw['被动']['描述'] or '不可叠层' not in (mw.get('备注') or ''):
+        err('美味稍等片刻星阶1数值或不可叠层备注查询错误')
     buffs = loadout.candidates('奇波', element='雷', buff='雷印')
     if not buffs or '电锯螳' not in {x['名称'] for x in buffs} or any(not x['增益分类'] for x in buffs):
         err('奇波印记增益分类查询错误')
